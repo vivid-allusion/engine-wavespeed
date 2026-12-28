@@ -1,0 +1,22 @@
+id = "google-gemini-omni-1-1-flash-video-edit"
+label = "Gemini Omni 1.1 Flash Video Edit (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "google/gemini-omni-1.1-flash/video-edit"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video"]
+required_slots = ["video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "360p", label = "360p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "4k", label = "4k" },
+]

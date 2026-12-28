@@ -1,0 +1,29 @@
+id = "google-gemini-omni-flash-image-to-video"
+label = "Gemini Omni Flash Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "google/gemini-omni-flash/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "16:9"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 8
+min = 3
+max = 10

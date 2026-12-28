@@ -1,0 +1,39 @@
+id = "google-gemini-omni-1-1-flash-reference-to-video"
+label = "Gemini Omni 1.1 Flash Reference To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "google/gemini-omni-1.1-flash/reference-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = ["images", "reference_videos"]
+media_lists = ["images", "reference_videos"]
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "16:9"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "360p", label = "360p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "4k", label = "4k" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 8
+min = 3
+max = 10

@@ -1,0 +1,11 @@
+id = "google-gemini-omni-flash-video-edit"
+label = "Gemini Omni Flash Video Edit (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "google/gemini-omni-flash/video-edit"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video"]
+required_slots = ["video"]
