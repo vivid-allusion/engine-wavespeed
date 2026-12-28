@@ -1,0 +1,45 @@
+id = "alibaba-happywan-prime-video-extend"
+label = "HappyWan Prime Video Extend (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "alibaba/happywan-prime/video-extend"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = ["video"]
+required_slots = ["video"]
+
+[params.direction]
+label = "Direction"
+type = "select"
+default = "forward"
+options = [
+  { value = "forward", label = "forward" },
+  { value = "backward", label = "backward" },
+  { value = "both", label = "both" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "4k", label = "4k" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 2
+max = 45
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true
