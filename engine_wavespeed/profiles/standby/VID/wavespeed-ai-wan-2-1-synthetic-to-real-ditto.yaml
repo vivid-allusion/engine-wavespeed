@@ -1,0 +1,8 @@
+platform: wavespeed
+media_type: video
+endpoint: "wavespeed-ai/wan-2.1/synthetic-to-real-ditto"
+description: "Wan 2.1 synthetic-to-real-ditto (WaveSpeed)"
+parameters:
+  resolution: "480p"
+prompt_prefix: ""
+prompt_suffix: ""

@@ -1,0 +1,8 @@
+platform: wavespeed
+media_type: video
+endpoint: "wavespeed-ai/wan-2.1/mocha"
+description: "Wan 2.1 mocha (WaveSpeed)"
+parameters:
+  resolution: "480p"
+prompt_prefix: ""
+prompt_suffix: ""

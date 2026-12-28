@@ -19,7 +19,7 @@ def test_the_seven_models_are_async_with_a_standby_profile_each():
     for category, models in MODELS.items():
         for model in models:
             assert specs[model].category == category and specs[model].label.endswith("(WaveSpeed)")
-    assert len(list_standby_profiles()) == 7
+    assert len(list_standby_profiles()) == 10
 
 
 def test_speech_has_its_words_in_text_and_the_17_system_voices():

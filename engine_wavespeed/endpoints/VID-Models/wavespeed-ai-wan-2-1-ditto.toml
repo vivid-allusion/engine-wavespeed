@@ -1,0 +1,69 @@
+id = "wavespeed-ai-wan-2-1-ditto"
+label = "Wan 2.1 Ditto (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/wan-2.1/ditto"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.prompt]
+label = "Style"
+type = "select"
+options = [
+  { value = "RealDomain", label = "RealDomain" },
+  { value = "FireScene", label = "FireScene" },
+  { value = "Steampunk", label = "Steampunk" },
+  { value = "JapaneseAnime", label = "JapaneseAnime" },
+  { value = "PencilSketch", label = "PencilSketch" },
+  { value = "PixelArt", label = "PixelArt" },
+  { value = "Claymation", label = "Claymation" },
+  { value = "Ukiyo-e", label = "Ukiyo-e" },
+  { value = "Renaissance", label = "Renaissance" },
+  { value = "VanGogh", label = "VanGogh" },
+  { value = "Cyberpunk", label = "Cyberpunk" },
+  { value = "Watercolor", label = "Watercolor" },
+  { value = "ComicBook", label = "ComicBook" },
+  { value = "ChildrenBook", label = "ChildrenBook" },
+  { value = "Charcoal", label = "Charcoal" },
+  { value = "RickAndMorty", label = "RickAndMorty" },
+  { value = "SpiritedAway", label = "SpiritedAway" },
+  { value = "MoeAnime", label = "MoeAnime" },
+  { value = "Pixar", label = "Pixar" },
+  { value = "GoldenAge", label = "GoldenAge" },
+  { value = "MyLittlePony", label = "MyLittlePony" },
+  { value = "BronzeSculpture", label = "BronzeSculpture" },
+  { value = "CandySculpture", label = "CandySculpture" },
+  { value = "ChocolateSculpture", label = "ChocolateSculpture" },
+  { value = "SilverSculpture", label = "SilverSculpture" },
+  { value = "GoldSculpture", label = "GoldSculpture" },
+  { value = "RustedIronSculpture", label = "RustedIronSculpture" },
+  { value = "GlassSculpture", label = "GlassSculpture" },
+  { value = "BrickSculpture", label = "BrickSculpture" },
+  { value = "IceSculpture", label = "IceSculpture" },
+  { value = "SlimeSculpture", label = "SlimeSculpture" },
+  { value = "3DChibi", label = "3DChibi" },
+  { value = "Fabric", label = "Fabric" },
+  { value = "Ghibli", label = "Ghibli" },
+  { value = "Jojo", label = "Jojo" },
+  { value = "Lego", label = "Lego" },
+  { value = "PaperCutting", label = "PaperCutting" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "480p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
+

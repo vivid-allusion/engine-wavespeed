@@ -1,0 +1,30 @@
+id = "wavespeed-ai-wan-2-1-mocha"
+label = "Wan 2.1 Mocha (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/wan-2.1/mocha"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["image", "video"]
+required_slots = ["image", "video"]
+image_url_param = "video"
+
+[params.prompt]
+label = "Prompt"
+type = "text"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "480p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
+

@@ -152,3 +152,13 @@ def test_kling_o3_pro_image_to_video_sends_the_first_and_last_frame(server, tmp_
     sent = json.loads(server.calls("POST")[1][3])
     assert sent["image"] == "https://cdn.invalid/up.png" and sent["last_image"] == end
     assert sent["prompt"] == "a fox"
+
+
+def test_ditto_sends_the_picked_style_as_the_prompt_and_a_plain_clip_as_its_video(server, tmp_path):
+    from engine_wavespeed.catalog import load_catalog
+    from engine_wavespeed.payloads import build_input
+
+    spec = load_catalog().get("wavespeed-ai/wan-2.1/ditto")
+    item = InputFile(path=tmp_path / "a.md", prompt="free words", reference_urls=["https://x.invalid/c.mp4"])
+    body, _ = build_input({}, spec, {"prompt": "Ghibli", "resolution": "480p"}, "free words", item)
+    assert body == {"prompt": "Ghibli", "resolution": "480p", "video": "https://x.invalid/c.mp4"}

@@ -81,6 +81,9 @@ def build_input(
             continue
         payload[key] = encode_param(key, value, spec)
 
+    if spec.prompt_param in spec.params and params.get(spec.prompt_param):
+        prompt = str(params[spec.prompt_param])  # a picked prompt (a style name) replaces the file's words
+
     if prompt and not spec.prompt_never:
         payload[spec.prompt_param] = prompt
 
