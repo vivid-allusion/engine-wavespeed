@@ -1,0 +1,57 @@
+id = "wavespeed-ai-wan-2-1-t2v-480p-lora"
+label = "Wan 2.1 Text To Video 480p LoRA (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/wan-2.1/t2v-480p-lora"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.size]
+label = "Size"
+type = "select"
+default = "832*480"
+options = [
+  { value = "832*480", label = "832*480" },
+  { value = "480*832", label = "480*832" },
+]
+
+[params.num_inference_steps]
+label = "Inference Steps"
+type = "integer"
+default = 30
+min = 1
+max = 40
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 10, label = "10" },
+]
+
+[params.guidance_scale]
+label = "Guidance Scale"
+type = "number"
+default = 5
+min = 0
+max = 20
+
+[params.flow_shift]
+label = "Flow Shift"
+type = "number"
+default = 3
+min = 1
+max = 10
+
+[params.seed]
+label = "Seed"
+type = "integer"
