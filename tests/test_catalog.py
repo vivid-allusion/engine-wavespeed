@@ -30,3 +30,12 @@ def test_speech_has_its_words_in_text_and_the_17_system_voices():
 def test_identity():
     assert (metadata.PROVIDER_NAME, metadata.PLATFORM, metadata.API_KEY_ENV_VAR) == (
         "WaveSpeed", "wavespeed", "WAVESPEED_API_KEY")
+
+
+def test_the_nine_kling_o1_models_are_video_with_a_choice_of_5_or_10_seconds_for_text():
+    specs = {s.model: s for s in load_catalog().specs()}
+    o1 = {m for m in specs if m.startswith("kwaivgi/kling-video-o1")}
+    assert len(o1) == 9
+    assert all(specs[m].category == "VID" and specs[m].label.endswith("(WaveSpeed)") for m in o1)
+    duration = specs["kwaivgi/kling-video-o1/text-to-video"].params["duration"]
+    assert duration["type"] == "select" and [o["value"] for o in duration["options"]] == [5, 10]

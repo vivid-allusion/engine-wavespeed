@@ -1,0 +1,19 @@
+id = "kwaivgi-kling-video-o1-image-to-video"
+label = "Kling O1 Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-video-o1/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+end_image_param = "last_image"
+duration_param_name = "duration"
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 3
+max = 10

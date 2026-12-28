@@ -7,6 +7,8 @@ Seven models, one TOML each under `engine_wavespeed/endpoints/`, written from ea
 
 - pictures (`IMG-Models/`): `wavespeed-ai/z-image/turbo`, `bytedance/seedream-v4.5`, `bytedance/seedream-v4.5/edit`;
 - video (`VID-Models/`): `bytedance/seedance-2.5/text-to-video`, `bytedance/seedance-2.5/image-to-video`;
+- video, Kling O1 (`VID-Models/`): `kwaivgi/kling-video-o1/{text-to-video,image-to-video,reference-to-video,video-edit,video-edit-fast}`
+  and `kwaivgi/kling-video-o1-std/{text-to-video,image-to-video,reference-to-video,video-edit}`;
 - sound (`AUD-Models/`): `minimax/speech-2.6-turbo`, `elevenlabs/music-v2.5`.
 
 A run submits once with `POST /{model_id}` (a submit is never resent, so a prediction is never charged twice), then

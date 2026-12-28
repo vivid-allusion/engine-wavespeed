@@ -1,0 +1,25 @@
+id = "kwaivgi-kling-video-o1-std-reference-to-video"
+label = "Kling O1 Std Reference To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-video-o1-std/reference-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video", "images"]
+media_lists = ["images"]
+required_slots = ["video"]
+duration_param_name = "duration"
+
+[params.keep_original_sound]
+label = "Keep Original Sound"
+type = "boolean"
+default = true
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 3
+max = 10

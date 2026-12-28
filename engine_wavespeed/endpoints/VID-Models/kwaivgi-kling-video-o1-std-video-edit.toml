@@ -1,0 +1,17 @@
+id = "kwaivgi-kling-video-o1-std-video-edit"
+label = "Kling O1 Std Video Edit (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-video-o1-std/video-edit"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video", "images"]
+media_lists = ["images"]
+required_slots = ["video"]
+
+[params.keep_original_sound]
+label = "Keep Original Sound"
+type = "boolean"
+default = true
