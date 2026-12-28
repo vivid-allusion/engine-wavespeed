@@ -1,0 +1,63 @@
+id = "wavespeed-ai-copycat-clone"
+label = "Copycat Clone (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/copycat/clone"
+
+[general]
+kind = "video"
+prompt = "optional"
+duration_param_name = "duration"
+slots = ["reference_videos", "reference_images", "presenter_image", "presenter_audio", "background_music", "guest_image", "guest_audio"]
+required_slots = ["reference_videos"]
+media_lists = ["reference_videos", "reference_images"]
+
+[params.script]
+label = "Script"
+type = "text"
+
+[params.language]
+label = "Language"
+type = "text"
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 15
+min = 8
+max = 60
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "9:16"
+options = [
+  { value = "9:16", label = "9:16" },
+  { value = "16:9", label = "16:9" },
+]
+
+[params.captions]
+label = "Captions"
+type = "boolean"
+default = true
+
+[params.caption_style]
+label = "Caption Style"
+type = "select"
+default = "bold"
+options = [
+  { value = "bold", label = "bold" },
+  { value = "highlight", label = "highlight" },
+  { value = "clean", label = "clean" },
+  { value = "boxed", label = "boxed" },
+]
