@@ -1,0 +1,21 @@
+id = "pixverse-motion-control-mimic"
+label = "PixVerse Motion Control Mimic (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pixverse/motion-control/mimic"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["image", "video"]
+required_slots = ["image", "video"]
+
+[params.quality]
+label = "Quality"
+type = "select"
+default = "360p"
+options = [
+  { value = "360p", label = "360p" },
+  { value = "540p", label = "540p" },
+  { value = "720p", label = "720p" },
+]
