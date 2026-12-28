@@ -6,6 +6,7 @@ endpoint = "wavespeed-ai/hunyuan-video/i2v"
 
 [general]
 kind = "video"
+duration_param_name = "duration"
 prompt = "optional"
 image_url_param = "image"
 slots = ["image"]
