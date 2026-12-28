@@ -1,0 +1,29 @@
+id = "kwaivgi-kling-v4-5-preview-image-to-video"
+label = "Kling 4.5 Preview Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-v4.5-preview/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+duration_param_name = "duration"
+slots = ["image", "last_image"]
+required_slots = ["image"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 3
+max = 45

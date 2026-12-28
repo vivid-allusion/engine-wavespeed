@@ -1,0 +1,28 @@
+id = "kwaivgi-kling-v4-0-flash-video-edit"
+label = "Kling 4.0 Flash Video Edit (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-v4.0-flash/video-edit"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = ["video", "images"]
+required_slots = ["video"]
+media_lists = ["images"]
+
+[params.keep_original_sound]
+label = "Keep Original Sound"
+type = "boolean"
+default = false
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+  { value = "1:1", label = "1:1" },
+  { value = "21:9", label = "21:9" },
+]
