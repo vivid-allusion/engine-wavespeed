@@ -143,7 +143,7 @@ def test_without_the_key_the_run_names_it_and_sends_nothing(server, tmp_path, mo
     assert server.seen == []
 
 
-def test_kling_o3_pro_image_to_video_sends_the_first_and_last_frame_and_its_defaults(server, tmp_path):
+def test_kling_o3_pro_image_to_video_sends_the_first_and_last_frame(server, tmp_path):
     still = tmp_path / "still.png"
     still.write_bytes(PNG)
     end = "https://pictures.invalid/end.png"
