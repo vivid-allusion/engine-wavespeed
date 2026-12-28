@@ -1,0 +1,41 @@
+id = "wavespeed-ai-minimax-h3-singularity-image-to-video"
+label = "WaveSpeed MiniMax H3 Singularity Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/minimax-h3-singularity/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+end_image_param = "last_image"
+duration_param_name = "duration"
+slots = ["image", "last_image"]
+required_slots = ["image"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "768p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "540p", label = "540p" },
+  { value = "768p", label = "768p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 3
+max = 15
+
+[params.enable_prompt_expansion]
+label = "Prompt Expansion"
+type = "boolean"
+default = true
+
+[params.seed]
+label = "Seed"
+type = "integer"
