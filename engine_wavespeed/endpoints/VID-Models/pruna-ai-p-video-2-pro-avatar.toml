@@ -1,0 +1,30 @@
+id = "pruna-ai-p-video-2-pro-avatar"
+label = "P Video 2 Pro Avatar (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pruna-ai/p-video-2-pro/avatar"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]
+image_url_param = "image"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "768p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "768p", label = "768p" },
+]
+
+[params.prompt_upsampling]
+label = "Prompt Upsampling"
+type = "boolean"
+default = false
+
+[params.seed]
+label = "Seed"
+type = "integer"

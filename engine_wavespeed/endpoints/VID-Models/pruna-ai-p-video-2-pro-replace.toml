@@ -1,0 +1,39 @@
+id = "pruna-ai-p-video-2-pro-replace"
+label = "P Video 2 Pro Replace (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pruna-ai/p-video-2-pro/replace"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["video", "images"]
+required_slots = ["video", "images"]
+media_lists = ["images"]
+image_url_param = "video"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "768p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "768p", label = "768p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
+
+[params.save_audio]
+label = "Save Audio"
+type = "boolean"
+default = true
+
+[params.ignore_audio]
+label = "Ignore Audio"
+type = "boolean"
+default = false
+
+[params.seed]
+label = "Seed"
+type = "integer"

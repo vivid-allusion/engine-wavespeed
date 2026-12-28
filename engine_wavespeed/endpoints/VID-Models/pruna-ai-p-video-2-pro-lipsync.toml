@@ -1,0 +1,16 @@
+id = "pruna-ai-p-video-2-pro-lipsync"
+label = "P Video 2 Pro Lipsync (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pruna-ai/p-video-2-pro/lipsync"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "audio"]
+required_slots = ["video", "audio"]
+image_url_param = "video"
+
+[params.seed]
+label = "Seed"
+type = "integer"

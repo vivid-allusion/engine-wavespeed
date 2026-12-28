@@ -1,0 +1,54 @@
+id = "pruna-ai-p-video-2-pro-image-to-video"
+label = "P Video 2 Pro Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pruna-ai/p-video-2-pro/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+end_image_param = "last_image"
+duration_param_name = "duration"
+slots = ["image", "last_image"]
+required_slots = ["image"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 5
+max = 15
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "768p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "768p", label = "768p" },
+]
+
+[params.mode]
+label = "Mode"
+type = "select"
+default = "speed"
+options = [
+  { value = "speed", label = "speed" },
+  { value = "quality", label = "quality" },
+  { value = "cost", label = "cost" },
+]
+
+[params.prompt_upsampler]
+label = "Prompt Upsampler"
+type = "select"
+default = "turbo"
+options = [
+  { value = "off", label = "off" },
+  { value = "turbo", label = "turbo" },
+  { value = "max", label = "max" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
