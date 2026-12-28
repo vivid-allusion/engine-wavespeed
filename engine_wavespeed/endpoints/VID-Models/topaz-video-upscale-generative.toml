@@ -1,0 +1,43 @@
+id = "wavespeed-topaz-video-upscale-generative"
+label = "Topaz Video Upscale Generative (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "topaz/video/upscale-generative"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.model]
+label = "Model"
+type = "select"
+default = "Starlight 2.7"
+options = [
+  { value = "Starlight 2.7", label = "Starlight 2.7" },
+  { value = "Starlight Precise 2.6", label = "Starlight Precise 2.6" },
+  { value = "Starlight Precise 2.5", label = "Starlight Precise 2.5" },
+  { value = "Starlight Fast 3", label = "Starlight Fast 3" },
+  { value = "Starlight Fast 2", label = "Starlight Fast 2" },
+  { value = "Starlight Mini", label = "Starlight Mini" },
+]
+
+[params.target_resolution]
+label = "Target Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
+
+[params.sharpness]
+label = "Sharpness"
+type = "number"
+default = 5
+min = 1
+max = 5

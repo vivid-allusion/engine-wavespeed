@@ -1,0 +1,40 @@
+id = "wavespeed-topaz-video-upscale-creative"
+label = "Topaz Video Upscale Creative (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "topaz/video/upscale-creative"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.target_resolution]
+label = "Target Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
+
+[params.creativity]
+label = "Creativity"
+type = "select"
+default = "low"
+options = [
+  { value = "low", label = "low" },
+  { value = "middle", label = "middle" },
+  { value = "high", label = "high" },
+]
+
+[params.sharp]
+label = "Sharp"
+type = "number"
+default = 0.5
+min = 0
+max = 1

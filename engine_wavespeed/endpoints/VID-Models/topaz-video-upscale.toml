@@ -1,0 +1,51 @@
+id = "wavespeed-topaz-video-upscale"
+label = "Topaz Video Upscale (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "topaz/video/upscale"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.model]
+label = "Model"
+type = "select"
+default = "Proteus"
+options = [
+  { value = "Proteus", label = "Proteus" },
+  { value = "Proteus Natural", label = "Proteus Natural" },
+  { value = "Rhea", label = "Rhea" },
+  { value = "Artemis High Quality", label = "Artemis High Quality" },
+  { value = "Artemis Medium Quality", label = "Artemis Medium Quality" },
+  { value = "Artemis Low Quality", label = "Artemis Low Quality" },
+  { value = "Artemis Medium Halo", label = "Artemis Medium Halo" },
+  { value = "Artemis Strong Halo", label = "Artemis Strong Halo" },
+  { value = "Artemis Aliasing & Moire", label = "Artemis Aliasing & Moire" },
+  { value = "Gaia High Quality", label = "Gaia High Quality" },
+  { value = "Gaia CG", label = "Gaia CG" },
+  { value = "Gaia 2 Animation", label = "Gaia 2 Animation" },
+  { value = "Theia Fine Tune Detail", label = "Theia Fine Tune Detail" },
+  { value = "Theia Fine Tune Fidelity", label = "Theia Fine Tune Fidelity" },
+  { value = "Iris Medium Quality", label = "Iris Medium Quality" },
+  { value = "Iris Low Quality", label = "Iris Low Quality" },
+  { value = "Dione DV", label = "Dione DV" },
+  { value = "Dione TV", label = "Dione TV" },
+  { value = "Dione Robust", label = "Dione Robust" },
+  { value = "Dione Dehalo", label = "Dione Dehalo" },
+  { value = "Dione Robust Dehalo", label = "Dione Robust Dehalo" },
+]
+
+[params.target_resolution]
+label = "Target Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
