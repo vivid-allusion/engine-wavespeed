@@ -1,0 +1,39 @@
+id = "wavespeed-ai-ai-video-ads"
+label = "AI Video Ads (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-video-ads"
+description = "AI Video Ads."
+
+[general]
+kind = "video"
+prompt = "none"
+duration_param_name = "duration"
+slots = ["image", "product_image"]
+required_slots = ["image"]
+
+[params.product_name]
+label = "Product Name"
+type = "text"
+
+[params.text]
+label = "Script"
+type = "text"
+
+[params.language]
+label = "Language"
+type = "select"
+options = [
+  { value = "en", label = "en" },
+  { value = "zh", label = "zh" },
+  { value = "es", label = "es" },
+  { value = "fr", label = "fr" },
+  { value = "pt", label = "pt" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 5
+max = 15
