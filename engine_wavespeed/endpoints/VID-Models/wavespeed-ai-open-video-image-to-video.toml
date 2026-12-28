@@ -1,0 +1,44 @@
+id = "wavespeed-ai-open-video-image-to-video"
+label = "Open Video Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/open-video/image-to-video"
+description = "Open Video Image To Video."
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+duration_param_name = "duration"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.preset]
+label = "Preset"
+type = "select"
+default = "tuned"
+options = [
+  { value = "tuned", label = "Tuned" },
+  { value = "original", label = "Original" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "480p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 3
+max = 20
+
+[params.seed]
+label = "Seed"
+type = "integer"
