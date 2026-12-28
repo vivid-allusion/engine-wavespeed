@@ -11,10 +11,6 @@ slots = ["image", "video"]
 required_slots = ["image", "video"]
 image_url_param = "video"
 
-[params.prompt]
-label = "Prompt"
-type = "text"
-
 [params.resolution]
 label = "Resolution"
 type = "select"
