@@ -1,0 +1,30 @@
+id = "nvidia-cosmos-3-super-text-to-image"
+label = "Nvidia Cosmos 3 Super (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "nvidia/cosmos-3-super/text-to-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+]
+
+[params.size]
+label = "Size"
+type = "select"
+default = "1:1"
+options = [
+  { value = "1:1", label = "1:1" },
+  { value = "3:4", label = "3:4" },
+  { value = "9:16", label = "9:16" },
+  { value = "4:3", label = "4:3" },
+  { value = "16:9", label = "16:9" },
+]

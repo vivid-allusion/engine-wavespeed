@@ -1,0 +1,19 @@
+id = "alibaba-wan-2-5-text-to-image"
+label = "Alibaba Wan 2.5 (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "alibaba/wan-2.5/text-to-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.enable_prompt_expansion]
+label = "Enable prompt expansion"
+type = "boolean"
+default = false
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

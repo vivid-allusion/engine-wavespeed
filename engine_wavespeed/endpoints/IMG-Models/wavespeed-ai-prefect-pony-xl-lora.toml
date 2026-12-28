@@ -1,0 +1,31 @@
+id = "wavespeed-ai-prefect-pony-xl-lora"
+label = "Wavespeed Ai Prefect Pony Xl Lora (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/prefect-pony-xl-lora"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.guidance_scale]
+label = "Guidance scale"
+type = "number"
+default = 3.5
+min = 0
+max = 20
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

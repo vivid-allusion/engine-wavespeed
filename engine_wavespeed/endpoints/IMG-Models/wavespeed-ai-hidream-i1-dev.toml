@@ -1,0 +1,24 @@
+id = "wavespeed-ai-hidream-i1-dev"
+label = "Wavespeed Ai Hidream I1 Dev (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/hidream-i1-dev"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

@@ -1,0 +1,43 @@
+id = "ideogram-ai-ideogram-vector-text-to-vector"
+label = "Ideogram Ai Ideogram Vector Text To Vector (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "ideogram-ai/ideogram-vector/text-to-vector"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.aspect_ratio]
+label = "Aspect ratio"
+type = "select"
+default = "1:1"
+options = [
+  { value = "1:1", label = "1:1" },
+  { value = "1:4", label = "1:4" },
+  { value = "1:3", label = "1:3" },
+  { value = "1:2", label = "1:2" },
+  { value = "9:16", label = "9:16" },
+  { value = "10:16", label = "10:16" },
+  { value = "2:3", label = "2:3" },
+  { value = "3:4", label = "3:4" },
+  { value = "4:5", label = "4:5" },
+  { value = "5:4", label = "5:4" },
+  { value = "4:3", label = "4:3" },
+  { value = "3:2", label = "3:2" },
+  { value = "16:10", label = "16:10" },
+  { value = "16:9", label = "16:9" },
+  { value = "2:1", label = "2:1" },
+  { value = "3:1", label = "3:1" },
+  { value = "4:1", label = "4:1" },
+]
+
+[params.quality]
+label = "Quality"
+type = "select"
+default = "medium"
+options = [
+  { value = "low", label = "low" },
+  { value = "medium", label = "medium" },
+  { value = "high", label = "high" },
+]

@@ -1,0 +1,44 @@
+id = "google-nano-banana-pro-text-to-image-ultra"
+label = "Google Nano Banana Pro (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "google/nano-banana-pro/text-to-image-ultra"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.aspect_ratio]
+label = "Aspect ratio"
+type = "select"
+default = "1:1"
+options = [
+  { value = "1:1", label = "1:1" },
+  { value = "3:2", label = "3:2" },
+  { value = "2:3", label = "2:3" },
+  { value = "3:4", label = "3:4" },
+  { value = "4:3", label = "4:3" },
+  { value = "4:5", label = "4:5" },
+  { value = "5:4", label = "5:4" },
+  { value = "9:16", label = "9:16" },
+  { value = "16:9", label = "16:9" },
+  { value = "21:9", label = "21:9" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "png"
+options = [
+  { value = "png", label = "png" },
+  { value = "jpeg", label = "jpeg" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "4k"
+options = [
+  { value = "4k", label = "4k" },
+  { value = "8k", label = "8k" },
+]

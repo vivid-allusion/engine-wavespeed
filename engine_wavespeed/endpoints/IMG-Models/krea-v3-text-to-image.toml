@@ -1,0 +1,41 @@
+id = "krea-v3-text-to-image"
+label = "Krea V3 (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "krea/v3/text-to-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.model]
+label = "Model"
+type = "select"
+default = "berry"
+options = [
+  { value = "berry", label = "berry" },
+  { value = "jam", label = "jam" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "png"
+options = [
+  { value = "png", label = "png" },
+  { value = "jpeg", label = "jpeg" },
+]
+
+[params.reasoning_level]
+label = "Reasoning level"
+type = "select"
+default = "low"
+options = [
+  { value = "low", label = "low" },
+  { value = "medium", label = "medium" },
+]
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

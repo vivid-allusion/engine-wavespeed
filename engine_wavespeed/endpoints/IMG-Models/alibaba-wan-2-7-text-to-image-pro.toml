@@ -1,0 +1,19 @@
+id = "alibaba-wan-2-7-text-to-image-pro"
+label = "Alibaba Wan 2.7 (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "alibaba/wan-2.7/text-to-image-pro"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"
+
+[params.thinking_mode]
+label = "Thinking mode"
+type = "boolean"
+default = true

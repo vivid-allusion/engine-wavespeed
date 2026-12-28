@@ -1,0 +1,38 @@
+id = "wavespeed-ai-flux-krea-dev-lora"
+label = "Wavespeed Ai Flux Krea Dev Lora (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/flux-krea-dev-lora"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.guidance_scale]
+label = "Guidance scale"
+type = "number"
+default = 3.5
+min = 0
+max = 20
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"
+
+[params.strength]
+label = "Strength"
+type = "number"
+default = 0.8
+min = 0
+max = 1

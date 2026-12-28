@@ -1,0 +1,14 @@
+id = "wavespeed-ai-flux-2-klein-base-9b-text-to-image-lora"
+label = "Wavespeed Ai Flux 2 Klein Base 9b (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/flux-2-klein-base-9b/text-to-image-lora"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

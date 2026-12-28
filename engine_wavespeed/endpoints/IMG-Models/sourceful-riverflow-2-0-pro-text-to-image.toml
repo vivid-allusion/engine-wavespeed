@@ -1,0 +1,41 @@
+id = "sourceful-riverflow-2-0-pro-text-to-image"
+label = "Sourceful Riverflow 2.0 Pro (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "sourceful/riverflow-2.0-pro/text-to-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.aspect_ratio]
+label = "Aspect ratio"
+type = "select"
+default = "1:1"
+options = [
+  { value = "1:1", label = "1:1" },
+  { value = "21:9", label = "21:9" },
+  { value = "16:9", label = "16:9" },
+  { value = "3:2", label = "3:2" },
+  { value = "4:3", label = "4:3" },
+  { value = "5:4", label = "5:4" },
+  { value = "4:5", label = "4:5" },
+  { value = "3:4", label = "3:4" },
+  { value = "2:3", label = "2:3" },
+  { value = "9:16", label = "9:16" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1k"
+options = [
+  { value = "1k", label = "1k" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
+
+[params.transparency]
+label = "Transparency"
+type = "boolean"
+default = false

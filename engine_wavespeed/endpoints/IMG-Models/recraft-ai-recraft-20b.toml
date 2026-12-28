@@ -1,0 +1,54 @@
+id = "recraft-ai-recraft-20b"
+label = "Recraft Ai Recraft 20b (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "recraft-ai/recraft-20b"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.aspect_ratio]
+label = "Aspect ratio"
+type = "select"
+default = "1:1"
+options = [
+  { value = "1:1", label = "1:1" },
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+  { value = "4:3", label = "4:3" },
+  { value = "3:4", label = "3:4" },
+]
+
+[params.style]
+label = "Style"
+type = "select"
+default = "realistic_image/b_and_w"
+options = [
+  { value = "realistic_image", label = "realistic_image" },
+  { value = "realistic_image/b_and_w", label = "realistic_image/b_and_w" },
+  { value = "realistic_image/enterprise", label = "realistic_image/enterprise" },
+  { value = "realistic_image/hard_flash", label = "realistic_image/hard_flash" },
+  { value = "realistic_image/hdr", label = "realistic_image/hdr" },
+  { value = "realistic_image/motion_blur", label = "realistic_image/motion_blur" },
+  { value = "realistic_image/natural_light", label = "realistic_image/natural_light" },
+  { value = "realistic_image/studio_portrait", label = "realistic_image/studio_portrait" },
+  { value = "digital_illustration", label = "digital_illustration" },
+  { value = "digital_illustration/2d_art_poster", label = "digital_illustration/2d_art_poster" },
+  { value = "digital_illustration/2d_art_poster_2", label = "digital_illustration/2d_art_poster_2" },
+  { value = "digital_illustration/3d", label = "digital_illustration/3d" },
+  { value = "digital_illustration/80s", label = "digital_illustration/80s" },
+  { value = "digital_illustration/engraving_color", label = "digital_illustration/engraving_color" },
+  { value = "digital_illustration/glow", label = "digital_illustration/glow" },
+  { value = "digital_illustration/grain", label = "digital_illustration/grain" },
+  { value = "digital_illustration/hand_drawn", label = "digital_illustration/hand_drawn" },
+  { value = "digital_illustration/hand_drawn_outline", label = "digital_illustration/hand_drawn_outline" },
+  { value = "digital_illustration/handmade_3d", label = "digital_illustration/handmade_3d" },
+  { value = "digital_illustration/infantile_sketch", label = "digital_illustration/infantile_sketch" },
+  { value = "digital_illustration/kawaii", label = "digital_illustration/kawaii" },
+  { value = "digital_illustration/pixel_art", label = "digital_illustration/pixel_art" },
+  { value = "digital_illustration/psychedelic", label = "digital_illustration/psychedelic" },
+  { value = "digital_illustration/seamless", label = "digital_illustration/seamless" },
+  { value = "digital_illustration/voxel", label = "digital_illustration/voxel" },
+  { value = "digital_illustration/watercolor", label = "digital_illustration/watercolor" },
+]

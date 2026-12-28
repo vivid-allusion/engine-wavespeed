@@ -1,0 +1,24 @@
+id = "speridlabs-iris360-dev"
+label = "Speridlabs Iris360 Dev (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "speridlabs/iris360-dev"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.no_people]
+label = "No people"
+type = "boolean"
+default = true
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "png"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]

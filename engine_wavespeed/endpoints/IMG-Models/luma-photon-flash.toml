@@ -1,0 +1,9 @@
+id = "luma-photon-flash"
+label = "Luma Photon Flash (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "luma/photon-flash"
+
+[general]
+kind = "image"
+prompt = "required"

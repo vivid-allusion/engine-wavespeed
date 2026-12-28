@@ -1,0 +1,14 @@
+id = "wavespeed-ai-flux-2-dev-text-to-image-lora"
+label = "Wavespeed Ai Flux 2 Dev (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/flux-2-dev/text-to-image-lora"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

@@ -1,0 +1,24 @@
+id = "wavespeed-ai-jib-mix-qwen-image-text-to-image"
+label = "Wavespeed Ai Jib Mix Qwen Image (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/jib-mix-qwen-image/text-to-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

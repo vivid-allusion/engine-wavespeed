@@ -1,0 +1,52 @@
+id = "wavespeed-ai-flux-dev"
+label = "Wavespeed Ai Flux Dev (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/flux-dev"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.guidance_scale]
+label = "Guidance scale"
+type = "number"
+default = 3.5
+min = 1
+max = 20
+
+[params.num_images]
+label = "Num images"
+type = "integer"
+default = 1
+min = 1
+max = 4
+
+[params.num_inference_steps]
+label = "Num inference steps"
+type = "integer"
+default = 28
+min = 1
+max = 50
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"
+
+[params.strength]
+label = "Strength"
+type = "number"
+default = 0.8
+min = 0
+max = 1

@@ -1,0 +1,14 @@
+id = "wavespeed-ai-hunyuan-image-3-instruct-text-to-image"
+label = "Wavespeed Ai Hunyuan Image 3 Instruct (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/hunyuan-image-3-instruct/text-to-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

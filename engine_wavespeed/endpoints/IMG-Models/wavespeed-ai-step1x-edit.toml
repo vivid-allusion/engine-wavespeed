@@ -1,0 +1,24 @@
+id = "wavespeed-ai-step1x-edit"
+label = "Wavespeed Ai Step1x Edit (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/step1x-edit"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"
+
+[params.guidance_scale]
+label = "Guidance scale"
+type = "number"
+default = 4
+min = 0
+max = 20
+
+[params.num_inference_steps]
+label = "Num inference steps"
+type = "integer"
+default = 30
+min = 1
+max = 50

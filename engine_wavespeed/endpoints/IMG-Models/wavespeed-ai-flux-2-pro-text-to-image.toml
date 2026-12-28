@@ -1,0 +1,14 @@
+id = "wavespeed-ai-flux-2-pro-text-to-image"
+label = "Wavespeed Ai Flux 2 Pro (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/flux-2-pro/text-to-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

@@ -1,0 +1,24 @@
+id = "wavespeed-ai-wan-2-2-text-to-image-realism"
+label = "Wavespeed Ai Wan 2.2 (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/wan-2.2/text-to-image-realism"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

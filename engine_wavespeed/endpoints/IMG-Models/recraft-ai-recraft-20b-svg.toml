@@ -1,0 +1,49 @@
+id = "recraft-ai-recraft-20b-svg"
+label = "Recraft Ai Recraft 20b Svg (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "recraft-ai/recraft-20b-svg"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.aspect_ratio]
+label = "Aspect ratio"
+type = "select"
+default = "1:1"
+options = [
+  { value = "1:1", label = "1:1" },
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+  { value = "4:3", label = "4:3" },
+  { value = "3:4", label = "3:4" },
+]
+
+[params.style]
+label = "Style"
+type = "select"
+default = "vector_illustration"
+options = [
+  { value = "vector_illustration", label = "vector_illustration" },
+  { value = "vector_illustration/cartoon", label = "vector_illustration/cartoon" },
+  { value = "vector_illustration/doodle_line_art", label = "vector_illustration/doodle_line_art" },
+  { value = "vector_illustration/engraving", label = "vector_illustration/engraving" },
+  { value = "vector_illustration/flat_2", label = "vector_illustration/flat_2" },
+  { value = "vector_illustration/kawaii", label = "vector_illustration/kawaii" },
+  { value = "vector_illustration/line_art", label = "vector_illustration/line_art" },
+  { value = "vector_illustration/line_circuit", label = "vector_illustration/line_circuit" },
+  { value = "vector_illustration/linocut", label = "vector_illustration/linocut" },
+  { value = "vector_illustration/seamless", label = "vector_illustration/seamless" },
+  { value = "icon", label = "icon" },
+  { value = "icon/broken_line", label = "icon/broken_line" },
+  { value = "icon/colored_outline", label = "icon/colored_outline" },
+  { value = "icon/colored_shapes", label = "icon/colored_shapes" },
+  { value = "icon/colored_shapes_gradient", label = "icon/colored_shapes_gradient" },
+  { value = "icon/doodle_fill", label = "icon/doodle_fill" },
+  { value = "icon/doodle_offset_fill", label = "icon/doodle_offset_fill" },
+  { value = "icon/offset_fill", label = "icon/offset_fill" },
+  { value = "icon/outline", label = "icon/outline" },
+  { value = "icon/outline_gradient", label = "icon/outline_gradient" },
+  { value = "icon/uneven_fill", label = "icon/uneven_fill" },
+]

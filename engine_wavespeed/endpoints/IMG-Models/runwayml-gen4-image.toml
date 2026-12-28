@@ -1,0 +1,30 @@
+id = "runwayml-gen4-image"
+label = "Runwayml Gen4 Image (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "runwayml/gen4-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.aspect_ratio]
+label = "Aspect ratio"
+type = "select"
+default = "4:3"
+options = [
+  { value = "1:1", label = "1:1" },
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+  { value = "4:3", label = "4:3" },
+  { value = "3:4", label = "3:4" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "1080p", label = "1080p" },
+  { value = "720p", label = "720p" },
+]

@@ -1,0 +1,26 @@
+id = "minimax-image-01-text-to-image"
+label = "Minimax Image 01 (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "minimax/image-01/text-to-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.num_images]
+label = "Num images"
+type = "integer"
+default = 1
+min = 1
+max = 9
+
+[params.prompt_optimizer]
+label = "Prompt optimizer"
+type = "boolean"
+default = false
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

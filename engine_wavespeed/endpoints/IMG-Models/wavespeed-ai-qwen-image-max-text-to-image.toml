@@ -1,0 +1,14 @@
+id = "wavespeed-ai-qwen-image-max-text-to-image"
+label = "Wavespeed Ai Qwen Image Max (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/qwen-image-max/text-to-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

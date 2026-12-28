@@ -1,0 +1,24 @@
+id = "wavespeed-ai-hidream-o1-image-dev-text-to-image"
+label = "Wavespeed Ai Hidream O1 Image Dev (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/hidream-o1-image-dev/text-to-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "png", label = "png" },
+  { value = "jpeg", label = "jpeg" },
+  { value = "webp", label = "webp" },
+]
+
+[params.size]
+label = "Size"
+type = "text"
+default = "2048*2048"

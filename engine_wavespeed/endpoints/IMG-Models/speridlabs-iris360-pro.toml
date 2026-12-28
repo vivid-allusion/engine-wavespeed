@@ -1,0 +1,25 @@
+id = "speridlabs-iris360-pro"
+label = "Speridlabs Iris360 Pro (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "speridlabs/iris360-pro"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.enable_prompt_expansion]
+label = "Enable prompt expansion"
+type = "boolean"
+default = true
+
+[params.width]
+label = "Width"
+type = "integer"
+default = 4096
+options = [
+  { value = 2048, label = "2048" },
+  { value = 3200, label = "3200" },
+  { value = 4096, label = "4096" },
+  { value = 8192, label = "8192" },
+]

@@ -1,0 +1,16 @@
+id = "x-ai-grok-2-image"
+label = "X Ai Grok 2 Image (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "x-ai/grok-2-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.num_images]
+label = "Num images"
+type = "integer"
+default = 1
+min = 1
+max = 4

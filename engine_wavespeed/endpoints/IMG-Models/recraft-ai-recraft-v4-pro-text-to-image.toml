@@ -1,0 +1,14 @@
+id = "recraft-ai-recraft-v4-pro-text-to-image"
+label = "Recraft Ai Recraft V4 Pro (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "recraft-ai/recraft-v4-pro/text-to-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

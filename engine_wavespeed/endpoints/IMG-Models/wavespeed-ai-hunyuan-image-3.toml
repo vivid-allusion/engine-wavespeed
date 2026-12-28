@@ -1,0 +1,14 @@
+id = "wavespeed-ai-hunyuan-image-3"
+label = "Wavespeed Ai Hunyuan Image 3 (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/hunyuan-image-3"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

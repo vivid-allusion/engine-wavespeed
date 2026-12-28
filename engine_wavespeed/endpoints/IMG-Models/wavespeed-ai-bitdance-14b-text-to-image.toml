@@ -1,0 +1,14 @@
+id = "wavespeed-ai-bitdance-14b-text-to-image"
+label = "Wavespeed Ai Bitdance 14b (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/bitdance-14b/text-to-image"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

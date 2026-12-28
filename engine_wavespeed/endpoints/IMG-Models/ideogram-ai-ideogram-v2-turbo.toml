@@ -1,0 +1,34 @@
+id = "ideogram-ai-ideogram-v2-turbo"
+label = "Ideogram Ai Ideogram V2 Turbo (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "ideogram-ai/ideogram-v2-turbo"
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.aspect_ratio]
+label = "Aspect ratio"
+type = "select"
+default = "1:1"
+options = [
+  { value = "1:1", label = "1:1" },
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+  { value = "4:3", label = "4:3" },
+  { value = "3:4", label = "3:4" },
+]
+
+[params.style]
+label = "Style"
+type = "select"
+default = "Auto"
+options = [
+  { value = "Auto", label = "Auto" },
+  { value = "General", label = "General" },
+  { value = "Realistic", label = "Realistic" },
+  { value = "Design", label = "Design" },
+  { value = "Render 3D", label = "Render 3D" },
+  { value = "Anime", label = "Anime" },
+]
