@@ -1,0 +1,83 @@
+id = "pixverse-pixverse-v5-effects"
+label = "PixVerse V5 Effects (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pixverse/pixverse-v5-effects"
+
+[general]
+kind = "video"
+prompt = "none"
+duration_param_name = "duration"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.effect]
+label = "Effect"
+type = "select"
+default = "Kiss"
+options = [
+  { value = "Baby Arrived", label = "Baby Arrived" },
+  { value = "Bald Swipe", label = "Bald Swipe" },
+  { value = "Bikini Up", label = "Bikini Up" },
+  { value = "BOOM DROP", label = "BOOM DROP" },
+  { value = "Creepy Devil Smile", label = "Creepy Devil Smile" },
+  { value = "Dishes Served", label = "Dishes Served" },
+  { value = "Dragon Evoker", label = "Dragon Evoker" },
+  { value = "Dust Me Away", label = "Dust Me Away" },
+  { value = "Earth Zoom Challenge", label = "Earth Zoom Challenge" },
+  { value = "Eye Zoom Challenge", label = "Eye Zoom Challenge" },
+  { value = "Fin-tastic Mermaid", label = "Fin-tastic Mermaid" },
+  { value = "Ghostface Terror", label = "Ghostface Terror" },
+  { value = "Holy Wings", label = "Holy Wings" },
+  { value = "Hug Your Love", label = "Hug Your Love" },
+  { value = "Huge Cutie", label = "Huge Cutie" },
+  { value = "Kiss", label = "Kiss" },
+  { value = "Kiss Me to Heaven", label = "Kiss Me to Heaven" },
+  { value = "Liquid Metal", label = "Liquid Metal" },
+  { value = "360° Microwave", label = "360° Microwave" },
+  { value = "My Boyfriendsssss", label = "My Boyfriendsssss" },
+  { value = "My Girlfriendssss", label = "My Girlfriendssss" },
+  { value = "Ocean ad", label = "Ocean ad" },
+  { value = "Package Explosion", label = "Package Explosion" },
+  { value = "Drunk Pole Dance", label = "Drunk Pole Dance" },
+  { value = "Punch Face", label = "Punch Face" },
+  { value = "Sharksnap", label = "Sharksnap" },
+  { value = "Skeletal Bae", label = "Skeletal Bae" },
+  { value = "Summoning succubus", label = "Summoning succubus" },
+  { value = "Supermarket AD", label = "Supermarket AD" },
+  { value = "Thunder God", label = "Thunder God" },
+  { value = "Lionfish Venomous", label = "Lionfish Venomous" },
+  { value = "Warmth of Jesus", label = "Warmth of Jesus" },
+  { value = "Werewolf Rage", label = "Werewolf Rage" },
+  { value = "Who’s Arrested?", label = "Who’s Arrested?" },
+  { value = "Zombie Mode", label = "Zombie Mode" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "540p"
+options = [
+  { value = "360p", label = "360p" },
+  { value = "540p", label = "540p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 8, label = "8" },
+]
+
+[params.enable_sound_effects]
+label = "Enable Sound Effects"
+type = "boolean"
+default = true
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"

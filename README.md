@@ -11,7 +11,7 @@ A WaveSpeedAI (https://wavespeed.ai) engine: image, video and audio models throu
   and `kwaivgi/kling-video-o1-std/{text-to-video,image-to-video,reference-to-video,video-edit}`;
 - video, Wan 2.1 video-to-video (`VID-Models/`): `wavespeed-ai/wan-2.1/v2v-{480p,720p}` and each with `-ultra-fast`, `-lora`, `-lora-ultra-fast`;
 - video, PixVerse (`VID-Models/`): `pixverse/pixverse-v6/{text-to-video,image-to-video,transition,extend}`,
-  `pixverse/pixverse-v6-max/{text-to-video,image-to-video}` and `pixverse/pixverse-v7/{text-to-video,image-to-video}`, and `pixverse/pixverse-{v6,v7}/reference-to-video`;
+  `pixverse/pixverse-v6-max/{text-to-video,image-to-video}` and `pixverse/pixverse-v5-{t2v,i2v,transition,effects}`, `pixverse/pixverse-v7/{text-to-video,image-to-video}`, and `pixverse/pixverse-{v6,v7}/reference-to-video`;
 - video, WaveSpeed swap (`VID-Models/`): `wavespeed-ai/video-{face,head,body}-swap`;
 - sound (`AUD-Models/`): `minimax/speech-2.6-turbo`, `elevenlabs/music-v2.5`.
 
