@@ -1,0 +1,14 @@
+id = "minimax-hailuo-02-t2v-pro"
+label = "MiniMax Hailuo 02 T2V Pro (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "minimax/hailuo-02/t2v-pro"
+
+[general]
+kind = "video"
+prompt = "required"
+
+[params.enable_prompt_expansion]
+label = "Enable Prompt Expansion"
+type = "boolean"
+default = false

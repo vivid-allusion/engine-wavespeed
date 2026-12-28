@@ -1,0 +1,26 @@
+id = "minimax-hailuo-02-pro"
+label = "MiniMax Hailuo 02 Pro (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "minimax/hailuo-02/pro"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+duration_param_name = "duration"
+slots = ["image", "last_image"]
+required_slots = ["image"]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 6
+options = [
+  { value = 6, label = "6" },
+]
+
+[params.enable_prompt_expansion]
+label = "Enable Prompt Expansion"
+type = "boolean"
+default = false

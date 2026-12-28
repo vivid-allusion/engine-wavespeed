@@ -1,0 +1,24 @@
+id = "minimax-hailuo-02-t2v-standard"
+label = "MiniMax Hailuo 02 T2V Standard (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "minimax/hailuo-02/t2v-standard"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 6
+options = [
+  { value = 6, label = "6" },
+  { value = 10, label = "10" },
+]
+
+[params.enable_prompt_expansion]
+label = "Enable Prompt Expansion"
+type = "boolean"
+default = false

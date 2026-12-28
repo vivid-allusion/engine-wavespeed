@@ -1,0 +1,17 @@
+id = "minimax-hailuo-2-3-i2v-pro"
+label = "MiniMax Hailuo 2.3 I2V Pro (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "minimax/hailuo-2.3/i2v-pro"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.enable_prompt_expansion]
+label = "Enable Prompt Expansion"
+type = "boolean"
+default = false

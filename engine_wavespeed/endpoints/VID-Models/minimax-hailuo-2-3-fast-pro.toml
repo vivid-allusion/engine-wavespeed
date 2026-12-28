@@ -1,0 +1,31 @@
+id = "minimax-hailuo-2-3-fast-pro"
+label = "MiniMax Hailuo 2.3 Fast Pro (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "minimax/hailuo-2.3/fast-pro"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+duration_param_name = "duration"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 6
+options = [
+  { value = 6, label = "6" },
+]
+
+[params.enable_prompt_expansion]
+label = "Enable Prompt Expansion"
+type = "boolean"
+default = false
+
+[params.go_fast]
+label = "Go Fast"
+type = "boolean"
+default = true
