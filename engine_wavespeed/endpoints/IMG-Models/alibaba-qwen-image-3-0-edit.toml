@@ -1,5 +1,5 @@
 id = "alibaba-qwen-image-3-0-edit"
-label = "Alibaba Qwen Image 3 0 Edit (WaveSpeed)"
+label = "Alibaba Qwen Image 3.0 Edit (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "alibaba/qwen-image-3.0/edit"

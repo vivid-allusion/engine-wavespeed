@@ -1,5 +1,5 @@
 id = "alibaba-wan-2-6-image-edit"
-label = "Alibaba Wan 2 6 Image Edit (WaveSpeed)"
+label = "Alibaba Wan 2.6 Image Edit (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "alibaba/wan-2.6/image-edit"

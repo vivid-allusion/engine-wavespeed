@@ -1,5 +1,5 @@
 id = "google-gemini-2-5-flash-image-edit"
-label = "Google Gemini 2 5 Flash Image Edit (WaveSpeed)"
+label = "Google Gemini 2.5 Flash Image Edit (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "google/gemini-2.5-flash-image/edit"

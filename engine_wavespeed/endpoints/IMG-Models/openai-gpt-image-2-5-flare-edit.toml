@@ -1,5 +1,5 @@
 id = "openai-gpt-image-2-5-flare-edit"
-label = "Openai Gpt Image 2 5 Flare Edit (WaveSpeed)"
+label = "Openai Gpt Image 2.5 Flare Edit (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "openai/gpt-image-2.5-flare/edit"

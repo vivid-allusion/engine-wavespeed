@@ -1,5 +1,5 @@
 id = "x-ai-grok-imagine-image-v2-0-edit"
-label = "X Ai Grok Imagine Image V2 0 Edit (WaveSpeed)"
+label = "X Ai Grok Imagine Image V2.0 Edit (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "x-ai/grok-imagine-image-v2.0/edit"

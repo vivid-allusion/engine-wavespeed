@@ -1,5 +1,5 @@
 id = "bytedance-seedream-v5-0-lite-edit-sequential"
-label = "Bytedance Seedream V5 0 Lite Edit Sequential (WaveSpeed)"
+label = "Bytedance Seedream V5.0 Lite Edit Sequential (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "bytedance/seedream-v5.0-lite/edit-sequential"

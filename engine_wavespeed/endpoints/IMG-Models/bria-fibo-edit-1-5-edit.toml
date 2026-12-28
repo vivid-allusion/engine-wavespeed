@@ -1,5 +1,5 @@
 id = "bria-fibo-edit-1-5-edit"
-label = "Bria Fibo Edit 1 5 Edit (WaveSpeed)"
+label = "Bria Fibo Edit 1.5 Edit (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "bria/fibo-edit-1.5/edit"

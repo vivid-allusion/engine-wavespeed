@@ -1,5 +1,5 @@
 id = "microsoft-mai-image-2-7-edit"
-label = "Microsoft Mai Image 2 7 Edit (WaveSpeed)"
+label = "Microsoft Mai Image 2.7 Edit (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "microsoft/mai-image-2.7/edit"

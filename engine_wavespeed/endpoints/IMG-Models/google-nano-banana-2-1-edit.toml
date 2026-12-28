@@ -1,5 +1,5 @@
 id = "google-nano-banana-2-1-edit"
-label = "Google Nano Banana 2 1 Edit (WaveSpeed)"
+label = "Google Nano Banana 2.1 Edit (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "google/nano-banana-2.1/edit"

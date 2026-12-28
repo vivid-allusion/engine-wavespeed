@@ -1,5 +1,5 @@
 id = "ideogram-ai-ideogram-v4-6-edit"
-label = "Ideogram Ai Ideogram V4 6 Edit (WaveSpeed)"
+label = "Ideogram Ai Ideogram V4.6 Edit (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "ideogram-ai/ideogram-v4.6/edit"

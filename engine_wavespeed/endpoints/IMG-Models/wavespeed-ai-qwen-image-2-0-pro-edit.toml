@@ -1,5 +1,5 @@
 id = "wavespeed-ai-qwen-image-2-0-pro-edit"
-label = "Wavespeed Ai Qwen Image 2 0 Pro Edit (WaveSpeed)"
+label = "Wavespeed Ai Qwen Image 2.0 Pro Edit (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "wavespeed-ai/qwen-image-2.0-pro/edit"

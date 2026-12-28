@@ -1,5 +1,5 @@
 id = "wavespeed-ai-wan-2-2-image-to-image"
-label = "Wavespeed Ai Wan 2 2 Image To Image (WaveSpeed)"
+label = "Wavespeed Ai Wan 2.2 Image To Image (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "wavespeed-ai/wan-2.2/image-to-image"

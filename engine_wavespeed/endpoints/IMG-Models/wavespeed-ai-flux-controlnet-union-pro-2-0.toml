@@ -1,5 +1,5 @@
 id = "wavespeed-ai-flux-controlnet-union-pro-2-0"
-label = "Wavespeed Ai Flux Controlnet Union Pro 2 0 (WaveSpeed)"
+label = "Wavespeed Ai Flux Controlnet Union Pro 2.0 (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "wavespeed-ai/flux-controlnet-union-pro-2.0"

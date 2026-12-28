@@ -1,5 +1,5 @@
 id = "bytedance-seedream-v5-0-lite-edit"
-label = "Bytedance Seedream V5 0 Lite Edit (WaveSpeed)"
+label = "Bytedance Seedream V5.0 Lite Edit (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "bytedance/seedream-v5.0-lite/edit"

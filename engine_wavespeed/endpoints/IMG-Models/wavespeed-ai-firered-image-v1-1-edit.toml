@@ -1,5 +1,5 @@
 id = "wavespeed-ai-firered-image-v1-1-edit"
-label = "Wavespeed Ai Firered Image V1 1 Edit (WaveSpeed)"
+label = "Wavespeed Ai Firered Image V1.1 Edit (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "wavespeed-ai/firered-image-v1.1/edit"

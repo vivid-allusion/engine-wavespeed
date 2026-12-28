@@ -1,5 +1,5 @@
 id = "sourceful-riverflow-2-0-pro-edit"
-label = "Sourceful Riverflow 2 0 Pro Edit (WaveSpeed)"
+label = "Sourceful Riverflow 2.0 Pro Edit (WaveSpeed)"
 category = "IMG"
 platform = "wavespeed"
 endpoint = "sourceful/riverflow-2.0-pro/edit"
