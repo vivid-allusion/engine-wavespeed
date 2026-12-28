@@ -1,0 +1,23 @@
+id = "wavespeed-ai-video-upscaler"
+label = "Video Upscaler (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-upscaler"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.target_resolution]
+label = "Target Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2K" },
+  { value = "4k", label = "4K" },
+]
