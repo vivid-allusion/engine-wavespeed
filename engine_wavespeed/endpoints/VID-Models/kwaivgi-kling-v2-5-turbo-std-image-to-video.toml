@@ -1,0 +1,22 @@
+id = "kwaivgi-kling-v2-5-turbo-std-image-to-video"
+label = "Kling 2.5 Turbo Std Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-v2.5-turbo-std/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+duration_param_name = "duration"
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 10, label = "10" },
+]
