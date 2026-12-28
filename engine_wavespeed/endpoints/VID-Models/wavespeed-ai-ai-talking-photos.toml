@@ -1,0 +1,25 @@
+id = "wavespeed-ai-ai-talking-photos"
+label = "AI Talking Photos (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-talking-photos"
+
+[general]
+kind = "video"
+prompt = "required"
+prompt_param = "text"
+duration_param_name = "duration"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 5
+max = 15
+
+[params.seed]
+label = "Seed"
+type = "integer"

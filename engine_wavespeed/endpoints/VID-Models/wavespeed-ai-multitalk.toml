@@ -1,0 +1,16 @@
+id = "wavespeed-ai-multitalk"
+label = "MultiTalk (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/multitalk"
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "image"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]
+
+[params.seed]
+label = "Seed"
+type = "integer"

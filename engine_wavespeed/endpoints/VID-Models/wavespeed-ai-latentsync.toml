@@ -1,0 +1,11 @@
+id = "wavespeed-ai-latentsync"
+label = "LatentSync (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/latentsync"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "audio"]
+required_slots = ["video", "audio"]

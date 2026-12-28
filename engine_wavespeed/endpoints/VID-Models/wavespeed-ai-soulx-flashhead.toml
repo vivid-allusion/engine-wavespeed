@@ -1,0 +1,25 @@
+id = "wavespeed-ai-soulx-flashhead"
+label = "SoulX FlashHead (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/soulx-flashhead"
+
+[general]
+kind = "video"
+prompt = "none"
+image_url_param = "image"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
