@@ -1,0 +1,34 @@
+id = "seedance-2-5-image-to-video-turbo"
+label = "Seedance 2.5 Image To Video Turbo (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/seedance-2.5/image-to-video-turbo"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+end_image_param = "last_image"
+required_slots = ["image"]
+duration_param_name = "duration"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 4
+max = 30
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true
