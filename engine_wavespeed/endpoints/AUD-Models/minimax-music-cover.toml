@@ -1,0 +1,11 @@
+id = "minimax-music-cover"
+label = "MiniMax Music Cover (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "minimax/music-cover"
+
+[general]
+kind = "audio"
+prompt = "required"
+image_url_param = "audio"
+required_slots = ["audio"]

@@ -1,0 +1,9 @@
+id = "google-lyria-3-clip-music"
+label = "Google Lyria 3 Clip (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "google/lyria-3-clip/music"
+
+[general]
+kind = "audio"
+prompt = "required"

@@ -1,0 +1,25 @@
+id = "ace-music-ace-music-v1-1-preview"
+label = "ACE Music v1.1 Preview (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "ace-music/ace-music-v1.1-preview"
+
+[general]
+kind = "audio"
+prompt = "required"
+
+[params.duration]
+label = "Duration"
+type = "integer"
+min = 30
+max = 360
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp3"
+options = [
+  { value = "mp3", label = "mp3" },
+  { value = "wav", label = "wav" },
+  { value = "flac", label = "flac" },
+]

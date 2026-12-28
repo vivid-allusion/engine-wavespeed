@@ -1,0 +1,17 @@
+id = "wavespeed-ai-ace-step"
+label = "ACE-Step (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ace-step"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "tags"
+
+[params.duration]
+label = "Duration"
+type = "number"
+default = 60
+min = 5
+max = 240

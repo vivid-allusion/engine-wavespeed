@@ -1,0 +1,10 @@
+id = "wavespeed-ai-heartmula-generate-music"
+label = "HeartMuLa Generate Music (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/heartmula/generate-music"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "lyrics"

@@ -1,0 +1,39 @@
+id = "elevenlabs-music-v2"
+label = "ElevenLabs Music v2 (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "elevenlabs/music-v2"
+
+[general]
+kind = "audio"
+prompt = "required"
+
+[params.force_instrumental]
+label = "Force Instrumental"
+type = "boolean"
+default = false
+
+[params.music_length_ms]
+label = "Music Length (ms)"
+type = "integer"
+default = 30000
+min = 3000
+max = 600000
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp3_48000_192"
+options = [
+  { value = "mp3_22050_32", label = "mp3_22050_32" },
+  { value = "mp3_24000_48", label = "mp3_24000_48" },
+  { value = "mp3_44100_32", label = "mp3_44100_32" },
+  { value = "mp3_44100_64", label = "mp3_44100_64" },
+  { value = "mp3_44100_96", label = "mp3_44100_96" },
+  { value = "mp3_44100_128", label = "mp3_44100_128" },
+  { value = "mp3_44100_192", label = "mp3_44100_192" },
+  { value = "mp3_48000_128", label = "mp3_48000_128" },
+  { value = "mp3_48000_192", label = "mp3_48000_192" },
+  { value = "mp3_48000_240", label = "mp3_48000_240" },
+  { value = "mp3_48000_320", label = "mp3_48000_320" },
+]

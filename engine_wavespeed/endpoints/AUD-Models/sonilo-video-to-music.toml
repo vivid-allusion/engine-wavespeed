@@ -1,0 +1,11 @@
+id = "sonilo-video-to-music"
+label = "Sonilo Video to Music (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "sonilo/video-to-music"
+
+[general]
+kind = "audio"
+prompt = "optional"
+image_url_param = "video"
+required_slots = ["video"]

@@ -1,0 +1,22 @@
+id = "wavespeed-ai-ace-step-1-5"
+label = "ACE-Step 1.5 (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ace-step-1.5"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "tags"
+
+[params.duration]
+label = "Duration"
+type = "number"
+default = 60
+min = 5
+max = 240
+
+[params.lyrics]
+label = "Lyrics"
+type = "text"
+default = "[Instrumental]"

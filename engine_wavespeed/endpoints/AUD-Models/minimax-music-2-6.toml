@@ -1,0 +1,37 @@
+id = "minimax-music-2-6"
+label = "MiniMax Music 2.6 (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "minimax/music-2.6"
+
+[general]
+kind = "audio"
+prompt = "required"
+
+[params.bitrate]
+label = "Bitrate"
+type = "select"
+default = 256000
+options = [
+  { value = 60000, label = "60000" },
+  { value = 32000, label = "32000" },
+  { value = 64000, label = "64000" },
+  { value = 128000, label = "128000" },
+  { value = 256000, label = "256000" },
+]
+
+[params.is_instrumental]
+label = "Is Instrumental"
+type = "boolean"
+default = false
+
+[params.sample_rate]
+label = "Sample Rate"
+type = "select"
+default = 44100
+options = [
+  { value = 16000, label = "16000" },
+  { value = 24000, label = "24000" },
+  { value = 32000, label = "32000" },
+  { value = 44100, label = "44100" },
+]

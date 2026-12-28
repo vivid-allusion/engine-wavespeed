@@ -1,0 +1,50 @@
+id = "wavespeed-ai-song-generation"
+label = "Song Generation (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/song-generation"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "lyrics"
+
+[params.genre]
+label = "Genre"
+type = "select"
+default = "Auto"
+options = [
+  { value = "Pop", label = "Pop" },
+  { value = "R&B", label = "R&B" },
+  { value = "Dance", label = "Dance" },
+  { value = "Jazz", label = "Jazz" },
+  { value = "Folk", label = "Folk" },
+  { value = "Rock", label = "Rock" },
+  { value = "Chinese Style", label = "Chinese Style" },
+  { value = "Chinese Tradition", label = "Chinese Tradition" },
+  { value = "Metal", label = "Metal" },
+  { value = "Reggae", label = "Reggae" },
+  { value = "Chinese Opera", label = "Chinese Opera" },
+  { value = "Auto", label = "Auto" },
+]
+
+[params.guidance_scale]
+label = "Guidance Scale"
+type = "number"
+default = 1.5
+min = 0.1
+max = 3
+
+[params.temperature]
+label = "Temperature"
+type = "number"
+default = 0.9
+min = 0.1
+max = 2
+
+[params.top_k]
+label = "Top K"
+type = "integer"
+default = 50
+min = 1
+max = 100

@@ -1,0 +1,19 @@
+id = "mureka-ai-mureka-v9-5-prompt-to-song"
+label = "Mureka v9.5 Prompt to Song (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "mureka-ai/mureka-v9.5/prompt-to-song"
+
+[general]
+kind = "audio"
+prompt = "required"
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp3"
+options = [
+  { value = "mp3", label = "mp3" },
+  { value = "wav", label = "wav" },
+  { value = "flac", label = "flac" },
+]

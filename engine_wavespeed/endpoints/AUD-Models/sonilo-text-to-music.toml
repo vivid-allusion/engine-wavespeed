@@ -1,0 +1,16 @@
+id = "sonilo-text-to-music"
+label = "Sonilo Text to Music (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "sonilo/text-to-music"
+
+[general]
+kind = "audio"
+prompt = "required"
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 30
+min = 5
+max = 360
