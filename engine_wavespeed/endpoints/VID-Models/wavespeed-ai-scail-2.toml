@@ -1,0 +1,35 @@
+id = "wavespeed-ai-scail-2"
+label = "SCAIL 2 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/scail-2"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["image", "video"]
+required_slots = ["image", "video"]
+image_url_param = "video"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "480p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
+
+
+[params.mode]
+label = "Mode"
+type = "select"
+default = "animate"
+options = [
+  { value = "animate", label = "Animate" },
+  { value = "replace", label = "Replace" },
+]

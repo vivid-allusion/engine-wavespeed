@@ -1,0 +1,8 @@
+platform: wavespeed
+media_type: video
+endpoint: "wavespeed-ai/steady-dancer"
+description: "Steady Dancer (WaveSpeed)"
+parameters:
+  resolution: "480p"
+prompt_prefix: ""
+prompt_suffix: ""

@@ -1,0 +1,26 @@
+id = "wavespeed-ai-scail"
+label = "SCAIL (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/scail"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["image", "video"]
+required_slots = ["image", "video"]
+image_url_param = "video"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "480p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
+
