@@ -1,0 +1,31 @@
+id = "luma-ray-2-i2v"
+label = "Luma Ray 2 Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "luma/ray-2-i2v"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.size]
+label = "Size"
+type = "select"
+default = "1280*720"
+options = [
+  { value = "1280*720", label = "1280*720" },
+  { value = "720*1280", label = "720*1280" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 10, label = "10" },
+]
