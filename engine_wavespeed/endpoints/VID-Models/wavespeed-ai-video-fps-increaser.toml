@@ -1,0 +1,12 @@
+id = "wavespeed-ai-video-fps-increaser"
+label = "Video FPS Increaser (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-fps-increaser"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
