@@ -39,3 +39,13 @@ def test_the_nine_kling_o1_models_are_video_with_a_choice_of_5_or_10_seconds_for
     assert all(specs[m].category == "VID" and specs[m].label.endswith("(WaveSpeed)") for m in o1)
     duration = specs["kwaivgi/kling-video-o1/text-to-video"].params["duration"]
     assert duration["type"] == "select" and [o["value"] for o in duration["options"]] == [5, 10]
+
+
+def test_the_video_outpainter_and_fps_increaser_take_a_clip_and_their_own_settings():
+    specs = {s.model: s for s in load_catalog().specs()}
+    outpainter = specs["wavespeed-ai/video-outpainter"]
+    assert set(outpainter.params) == {"aspect_ratio", "target_resolution", "seed"}
+    assert outpainter.params["aspect_ratio"]["default"] == "auto"
+    assert outpainter.params["target_resolution"]["default"] == "720p"
+    assert "default" not in outpainter.params["seed"]
+    assert not specs["wavespeed-ai/video-fps-increaser"].params
