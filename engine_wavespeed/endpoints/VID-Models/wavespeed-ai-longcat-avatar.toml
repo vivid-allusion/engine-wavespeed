@@ -1,0 +1,25 @@
+id = "wavespeed-ai-longcat-avatar"
+label = "LongCat Avatar (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/longcat-avatar"
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "image"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "480p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"

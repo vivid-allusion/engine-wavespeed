@@ -1,0 +1,35 @@
+id = "wavespeed-ai-longcat-avatar-1-5-multi"
+label = "LongCat Avatar 1.5 Multi (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/longcat-avatar-1.5/multi"
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "image"
+slots = ["image", "left_audio", "right_audio"]
+required_slots = ["image", "left_audio", "right_audio"]
+
+[params.order]
+label = "Order"
+type = "select"
+default = "meanwhile"
+options = [
+  { value = "meanwhile", label = "Meanwhile" },
+  { value = "left_right", label = "Left, then right" },
+  { value = "right_left", label = "Right, then left" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "480p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
