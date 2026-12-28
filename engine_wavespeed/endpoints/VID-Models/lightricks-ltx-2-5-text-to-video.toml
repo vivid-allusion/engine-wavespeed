@@ -1,0 +1,41 @@
+id = "lightricks-ltx-2-5-text-to-video"
+label = "LTX 2.5 Text To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "lightricks/ltx-2.5/text-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "16:9"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 5
+max = 20
+
+[params.seed]
+label = "Seed"
+type = "integer"

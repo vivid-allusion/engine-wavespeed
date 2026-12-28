@@ -1,0 +1,23 @@
+id = "lightricks-ltx-2-retake"
+label = "LTX 2 Retake (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "lightricks/ltx-2-retake"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "video"
+slots = ["video"]
+required_slots = ["video"]
+
+[params.mode]
+label = "Mode"
+type = "select"
+default = "replace_audio_and_video"
+options = [
+  { value = "replace_audio_and_video", label = "replace_audio_and_video" },
+  { value = "replace_audio", label = "replace_audio" },
+  { value = "replace_video", label = "replace_video" },
+]
