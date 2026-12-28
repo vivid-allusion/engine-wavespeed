@@ -1,0 +1,40 @@
+id = "wavespeed-ai-wan-2-2-image-to-video-lora"
+label = "Wan 2.2 Image To Video LoRA (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/wan-2.2/image-to-video-lora"
+description = "Wan 2.2 Image To Video LoRA."
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+duration_param_name = "duration"
+slots = ["image", "last_image"]
+required_slots = ["image"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "480p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 8, label = "8" },
+]
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.seed]
+label = "Seed"
+type = "integer"

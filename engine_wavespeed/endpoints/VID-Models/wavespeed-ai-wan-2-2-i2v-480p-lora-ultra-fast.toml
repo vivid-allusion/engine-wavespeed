@@ -1,0 +1,31 @@
+id = "wavespeed-ai-wan-2-2-i2v-480p-lora-ultra-fast"
+label = "Wan 2.2 Image To Video 480p LoRA Ultra Fast (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/wan-2.2/i2v-480p-lora-ultra-fast"
+description = "Wan 2.2 Image To Video 480p LoRA Ultra Fast."
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+duration_param_name = "duration"
+slots = ["image", "last_image"]
+required_slots = ["image"]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 8, label = "8" },
+]
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.seed]
+label = "Seed"
+type = "integer"
