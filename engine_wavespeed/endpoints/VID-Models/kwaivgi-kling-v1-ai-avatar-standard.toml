@@ -1,0 +1,11 @@
+id = "kwaivgi-kling-v1-ai-avatar-standard"
+label = "Kling v1 AI Avatar Standard (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-v1-ai-avatar-standard"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]

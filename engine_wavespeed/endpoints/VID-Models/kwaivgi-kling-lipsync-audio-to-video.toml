@@ -1,0 +1,11 @@
+id = "kwaivgi-kling-lipsync-audio-to-video"
+label = "Kling Lipsync (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-lipsync/audio-to-video"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "audio"]
+required_slots = ["video", "audio"]
