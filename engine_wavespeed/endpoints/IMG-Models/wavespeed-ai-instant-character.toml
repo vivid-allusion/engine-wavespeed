@@ -1,0 +1,15 @@
+id = "wavespeed-ai-instant-character"
+label = "Wavespeed Ai Instant Character (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/instant-character"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

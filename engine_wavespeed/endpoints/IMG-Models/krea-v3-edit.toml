@@ -1,0 +1,38 @@
+id = "krea-v3-edit"
+label = "Krea V3 Edit (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "krea/v3/edit"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "images"
+media_lists = ["images"]
+
+[params.model]
+label = "Model"
+type = "select"
+default = "berry"
+options = [
+  { value = "berry", label = "berry" },
+  { value = "jam", label = "jam" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "png"
+options = [
+  { value = "png", label = "png" },
+  { value = "jpeg", label = "jpeg" },
+]
+
+[params.reasoning_level]
+label = "Reasoning level"
+type = "select"
+default = "low"
+options = [
+  { value = "low", label = "low" },
+  { value = "medium", label = "medium" },
+]

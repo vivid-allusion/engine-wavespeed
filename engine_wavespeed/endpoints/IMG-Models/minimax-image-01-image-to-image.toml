@@ -1,0 +1,27 @@
+id = "minimax-image-01-image-to-image"
+label = "Minimax Image 01 Image To Image (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "minimax/image-01/image-to-image"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"
+
+[params.num_images]
+label = "Num images"
+type = "integer"
+default = 1
+min = 1
+max = 9
+
+[params.prompt_optimizer]
+label = "Prompt optimizer"
+type = "boolean"
+default = false
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

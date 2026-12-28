@@ -1,0 +1,10 @@
+id = "luma-photon-modify"
+label = "Luma Photon Modify (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "luma/photon-modify"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"

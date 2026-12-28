@@ -1,0 +1,42 @@
+id = "wavespeed-ai-qwen-image-edit-multiple-angles"
+label = "Wavespeed Ai Qwen Image Edit Multiple Angles (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/qwen-image/edit-multiple-angles"
+
+[general]
+kind = "image"
+prompt = "optional"
+image_url_param = "images"
+media_lists = ["images"]
+
+[params.distance]
+label = "Distance"
+type = "integer"
+default = 1
+min = 0
+max = 2
+
+[params.horizontal_angle]
+label = "Horizontal angle"
+type = "integer"
+default = 0
+min = 0
+max = 359
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]
+
+[params.vertical_angle]
+label = "Vertical angle"
+type = "integer"
+default = 0
+min = -30
+max = 60

@@ -1,0 +1,38 @@
+id = "google-nano-banana-pro-edit-multi"
+label = "Google Nano Banana Pro Edit Multi (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "google/nano-banana-pro/edit-multi"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "images"
+media_lists = ["images"]
+
+[params.aspect_ratio]
+label = "Aspect ratio"
+type = "select"
+options = [
+  { value = "3:2", label = "3:2" },
+  { value = "2:3", label = "2:3" },
+  { value = "3:4", label = "3:4" },
+  { value = "4:3", label = "4:3" },
+]
+
+[params.num_images]
+label = "Num images"
+type = "select"
+default = 2
+options = [
+  { value = 2, label = "2" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "png"
+options = [
+  { value = "png", label = "png" },
+  { value = "jpeg", label = "jpeg" },
+]

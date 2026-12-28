@@ -1,0 +1,10 @@
+id = "recraft-ai-recraft-vectorize-pro-image-to-vector"
+label = "Recraft Ai Recraft Vectorize Pro Image To Vector (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "recraft-ai/recraft-vectorize-pro/image-to-vector"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"

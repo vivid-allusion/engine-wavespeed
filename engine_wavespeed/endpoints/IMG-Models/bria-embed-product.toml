@@ -1,0 +1,10 @@
+id = "bria-embed-product"
+label = "Bria Embed Product (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/embed-product"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"

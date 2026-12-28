@@ -1,0 +1,10 @@
+id = "x-ai-grok-imagine-image-edit"
+label = "X Ai Grok Imagine Image Edit (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "x-ai/grok-imagine-image/edit"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"

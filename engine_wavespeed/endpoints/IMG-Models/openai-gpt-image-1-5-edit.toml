@@ -1,0 +1,60 @@
+id = "openai-gpt-image-1-5-edit"
+label = "Openai Gpt Image 1 5 Edit (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "openai/gpt-image-1.5/edit"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "images"
+media_lists = ["images"]
+
+[params.background]
+label = "Background"
+type = "select"
+default = "opaque"
+options = [
+  { value = "auto", label = "auto" },
+  { value = "transparent", label = "transparent" },
+  { value = "opaque", label = "opaque" },
+]
+
+[params.input_fidelity]
+label = "Input fidelity"
+type = "select"
+default = "high"
+options = [
+  { value = "low", label = "low" },
+  { value = "high", label = "high" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+]
+
+[params.quality]
+label = "Quality"
+type = "select"
+default = "medium"
+options = [
+  { value = "low", label = "low" },
+  { value = "medium", label = "medium" },
+  { value = "high", label = "high" },
+]
+
+[params.size]
+label = "Size"
+type = "select"
+default = "auto"
+options = [
+  { value = "auto", label = "auto" },
+  { value = "1024*1024", label = "1024*1024" },
+  { value = "1024*1536", label = "1024*1536" },
+  { value = "1536*1024", label = "1536*1024" },
+]

@@ -1,0 +1,37 @@
+id = "wavespeed-ai-flux-fill-dev"
+label = "Wavespeed Ai Flux Fill Dev (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/flux-fill-dev"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"
+end_image_param = "mask_image"
+
+[params.guidance_scale]
+label = "Guidance scale"
+type = "number"
+default = 30
+min = 28
+max = 35
+
+[params.num_images]
+label = "Num images"
+type = "integer"
+default = 1
+min = 1
+max = 4
+
+[params.num_inference_steps]
+label = "Num inference steps"
+type = "integer"
+default = 28
+min = 1
+max = 50
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

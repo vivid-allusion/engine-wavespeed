@@ -1,0 +1,19 @@
+id = "ideogram-ai-ideogram-vector-image-to-vector"
+label = "Ideogram Ai Ideogram Vector Image To Vector (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "ideogram-ai/ideogram-vector/image-to-vector"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.mode]
+label = "Mode"
+type = "select"
+default = "default"
+options = [
+  { value = "default", label = "default" },
+  { value = "simple", label = "simple" },
+]

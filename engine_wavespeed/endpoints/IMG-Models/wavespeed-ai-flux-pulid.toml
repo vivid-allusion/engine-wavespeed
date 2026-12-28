@@ -1,0 +1,32 @@
+id = "wavespeed-ai-flux-pulid"
+label = "Wavespeed Ai Flux Pulid (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/flux-pulid"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"
+
+[params.guidance_scale]
+label = "Guidance scale"
+type = "number"
+default = 3.5
+min = 0
+max = 20
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]
+
+[params.size]
+label = "Size"
+type = "text"
+default = "1024*1024"

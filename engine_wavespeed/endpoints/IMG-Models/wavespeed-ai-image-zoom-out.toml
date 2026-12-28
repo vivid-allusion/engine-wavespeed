@@ -1,0 +1,20 @@
+id = "wavespeed-ai-image-zoom-out"
+label = "Wavespeed Ai Image Zoom Out (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/image-zoom-out"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]

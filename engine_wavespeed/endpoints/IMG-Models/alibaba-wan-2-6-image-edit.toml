@@ -1,0 +1,16 @@
+id = "alibaba-wan-2-6-image-edit"
+label = "Alibaba Wan 2 6 Image Edit (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "alibaba/wan-2.6/image-edit"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "images"
+media_lists = ["images"]
+
+[params.enable_prompt_expansion]
+label = "Enable prompt expansion"
+type = "boolean"
+default = false

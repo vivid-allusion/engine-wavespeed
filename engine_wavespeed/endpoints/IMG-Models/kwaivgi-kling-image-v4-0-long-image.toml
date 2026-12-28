@@ -1,0 +1,49 @@
+id = "kwaivgi-kling-image-v4-0-long-image"
+label = "Kwaivgi Kling Image V4 0 Long Image (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-image-v4.0/long-image"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "images"
+media_lists = ["images"]
+
+[params.length]
+label = "Length"
+type = "select"
+default = "medium"
+options = [
+  { value = "short", label = "short" },
+  { value = "medium", label = "medium" },
+  { value = "long", label = "long" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "png"
+options = [
+  { value = "png", label = "png" },
+  { value = "jpeg", label = "jpeg" },
+  { value = "webp", label = "webp" },
+]
+
+[params.page_type]
+label = "Page type"
+type = "select"
+default = "ecommerce"
+options = [
+  { value = "ecommerce", label = "ecommerce" },
+  { value = "webpage", label = "webpage" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1k"
+options = [
+  { value = "1k", label = "1k" },
+  { value = "2k", label = "2k" },
+]

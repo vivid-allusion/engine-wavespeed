@@ -1,0 +1,27 @@
+id = "bytedance-seedream-v5-0-lite-edit-sequential"
+label = "Bytedance Seedream V5 0 Lite Edit Sequential (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bytedance/seedream-v5.0-lite/edit-sequential"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "images"
+media_lists = ["images"]
+
+[params.max_images]
+label = "Max images"
+type = "integer"
+default = 1
+min = 1
+max = 15
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+]

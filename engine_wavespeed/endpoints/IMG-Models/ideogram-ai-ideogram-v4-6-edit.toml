@@ -1,0 +1,53 @@
+id = "ideogram-ai-ideogram-v4-6-edit"
+label = "Ideogram Ai Ideogram V4 6 Edit (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "ideogram-ai/ideogram-v4.6/edit"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"
+
+[params.aspect_ratio]
+label = "Aspect ratio"
+type = "select"
+options = [
+  { value = "1:1", label = "1:1" },
+  { value = "4:3", label = "4:3" },
+  { value = "3:4", label = "3:4" },
+  { value = "3:2", label = "3:2" },
+  { value = "2:3", label = "2:3" },
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+]
+
+[params.edit_precision]
+label = "Edit precision"
+type = "select"
+default = "regular"
+options = [
+  { value = "regular", label = "regular" },
+  { value = "high", label = "high" },
+]
+
+[params.quality]
+label = "Quality"
+type = "select"
+default = "medium"
+options = [
+  { value = "very_low", label = "very_low" },
+  { value = "low", label = "low" },
+  { value = "medium", label = "medium" },
+  { value = "high", label = "high" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1k"
+options = [
+  { value = "1k", label = "1k" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]

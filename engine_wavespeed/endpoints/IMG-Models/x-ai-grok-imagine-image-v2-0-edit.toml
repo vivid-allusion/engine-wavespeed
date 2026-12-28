@@ -1,0 +1,29 @@
+id = "x-ai-grok-imagine-image-v2-0-edit"
+label = "X Ai Grok Imagine Image V2 0 Edit (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "x-ai/grok-imagine-image-v2.0/edit"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "images"
+media_lists = ["images"]
+
+[params.quality]
+label = "Quality"
+type = "select"
+default = "medium"
+options = [
+  { value = "low", label = "low" },
+  { value = "medium", label = "medium" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "2k"
+options = [
+  { value = "1k", label = "1k" },
+  { value = "2k", label = "2k" },
+]

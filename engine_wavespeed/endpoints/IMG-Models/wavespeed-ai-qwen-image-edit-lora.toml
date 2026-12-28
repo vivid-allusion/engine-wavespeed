@@ -1,0 +1,20 @@
+id = "wavespeed-ai-qwen-image-edit-lora"
+label = "Wavespeed Ai Qwen Image Edit Lora (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/qwen-image/edit-lora"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]

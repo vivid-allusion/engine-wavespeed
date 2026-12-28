@@ -1,0 +1,19 @@
+id = "luma-uni-v1-edit"
+label = "Luma Uni V1 Edit (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "luma/uni-v1/edit"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+]

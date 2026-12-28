@@ -1,0 +1,11 @@
+id = "wavespeed-ai-flux-2-klein-4b-edit-lora"
+label = "Wavespeed Ai Flux 2 Klein 4b Edit Lora (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/flux-2-klein-4b/edit-lora"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "images"
+media_lists = ["images"]

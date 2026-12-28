@@ -1,0 +1,11 @@
+id = "bria-fibo-edit-genfill"
+label = "Bria Fibo Edit Genfill (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/fibo-edit/genfill"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"
+end_image_param = "mask_image"

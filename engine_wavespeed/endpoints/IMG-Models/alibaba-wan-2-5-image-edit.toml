@@ -1,0 +1,11 @@
+id = "alibaba-wan-2-5-image-edit"
+label = "Alibaba Wan 2 5 Image Edit (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "alibaba/wan-2.5/image-edit"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "images"
+media_lists = ["images"]

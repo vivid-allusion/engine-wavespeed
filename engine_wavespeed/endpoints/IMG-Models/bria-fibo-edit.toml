@@ -1,0 +1,11 @@
+id = "bria-fibo-edit"
+label = "Bria Fibo Edit (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/fibo/edit"
+
+[general]
+kind = "image"
+prompt = "optional"
+image_url_param = "images"
+media_lists = ["images"]

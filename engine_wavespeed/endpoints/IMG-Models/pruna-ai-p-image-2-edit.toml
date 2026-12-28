@@ -1,0 +1,79 @@
+id = "pruna-ai-p-image-2-edit"
+label = "Pruna Ai P Image 2 Edit (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "pruna-ai/p-image-2/edit"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "images"
+media_lists = ["images"]
+
+[params.aspect_ratio]
+label = "Aspect ratio"
+type = "select"
+options = [
+  { value = "1:1", label = "1:1" },
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+  { value = "4:3", label = "4:3" },
+  { value = "3:4", label = "3:4" },
+  { value = "3:2", label = "3:2" },
+  { value = "2:3", label = "2:3" },
+]
+
+[params.background]
+label = "Background"
+type = "select"
+default = "auto"
+options = [
+  { value = "auto", label = "auto" },
+  { value = "transparent", label = "transparent" },
+]
+
+[params.megapixels]
+label = "Megapixels"
+type = "select"
+default = 1
+options = [
+  { value = 1, label = "1" },
+  { value = 2, label = "2" },
+  { value = 4, label = "4" },
+  { value = 8, label = "8" },
+]
+
+[params.mode]
+label = "Mode"
+type = "select"
+default = "quality"
+options = [
+  { value = "quality", label = "quality" },
+  { value = "speed", label = "speed" },
+  { value = "cost", label = "cost" },
+  { value = "max", label = "max" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]
+
+[params.precision]
+label = "Precision"
+type = "select"
+default = "balanced"
+options = [
+  { value = "balanced", label = "balanced" },
+  { value = "high", label = "high" },
+]
+
+[params.prompt_upsampling]
+label = "Prompt upsampling"
+type = "boolean"
+default = false
