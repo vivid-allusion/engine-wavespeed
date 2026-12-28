@@ -1,0 +1,233 @@
+id = "veed-subtitles"
+label = "Veed Subtitles (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "veed/subtitles"
+
+[general]
+kind = "video"
+prompt = "none"
+image_url_param = "video"
+slots = ["video", "file"]
+required_slots = ["video"]
+
+[params.target_resolution]
+label = "Target Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.preset]
+label = "Preset"
+type = "select"
+default = "simple"
+options = [
+  { value = "simple", label = "simple" },
+  { value = "plain", label = "plain" },
+  { value = "glass", label = "glass" },
+  { value = "whisper", label = "whisper" },
+  { value = "glide2", label = "glide2" },
+  { value = "fusion", label = "fusion" },
+  { value = "glide", label = "glide" },
+  { value = "terminal", label = "terminal" },
+  { value = "handwritten", label = "handwritten" },
+  { value = "backdrop", label = "backdrop" },
+  { value = "backdrop2", label = "backdrop2" },
+  { value = "beans", label = "beans" },
+  { value = "corpo", label = "corpo" },
+  { value = "boo", label = "boo" },
+  { value = "shadeplay", label = "shadeplay" },
+  { value = "casper", label = "casper" },
+  { value = "capri", label = "capri" },
+  { value = "lowkey", label = "lowkey" },
+  { value = "vinta", label = "vinta" },
+  { value = "diego", label = "diego" },
+  { value = "ali", label = "ali" },
+  { value = "slay", label = "slay" },
+  { value = "kitty", label = "kitty" },
+  { value = "hustle", label = "hustle" },
+  { value = "karl", label = "karl" },
+  { value = "sprout", label = "sprout" },
+  { value = "flex", label = "flex" },
+  { value = "mint", label = "mint" },
+  { value = "rizz", label = "rizz" },
+  { value = "vegas", label = "vegas" },
+]
+
+[params.position]
+label = "Position"
+type = "select"
+default = "bottom"
+options = [
+  { value = "top", label = "top" },
+  { value = "center", label = "center" },
+  { value = "bottom", label = "bottom" },
+]
+
+[params.shadow]
+label = "Shadow"
+type = "select"
+default = "mid"
+options = [
+  { value = "none", label = "none" },
+  { value = "min", label = "min" },
+  { value = "mid", label = "mid" },
+  { value = "max", label = "max" },
+]
+
+[params.language]
+label = "Language"
+type = "select"
+options = [
+  { value = "af-ZA", label = "af-ZA" },
+  { value = "am-ET", label = "am-ET" },
+  { value = "ar-AE", label = "ar-AE" },
+  { value = "ar-BH", label = "ar-BH" },
+  { value = "ar-DZ", label = "ar-DZ" },
+  { value = "ar-EG", label = "ar-EG" },
+  { value = "ar-IL", label = "ar-IL" },
+  { value = "ar-IQ", label = "ar-IQ" },
+  { value = "ar-JO", label = "ar-JO" },
+  { value = "ar-KW", label = "ar-KW" },
+  { value = "ar-LB", label = "ar-LB" },
+  { value = "ar-MA", label = "ar-MA" },
+  { value = "ar-MR", label = "ar-MR" },
+  { value = "ar-OM", label = "ar-OM" },
+  { value = "ar-PS", label = "ar-PS" },
+  { value = "ar-QA", label = "ar-QA" },
+  { value = "ar-SA", label = "ar-SA" },
+  { value = "ar-TN", label = "ar-TN" },
+  { value = "ar-YE", label = "ar-YE" },
+  { value = "az-AZ", label = "az-AZ" },
+  { value = "bg-BG", label = "bg-BG" },
+  { value = "bn-BD", label = "bn-BD" },
+  { value = "bn-IN", label = "bn-IN" },
+  { value = "bs-BA", label = "bs-BA" },
+  { value = "ca-ES", label = "ca-ES" },
+  { value = "cs-CZ", label = "cs-CZ" },
+  { value = "cy-GB", label = "cy-GB" },
+  { value = "da-DK", label = "da-DK" },
+  { value = "de-AT", label = "de-AT" },
+  { value = "de-CH", label = "de-CH" },
+  { value = "de-DE", label = "de-DE" },
+  { value = "el-GR", label = "el-GR" },
+  { value = "en-AU", label = "en-AU" },
+  { value = "en-CA", label = "en-CA" },
+  { value = "en-GB", label = "en-GB" },
+  { value = "en-GH", label = "en-GH" },
+  { value = "en-HK", label = "en-HK" },
+  { value = "en-IE", label = "en-IE" },
+  { value = "en-IN", label = "en-IN" },
+  { value = "en-KE", label = "en-KE" },
+  { value = "en-NG", label = "en-NG" },
+  { value = "en-NZ", label = "en-NZ" },
+  { value = "en-PH", label = "en-PH" },
+  { value = "en-PK", label = "en-PK" },
+  { value = "en-SG", label = "en-SG" },
+  { value = "en-TZ", label = "en-TZ" },
+  { value = "en-US", label = "en-US" },
+  { value = "en-ZA", label = "en-ZA" },
+  { value = "es-AR", label = "es-AR" },
+  { value = "es-BO", label = "es-BO" },
+  { value = "es-CL", label = "es-CL" },
+  { value = "es-CO", label = "es-CO" },
+  { value = "es-CR", label = "es-CR" },
+  { value = "es-CU", label = "es-CU" },
+  { value = "es-DO", label = "es-DO" },
+  { value = "es-EC", label = "es-EC" },
+  { value = "es-ES", label = "es-ES" },
+  { value = "es-GQ", label = "es-GQ" },
+  { value = "es-GT", label = "es-GT" },
+  { value = "es-HN", label = "es-HN" },
+  { value = "es-MX", label = "es-MX" },
+  { value = "es-NI", label = "es-NI" },
+  { value = "es-PA", label = "es-PA" },
+  { value = "es-PE", label = "es-PE" },
+  { value = "es-PR", label = "es-PR" },
+  { value = "es-PY", label = "es-PY" },
+  { value = "es-SV", label = "es-SV" },
+  { value = "es-US", label = "es-US" },
+  { value = "es-UY", label = "es-UY" },
+  { value = "es-VE", label = "es-VE" },
+  { value = "et-EE", label = "et-EE" },
+  { value = "eu-ES", label = "eu-ES" },
+  { value = "fa-IR", label = "fa-IR" },
+  { value = "fi-FI", label = "fi-FI" },
+  { value = "fil-PH", label = "fil-PH" },
+  { value = "fr-BE", label = "fr-BE" },
+  { value = "fr-CA", label = "fr-CA" },
+  { value = "fr-CH", label = "fr-CH" },
+  { value = "fr-FR", label = "fr-FR" },
+  { value = "gl-ES", label = "gl-ES" },
+  { value = "gu-IN", label = "gu-IN" },
+  { value = "he-IL", label = "he-IL" },
+  { value = "hi-IN", label = "hi-IN" },
+  { value = "hr-HR", label = "hr-HR" },
+  { value = "hu-HU", label = "hu-HU" },
+  { value = "hy-AM", label = "hy-AM" },
+  { value = "id-ID", label = "id-ID" },
+  { value = "is-IS", label = "is-IS" },
+  { value = "it-CH", label = "it-CH" },
+  { value = "it-IT", label = "it-IT" },
+  { value = "ja-JP", label = "ja-JP" },
+  { value = "jv-ID", label = "jv-ID" },
+  { value = "ka-GE", label = "ka-GE" },
+  { value = "kk-KZ", label = "kk-KZ" },
+  { value = "km-KH", label = "km-KH" },
+  { value = "kn-IN", label = "kn-IN" },
+  { value = "ko-KR", label = "ko-KR" },
+  { value = "lo-LA", label = "lo-LA" },
+  { value = "lt-LT", label = "lt-LT" },
+  { value = "lv-LV", label = "lv-LV" },
+  { value = "mk-MK", label = "mk-MK" },
+  { value = "ml-IN", label = "ml-IN" },
+  { value = "mn-MN", label = "mn-MN" },
+  { value = "mr-IN", label = "mr-IN" },
+  { value = "ms-MY", label = "ms-MY" },
+  { value = "my-MM", label = "my-MM" },
+  { value = "ne-NP", label = "ne-NP" },
+  { value = "nl-BE", label = "nl-BE" },
+  { value = "nl-NL", label = "nl-NL" },
+  { value = "no-NO", label = "no-NO" },
+  { value = "pa-Guru-IN", label = "pa-Guru-IN" },
+  { value = "pl-PL", label = "pl-PL" },
+  { value = "ps-AF", label = "ps-AF" },
+  { value = "pt-BR", label = "pt-BR" },
+  { value = "pt-PT", label = "pt-PT" },
+  { value = "ro-RO", label = "ro-RO" },
+  { value = "ru-RU", label = "ru-RU" },
+  { value = "si-LK", label = "si-LK" },
+  { value = "sk-SK", label = "sk-SK" },
+  { value = "sl-SI", label = "sl-SI" },
+  { value = "so-SO", label = "so-SO" },
+  { value = "sq-AL", label = "sq-AL" },
+  { value = "sr-RS", label = "sr-RS" },
+  { value = "su-ID", label = "su-ID" },
+  { value = "sv-SE", label = "sv-SE" },
+  { value = "sw-KE", label = "sw-KE" },
+  { value = "sw-TZ", label = "sw-TZ" },
+  { value = "ta-IN", label = "ta-IN" },
+  { value = "ta-LK", label = "ta-LK" },
+  { value = "ta-MY", label = "ta-MY" },
+  { value = "ta-SG", label = "ta-SG" },
+  { value = "te-IN", label = "te-IN" },
+  { value = "th-TH", label = "th-TH" },
+  { value = "tr-TR", label = "tr-TR" },
+  { value = "uk-UA", label = "uk-UA" },
+  { value = "ur-IN", label = "ur-IN" },
+  { value = "ur-PK", label = "ur-PK" },
+  { value = "uz-UZ", label = "uz-UZ" },
+  { value = "vi-VN", label = "vi-VN" },
+  { value = "zh-CN", label = "zh-CN" },
+  { value = "zh-HK", label = "zh-HK" },
+  { value = "zh-TW", label = "zh-TW" },
+  { value = "zu-ZA", label = "zu-ZA" },
+]
+
+[params.srt_content]
+label = "SRT Content"
+type = "text"
