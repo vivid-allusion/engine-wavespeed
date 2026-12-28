@@ -1,0 +1,16 @@
+id = "character-ai-ovi-image-to-video"
+label = "Ovi Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "character-ai/ovi/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.seed]
+label = "Seed"
+type = "integer"

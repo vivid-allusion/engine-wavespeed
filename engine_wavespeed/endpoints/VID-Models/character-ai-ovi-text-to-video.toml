@@ -1,0 +1,22 @@
+id = "character-ai-ovi-text-to-video"
+label = "Ovi Text To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "character-ai/ovi/text-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+
+[params.size]
+label = "Size"
+type = "select"
+default = "960*540"
+options = [
+  { value = "960*540", label = "960*540" },
+  { value = "540*960", label = "540*960" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
