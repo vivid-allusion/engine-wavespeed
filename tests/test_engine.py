@@ -141,3 +141,14 @@ def test_without_the_key_the_run_names_it_and_sends_nothing(server, tmp_path, mo
     with pytest.raises(Exception, match="WAVESPEED_API_KEY"):
         run(server, tmp_path, key=None)
     assert server.seen == []
+
+
+def test_kling_o3_pro_image_to_video_sends_the_first_and_last_frame_and_its_defaults(server, tmp_path):
+    still = tmp_path / "still.png"
+    still.write_bytes(PNG)
+    end = "https://pictures.invalid/end.png"
+    out = run(server, tmp_path, "kwaivgi/kling-video-o3-pro/image-to-video", [still, end])
+    assert out[0].status == "ok"
+    sent = json.loads(server.calls("POST")[1][3])
+    assert sent["image"] == "https://cdn.invalid/up.png" and sent["last_image"] == end
+    assert sent["prompt"] == "a fox"

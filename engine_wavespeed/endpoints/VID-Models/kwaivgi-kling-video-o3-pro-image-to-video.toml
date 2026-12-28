@@ -1,0 +1,26 @@
+id = "kwaivgi-kling-video-o3-pro-image-to-video"
+label = "Kling O3 Pro Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-video-o3-pro/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "image"
+end_image_param = "last_image"
+slots = ["image", "last_image"]
+required_slots = ["image"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 3
+max = 15
+
+[params.sound]
+label = "Sound"
+type = "boolean"
+default = false

@@ -1,0 +1,34 @@
+id = "kwaivgi-kling-video-o3-4k-reference-to-video"
+label = "Kling O3 4K Reference To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-video-o3-4k/reference-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = ["images"]
+media_lists = ["images"]
+
+[params.sound]
+label = "Sound"
+type = "boolean"
+default = false
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "16:9"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+  { value = "1:1", label = "1:1" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 3
+max = 15
