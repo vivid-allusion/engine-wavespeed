@@ -1,0 +1,16 @@
+id = "wavespeed-ai-infinitetalk-fast-video-to-video"
+label = "InfiniteTalk Fast Video-to-Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/infinitetalk-fast/video-to-video"
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "video"
+slots = ["video", "audio", "mask_image"]
+required_slots = ["video", "audio"]
+
+[params.seed]
+label = "Seed"
+type = "integer"

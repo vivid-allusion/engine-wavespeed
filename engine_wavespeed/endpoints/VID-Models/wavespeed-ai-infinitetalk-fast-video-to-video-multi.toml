@@ -1,0 +1,26 @@
+id = "wavespeed-ai-infinitetalk-fast-video-to-video-multi"
+label = "InfiniteTalk Fast Video-to-Video Multi (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/infinitetalk-fast/video-to-video-multi"
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "video"
+slots = ["video", "left_audio", "right_audio"]
+required_slots = ["video", "left_audio", "right_audio"]
+
+[params.order]
+label = "Order"
+type = "select"
+default = "meanwhile"
+options = [
+  { value = "meanwhile", label = "Meanwhile" },
+  { value = "left_right", label = "Left, then right" },
+  { value = "right_left", label = "Right, then left" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"

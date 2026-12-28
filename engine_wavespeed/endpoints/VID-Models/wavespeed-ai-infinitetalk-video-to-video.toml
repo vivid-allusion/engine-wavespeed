@@ -1,0 +1,25 @@
+id = "wavespeed-ai-infinitetalk-video-to-video"
+label = "InfiniteTalk Video-to-Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/infinitetalk/video-to-video"
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "video"
+slots = ["video", "audio", "mask_image"]
+required_slots = ["video", "audio"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "480p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
