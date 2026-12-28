@@ -1,0 +1,35 @@
+id = "wavespeed-ai-ugc-video-generator"
+label = "UGC Video Generator (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ugc-video-generator"
+description = "UGC Video Generator."
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "images"
+duration_param_name = "duration"
+slots = ["images"]
+media_lists = ["images"]
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "16:9"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+  { value = "4:3", label = "4:3" },
+  { value = "3:4", label = "3:4" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 10, label = "10" },
+  { value = 15, label = "15" },
+]
