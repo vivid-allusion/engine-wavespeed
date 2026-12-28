@@ -1,0 +1,76 @@
+id = "wavespeed-ai-ai-dog-selfie-video"
+label = "AI Dog Selfie Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-dog-selfie-video"
+
+[general]
+kind = "video"
+prompt = "none"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.breed]
+label = "Breed"
+type = "text"
+default = "random"
+
+[params.count]
+label = "Count"
+type = "integer"
+default = 1
+min = 1
+max = 5
+
+[params.dog_size]
+label = "Dog Size"
+type = "select"
+default = "any"
+options = [
+  { value = "any", label = "any" },
+  { value = "puppy", label = "puppy" },
+  { value = "adult", label = "adult" },
+]
+
+[params.style]
+label = "Style"
+type = "select"
+default = "casual"
+options = [
+  { value = "casual", label = "casual" },
+  { value = "studio", label = "studio" },
+  { value = "outdoor", label = "outdoor" },
+  { value = "christmas", label = "christmas" },
+  { value = "beach", label = "beach" },
+  { value = "cozy", label = "cozy" },
+]
+
+[params.expression]
+label = "Expression"
+type = "select"
+default = "happy"
+options = [
+  { value = "happy", label = "happy" },
+  { value = "silly", label = "silly" },
+  { value = "cool", label = "cool" },
+  { value = "sleeping", label = "sleeping" },
+]
+
+[params.action]
+label = "Action"
+type = "select"
+default = "play"
+options = [
+  { value = "lick", label = "lick" },
+  { value = "hug", label = "hug" },
+  { value = "play", label = "play" },
+  { value = "shake_hands", label = "shake_hands" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 5
+max = 15

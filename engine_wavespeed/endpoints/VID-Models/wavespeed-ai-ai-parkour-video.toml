@@ -1,0 +1,35 @@
+id = "wavespeed-ai-ai-parkour-video"
+label = "AI Parkour Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-parkour-video"
+
+[general]
+kind = "video"
+prompt = "none"
+image_url_param = "image"
+slots = ["image", "video"]
+required_slots = ["image"]
+
+[params.style]
+label = "Style"
+type = "select"
+default = "rooftop"
+options = [
+  { value = "rooftop", label = "rooftop" },
+  { value = "urban", label = "urban" },
+  { value = "wall_run", label = "wall_run" },
+  { value = "flip", label = "flip" },
+  { value = "forest", label = "forest" },
+  { value = "stairs", label = "stairs" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 10, label = "10" },
+  { value = 15, label = "15" },
+]

@@ -1,0 +1,12 @@
+id = "wavespeed-ai-ai-twerk"
+label = "AI Twerk (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-twerk"
+
+[general]
+kind = "video"
+prompt = "none"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
