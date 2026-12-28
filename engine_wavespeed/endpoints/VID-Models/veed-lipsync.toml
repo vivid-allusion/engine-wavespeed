@@ -1,0 +1,11 @@
+id = "veed-lipsync"
+label = "Veed Lipsync (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "veed/lipsync"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "audio"]
+required_slots = ["video", "audio"]

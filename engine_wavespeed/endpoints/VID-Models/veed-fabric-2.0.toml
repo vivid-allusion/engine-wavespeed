@@ -1,0 +1,21 @@
+id = "veed-fabric-2.0"
+label = "Veed Fabric 2.0 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "veed/fabric-2.0"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+]

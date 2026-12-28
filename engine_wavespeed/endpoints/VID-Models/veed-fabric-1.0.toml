@@ -1,0 +1,20 @@
+id = "veed-fabric-1.0"
+label = "Veed Fabric 1.0 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "veed/fabric-1.0"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "480p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
