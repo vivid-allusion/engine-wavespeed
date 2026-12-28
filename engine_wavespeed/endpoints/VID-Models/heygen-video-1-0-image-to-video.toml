@@ -1,0 +1,45 @@
+id = "heygen-video-1-0-image-to-video"
+label = "HeyGen Video 1.0 Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "heygen/video-1.0/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 5
+max = 15
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "768p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "768p", label = "768p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+]
+
+[params.prompt_enhancement]
+label = "Prompt Enhancement"
+type = "select"
+default = "disabled"
+options = [
+  { value = "disabled", label = "Disabled" },
+  { value = "turbo", label = "Turbo" },
+  { value = "quality", label = "Quality" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"

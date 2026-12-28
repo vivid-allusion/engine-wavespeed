@@ -1,0 +1,53 @@
+id = "heygen-video-1-0-reference-to-video"
+label = "HeyGen Video 1.0 Reference To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "heygen/video-1.0/reference-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = ["reference_images", "reference_videos", "reference_audios"]
+media_lists = ["reference_images", "reference_videos", "reference_audios"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 5
+max = 15
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "768p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "768p", label = "768p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+]
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "16:9"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+]
+
+[params.prompt_enhancement]
+label = "Prompt Enhancement"
+type = "select"
+default = "disabled"
+options = [
+  { value = "disabled", label = "Disabled" },
+  { value = "turbo", label = "Turbo" },
+  { value = "quality", label = "Quality" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
