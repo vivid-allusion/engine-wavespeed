@@ -1,0 +1,31 @@
+id = "wavespeed-ai-wan-2-2-i2v-720p"
+label = "Wan 2.2 Image To Video 720p (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/wan-2.2/i2v-720p"
+description = "Wan 2.2 Image To Video 720p."
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "image"
+slots = ["image", "last_image"]
+required_slots = ["image"]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 8, label = "8" },
+]
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.seed]
+label = "Seed"
+type = "integer"

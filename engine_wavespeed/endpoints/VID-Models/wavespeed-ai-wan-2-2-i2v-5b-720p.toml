@@ -1,0 +1,17 @@
+id = "wavespeed-ai-wan-2-2-i2v-5b-720p"
+label = "Wan 2.2 Image To Video 5B 720p (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/wan-2.2/i2v-5b-720p"
+description = "Wan 2.2 Image To Video 5B 720p."
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.seed]
+label = "Seed"
+type = "integer"

@@ -1,0 +1,23 @@
+id = "wavespeed-ai-wan-2-2-t2v-5b-720p"
+label = "Wan 2.2 Text To Video 5B 720p (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/wan-2.2/t2v-5b-720p"
+description = "Wan 2.2 Text To Video 5B 720p."
+
+[general]
+kind = "video"
+prompt = "required"
+
+[params.size]
+label = "Size"
+type = "select"
+default = "1280*720"
+options = [
+  { value = "1280*720", label = "1280*720" },
+  { value = "720*1280", label = "720*1280" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
