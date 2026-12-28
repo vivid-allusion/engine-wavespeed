@@ -9,6 +9,7 @@ Seven models, one TOML each under `engine_wavespeed/endpoints/`, written from ea
 - video (`VID-Models/`): `bytedance/seedance-2.5/text-to-video`, `bytedance/seedance-2.5/image-to-video`;
 - video, Kling O1 (`VID-Models/`): `kwaivgi/kling-video-o1/{text-to-video,image-to-video,reference-to-video,video-edit,video-edit-fast}`
   and `kwaivgi/kling-video-o1-std/{text-to-video,image-to-video,reference-to-video,video-edit}`;
+- video, Wan 2.1 video-to-video (`VID-Models/`): `wavespeed-ai/wan-2.1/v2v-{480p,720p}` and each with `-ultra-fast`, `-lora`, `-lora-ultra-fast`;
 - sound (`AUD-Models/`): `minimax/speech-2.6-turbo`, `elevenlabs/music-v2.5`.
 
 A run submits once with `POST /{model_id}` (a submit is never resent, so a prediction is never charged twice), then
