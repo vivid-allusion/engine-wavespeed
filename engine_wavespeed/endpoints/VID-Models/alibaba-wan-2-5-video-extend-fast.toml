@@ -1,0 +1,41 @@
+id = "alibaba-wan-2-5-video-extend-fast"
+label = "Wan 2.5 Video Extend Fast (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "alibaba/wan-2.5/video-extend-fast"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = ["video", "audio"]
+required_slots = ["video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 3
+max = 10
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.enable_prompt_expansion]
+label = "Prompt Expansion"
+type = "boolean"
+default = false
+
+[params.seed]
+label = "Seed"
+type = "integer"

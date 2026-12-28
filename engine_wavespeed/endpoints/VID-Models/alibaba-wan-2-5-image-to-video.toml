@@ -1,0 +1,43 @@
+id = "alibaba-wan-2-5-image-to-video"
+label = "Wan 2.5 Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "alibaba/wan-2.5/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+duration_param_name = "duration"
+slots = ["image", "audio"]
+required_slots = ["image"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 3
+max = 10
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.enable_prompt_expansion]
+label = "Prompt Expansion"
+type = "boolean"
+default = false
+
+[params.seed]
+label = "Seed"
+type = "integer"

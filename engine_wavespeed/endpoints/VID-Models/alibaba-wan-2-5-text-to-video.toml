@@ -1,0 +1,46 @@
+id = "alibaba-wan-2-5-text-to-video"
+label = "Wan 2.5 Text To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "alibaba/wan-2.5/text-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = ["audio"]
+
+[params.size]
+label = "Size"
+type = "select"
+default = "1280*720"
+options = [
+  { value = "832*480", label = "832*480" },
+  { value = "480*832", label = "480*832" },
+  { value = "1280*720", label = "1280*720" },
+  { value = "720*1280", label = "720*1280" },
+  { value = "1920*1080", label = "1920*1080" },
+  { value = "1080*1920", label = "1080*1920" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 10, label = "10" },
+]
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.enable_prompt_expansion]
+label = "Prompt Expansion"
+type = "boolean"
+default = false
+
+[params.seed]
+label = "Seed"
+type = "integer"
