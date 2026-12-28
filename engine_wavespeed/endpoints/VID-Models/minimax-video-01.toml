@@ -1,0 +1,16 @@
+id = "minimax-video-01"
+label = "MiniMax Video 01 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "minimax/video-01"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+slots = ["image"]
+
+[params.enable_prompt_expansion]
+label = "Enable Prompt Expansion"
+type = "boolean"
+default = false

@@ -1,0 +1,30 @@
+id = "minimax-h3-image-to-video"
+label = "MiniMax H3 Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "minimax/h3/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+end_image_param = "last_image"
+duration_param_name = "duration"
+slots = ["image", "last_image"]
+required_slots = ["image"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "768p"
+options = [
+  { value = "768p", label = "768p" },
+  { value = "2k", label = "2k" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 4
+max = 15

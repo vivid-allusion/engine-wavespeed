@@ -1,0 +1,34 @@
+id = "minimax-video-02"
+label = "MiniMax Video 02 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "minimax/video-02"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+duration_param_name = "duration"
+slots = ["image"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "768p"
+options = [
+  { value = "768p", label = "768p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 6
+options = [
+  { value = 6, label = "6" },
+]
+
+[params.enable_prompt_expansion]
+label = "Enable Prompt Expansion"
+type = "boolean"
+default = false
