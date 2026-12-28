@@ -1,0 +1,31 @@
+id = "meta-muse-video-2-text-to-video"
+label = "Meta Muse Video 2 Text To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "meta/muse-video-2/text-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = []
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "16:9"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+  { value = "1:1", label = "1:1" },
+  { value = "4:3", label = "4:3" },
+  { value = "3:4", label = "3:4" },
+  { value = "21:9", label = "21:9" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 4
+max = 30

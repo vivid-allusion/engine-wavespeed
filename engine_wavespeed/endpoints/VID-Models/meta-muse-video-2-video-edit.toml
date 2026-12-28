@@ -1,0 +1,12 @@
+id = "meta-muse-video-2-video-edit"
+label = "Meta Muse Video 2 Video Edit (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "meta/muse-video-2/video-edit"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video", "reference_images", "reference_audios"]
+media_lists = ["reference_images", "reference_audios"]
+required_slots = ["video"]

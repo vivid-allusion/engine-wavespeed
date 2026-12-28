@@ -1,0 +1,20 @@
+id = "meta-muse-video-2-video-extend"
+label = "Meta Muse Video 2 Video Extend (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "meta/muse-video-2/video-extend"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = ["video", "reference_images", "reference_audios"]
+media_lists = ["reference_images", "reference_audios"]
+required_slots = ["video"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 4
+max = 30
