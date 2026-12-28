@@ -93,6 +93,8 @@ def build_input(
 
     _add_media(payload, profile, spec, item)
     _add_duration(payload, profile, spec, item, warnings)
+    if payload.get("videos") and spec.duration_with_videos is not None:
+        payload[spec.duration_param_name] = spec.duration_with_videos
     return payload, warnings
 
 
@@ -142,6 +144,12 @@ def _add_media(payload: dict, profile: dict, spec: EndpointSpec, item: InputFile
     for slot, urls in (item.references or {}).items():
         if urls:
             payload[slot] = shape_media(slot, urls, spec)
+
+    if spec.any_of_slots and not any(payload.get(slot) for slot in spec.any_of_slots):
+        raise EngineError(
+            f"{spec.model} needs one of {', '.join(spec.any_of_slots)}, but {item.path.name} "
+            f"provides none"
+        )
 
     for slot in spec.required_slots:
         if not payload.get(slot):

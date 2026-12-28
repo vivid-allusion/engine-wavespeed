@@ -162,3 +162,21 @@ def test_ditto_sends_the_picked_style_as_the_prompt_and_a_plain_clip_as_its_vide
     item = InputFile(path=tmp_path / "a.md", prompt="free words", reference_urls=["https://x.invalid/c.mp4"])
     body, _ = build_input({}, spec, {"prompt": "Ghibli", "resolution": "480p"}, "free words", item)
     assert body == {"prompt": "Ghibli", "resolution": "480p", "video": "https://x.invalid/c.mp4"}
+
+
+def test_pixverse_reference_names_the_pictures_and_v6_sends_duration_0_with_clips(server, tmp_path):
+    pic = tmp_path / "lumen bottle.jpg"
+    pic.write_bytes(PNG)
+    clip = "https://x.invalid/c.mp4"
+    out = run(server, tmp_path, "pixverse/pixverse-v6/reference-to-video", [pic])
+    assert out[0].status == "ok"
+    sent = json.loads(server.calls("POST")[1][3])
+    assert sent["images"] == [{"image": "https://cdn.invalid/up.png", "ref_name": "lumen_bottle"}]
+    from engine_wavespeed.catalog import load_catalog
+    from engine_wavespeed.payloads import build_input
+
+    item = InputFile(path=tmp_path / "a.md", prompt="p", references={"videos": [clip]})
+    body, _ = build_input({}, load_catalog().get("pixverse/pixverse-v6/reference-to-video"), {"duration": 5}, "p", item)
+    assert body["duration"] == 0 and body["videos"] == [clip]
+    with pytest.raises(Exception, match="needs one of"):
+        build_input({}, load_catalog().get("pixverse/pixverse-v7/reference-to-video"), {}, "p", InputFile(path=tmp_path / "a.md", prompt="p"))

@@ -12,12 +12,14 @@ every remaining file.
 from __future__ import annotations
 
 import os
+import re
 import threading
 import time
 from collections.abc import Callable
 from dataclasses import replace
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
 
 from . import errorlog, outputs, tasks, transport
 from .catalog import Catalog, EndpointSpec, load_catalog
@@ -181,10 +183,19 @@ class Engine:
     def _uploaded(self, item: InputFile) -> InputFile:
         """The item with every local reference file replaced by its uploaded address."""
         client = self._client()
+        spec = self._catalog.get(self._profile["endpoint"])
+
+        def up(key: str, refs: list[str]) -> list:
+            if not (spec.named_images and key == "images"):
+                return [tasks.upload(client, r) for r in refs]
+            # the name comes from the file as given: WaveSpeed's download address need not carry it
+            return [{"image": tasks.upload(client, r),
+                     "ref_name": re.sub(r"[^A-Za-z0-9_]+", "_", Path(urlparse(r).path if r.startswith("http") else r).stem)} for r in refs]
+
         return replace(
             item,
-            reference_urls=[tasks.upload(client, u) for u in item.reference_urls],
-            references={k: [tasks.upload(client, u) for u in v] for k, v in item.references.items()})
+            reference_urls=up(spec.image_url_param, item.reference_urls),
+            references={k: up(k, v) for k, v in item.references.items()})
 
     def _dispatch(self, payload: dict, prefix: str, spec: EndpointSpec,
                   ctx: dict) -> list[dict]:
