@@ -1,0 +1,24 @@
+id = "wavespeed-ai-hunyuan-avatar"
+label = "Hunyuan Avatar (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/hunyuan-avatar"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "480p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"

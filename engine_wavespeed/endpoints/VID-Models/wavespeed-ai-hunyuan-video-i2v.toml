@@ -1,0 +1,39 @@
+id = "wavespeed-ai-hunyuan-video-i2v"
+label = "Hunyuan Video Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/hunyuan-video/i2v"
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.size]
+label = "Size"
+type = "select"
+default = "1280*720"
+options = [
+  { value = "1280*720", label = "1280*720" },
+  { value = "720*1280", label = "720*1280" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 5
+max = 10
+
+[params.num_inference_steps]
+label = "Inference Steps"
+type = "integer"
+default = 30
+min = 1
+max = 30
+
+[params.seed]
+label = "Seed"
+type = "integer"

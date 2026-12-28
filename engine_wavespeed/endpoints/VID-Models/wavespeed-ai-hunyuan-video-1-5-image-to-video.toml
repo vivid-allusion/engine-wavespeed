@@ -1,0 +1,34 @@
+id = "wavespeed-ai-hunyuan-video-1-5-image-to-video"
+label = "Hunyuan Video 1.5 Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/hunyuan-video-1.5/image-to-video"
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 8, label = "8" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
