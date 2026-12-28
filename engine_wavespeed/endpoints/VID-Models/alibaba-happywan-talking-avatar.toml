@@ -1,0 +1,21 @@
+id = "alibaba-happywan-talking-avatar"
+label = "HappyWan Talking Avatar (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "alibaba/happywan/talking-avatar"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]

@@ -1,0 +1,27 @@
+id = "alibaba-happywan-motion-control"
+label = "HappyWan Motion Control (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "alibaba/happywan/motion-control"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video", "reference_images"]
+media_lists = ["reference_images"]
+required_slots = ["video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true

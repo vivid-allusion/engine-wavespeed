@@ -1,0 +1,27 @@
+id = "alibaba-happywan-video-edit"
+label = "HappyWan Video Edit (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "alibaba/happywan/video-edit"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video", "reference_images", "reference_audios"]
+media_lists = ["reference_images", "reference_audios"]
+required_slots = ["video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true
