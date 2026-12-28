@@ -1,0 +1,13 @@
+id = "wavespeed-ai-vace-video-joiner"
+label = "VACE Video Joiner (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/vace-video-joiner"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["videos"]
+required_slots = ["videos"]
+media_lists = ["videos"]
+image_url_param = "videos"

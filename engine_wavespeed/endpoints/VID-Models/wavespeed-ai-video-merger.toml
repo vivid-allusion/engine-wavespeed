@@ -1,0 +1,41 @@
+id = "wavespeed-ai-video-merger"
+label = "Video Merger (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-merger"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["videos", "audio"]
+required_slots = ["videos"]
+media_lists = ["videos"]
+image_url_param = "videos"
+
+[params.transition]
+label = "Transition"
+type = "select"
+default = "none"
+options = [
+  { value = "fade", label = "fade" },
+  { value = "none", label = "none" },
+]
+
+[params.transition_duration]
+label = "Transition Duration"
+type = "number"
+default = 0.5
+min = 0.1
+max = 2
+
+[params.audio_volume]
+label = "Audio Volume"
+type = "number"
+default = 0.3
+min = 0
+max = 1
+
+[params.keep_original_audio]
+label = "Keep Original Audio"
+type = "boolean"
+default = true

@@ -1,0 +1,25 @@
+id = "wavespeed-ai-video-converter"
+label = "Video Converter (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-converter"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp4"
+options = [
+  { value = "mp4", label = "mp4" },
+  { value = "webm", label = "webm" },
+  { value = "avi", label = "avi" },
+  { value = "mov", label = "mov" },
+  { value = "mkv", label = "mkv" },
+  { value = "gif", label = "gif" },
+]

@@ -1,0 +1,29 @@
+id = "wavespeed-ai-video-splitter"
+label = "Video Splitter (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-splitter"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.sensitivity]
+label = "Sensitivity"
+type = "select"
+default = "medium"
+options = [
+  { value = "low", label = "low" },
+  { value = "medium", label = "medium" },
+  { value = "high", label = "high" },
+]
+
+[params.min_shot_seconds]
+label = "Min Shot Seconds"
+type = "number"
+default = 1
+min = 0.1
+max = 60
