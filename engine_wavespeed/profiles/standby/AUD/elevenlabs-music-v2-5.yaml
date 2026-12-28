@@ -1,0 +1,10 @@
+platform: wavespeed
+media_type: audio
+endpoint: "elevenlabs/music-v2.5"
+description: "ElevenLabs Music v2.5 (WaveSpeed)"
+parameters:
+  music_length_ms: 30000
+  force_instrumental: false
+  output_format: "mp3_48000_192"
+prompt_prefix: ""
+prompt_suffix: ""

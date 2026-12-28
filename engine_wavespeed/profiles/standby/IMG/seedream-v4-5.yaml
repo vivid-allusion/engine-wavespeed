@@ -1,0 +1,8 @@
+platform: wavespeed
+media_type: image
+endpoint: "bytedance/seedream-v4.5"
+description: "Seedream 4.5 (WaveSpeed)"
+parameters:
+  size: "2048*2048"
+prompt_prefix: ""
+prompt_suffix: ""

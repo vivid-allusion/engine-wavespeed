@@ -1,0 +1,15 @@
+id = "seedream-v4-5"
+label = "Seedream 4.5 (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bytedance/seedream-v4.5"
+description = "ByteDance Seedream 4.5 text-to-image."
+
+[general]
+kind = "image"
+prompt = "required"
+
+[params.size]
+label = "Size (width*height)"
+type = "text"
+default = "2048*2048"

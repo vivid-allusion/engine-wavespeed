@@ -1,0 +1,11 @@
+platform: wavespeed
+media_type: video
+endpoint: "bytedance/seedance-2.5/image-to-video"
+description: "Seedance 2.5 Image To Video (WaveSpeed)"
+parameters:
+  resolution: "720p"
+  duration: 5
+  generate_audio: true
+  output_format: "mp4"
+prompt_prefix: ""
+prompt_suffix: ""

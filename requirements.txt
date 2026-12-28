@@ -1,0 +1,4 @@
+# Runtime: certifi supplies the CA list for HTTPS, because a fresh Windows lacks
+# roots that certifi has. Everything else is plain REST over urllib. A provider
+# whose API is a vendor SDK belongs here instead.
+certifi

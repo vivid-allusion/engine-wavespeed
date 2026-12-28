@@ -1,0 +1,37 @@
+id = "z-image-turbo"
+label = "Z-Image Turbo (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/z-image/turbo"
+description = "A 6 billion parameter text-to-image model that generates photorealistic images in sub-second time. A picture can guide it."
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"
+
+[params.size]
+label = "Size (width*height)"
+type = "text"
+default = "1024*1024"
+
+[params.strength]
+label = "Strength"
+type = "number"
+default = 0.6
+min = 0
+max = 1
+
+[params.seed]
+label = "Seed"
+type = "integer"
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]

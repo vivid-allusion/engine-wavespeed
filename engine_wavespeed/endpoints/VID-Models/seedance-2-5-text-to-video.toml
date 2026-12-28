@@ -1,0 +1,58 @@
+id = "seedance-2-5-text-to-video"
+label = "Seedance 2.5 Text To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/seedance-2.5/text-to-video"
+description = "Seedance 2.5 video from a prompt, with optional reference pictures, videos and sounds."
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["reference_images", "reference_videos", "reference_audios"]
+media_lists = ["reference_images", "reference_videos", "reference_audios"]
+duration_param_name = "duration"
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "16:9"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+  { value = "4:3", label = "4:3" },
+  { value = "3:4", label = "3:4" },
+  { value = "1:1", label = "1:1" },
+  { value = "21:9", label = "21:9" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "4k", label = "4k" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 4
+max = 30
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp4"
+options = [
+  { value = "mp4", label = "mp4" },
+  { value = "mov", label = "mov" },
+]

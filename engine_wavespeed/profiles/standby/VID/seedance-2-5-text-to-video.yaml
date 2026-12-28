@@ -1,0 +1,12 @@
+platform: wavespeed
+media_type: video
+endpoint: "bytedance/seedance-2.5/text-to-video"
+description: "Seedance 2.5 Text To Video (WaveSpeed)"
+parameters:
+  aspect_ratio: "16:9"
+  resolution: "720p"
+  duration: 5
+  generate_audio: true
+  output_format: "mp4"
+prompt_prefix: ""
+prompt_suffix: ""

@@ -1,0 +1,10 @@
+platform: wavespeed
+media_type: image
+endpoint: "wavespeed-ai/z-image/turbo"
+description: "Z-Image Turbo (WaveSpeed)"
+parameters:
+  size: "1024*1024"
+  strength: 0.6
+  output_format: "jpeg"
+prompt_prefix: ""
+prompt_suffix: ""
