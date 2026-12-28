@@ -1,0 +1,37 @@
+id = "google-veo3-1-reference-to-video"
+label = "Veo 3.1 Reference To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "google/veo3.1/reference-to-video"
+description = "Veo 3.1 Reference To Video."
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = ["images"]
+required_slots = ["images"]
+media_lists = ["images"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "4k", label = "4k" },
+]
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.seed]
+label = "Seed"
+type = "integer"

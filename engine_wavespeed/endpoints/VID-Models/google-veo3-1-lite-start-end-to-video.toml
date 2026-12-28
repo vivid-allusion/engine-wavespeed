@@ -1,0 +1,40 @@
+id = "google-veo3-1-lite-start-end-to-video"
+label = "Veo 3.1 Lite Start End To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "google/veo3.1-lite/start-end-to-video"
+description = "Veo 3.1 Lite Start End To Video."
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+duration_param_name = "duration"
+slots = ["image", "last_image"]
+required_slots = ["image", "last_image"]
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "16:9"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.seed]
+label = "Seed"
+type = "integer"
