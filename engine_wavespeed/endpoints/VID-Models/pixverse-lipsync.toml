@@ -1,0 +1,11 @@
+id = "pixverse-lipsync"
+label = "PixVerse Lipsync (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pixverse/lipsync"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "audio"]
+required_slots = ["video", "audio"]

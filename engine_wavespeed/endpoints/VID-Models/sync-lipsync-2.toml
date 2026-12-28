@@ -1,0 +1,23 @@
+id = "sync-lipsync-2"
+label = "Sync Lipsync 2 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "sync/lipsync-2"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "audio"]
+required_slots = ["video", "audio"]
+
+[params.sync_mode]
+label = "Sync Mode"
+type = "select"
+default = "cut_off"
+options = [
+  { value = "bounce", label = "bounce" },
+  { value = "loop", label = "loop" },
+  { value = "cut_off", label = "cut_off" },
+  { value = "silence", label = "silence" },
+  { value = "remap", label = "remap" },
+]

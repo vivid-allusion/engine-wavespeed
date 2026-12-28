@@ -1,0 +1,11 @@
+id = "sync-lipsync-3-avatar"
+label = "Sync Lipsync 3 Avatar (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "sync/lipsync-3/avatar"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]

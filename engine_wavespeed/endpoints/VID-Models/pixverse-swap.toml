@@ -1,0 +1,31 @@
+id = "pixverse-swap"
+label = "PixVerse Swap (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pixverse/swap"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["image", "video"]
+required_slots = ["image", "video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "360p", label = "360p" },
+  { value = "540p", label = "540p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.mode]
+label = "Mode"
+type = "select"
+default = "person"
+options = [
+  { value = "person", label = "person" },
+  { value = "object", label = "object" },
+  { value = "background", label = "background" },
+]

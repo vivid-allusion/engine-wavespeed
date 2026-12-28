@@ -1,0 +1,11 @@
+id = "sync-lipsync-3"
+label = "Sync Lipsync 3 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "sync/lipsync-3"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "audio"]
+required_slots = ["video", "audio"]

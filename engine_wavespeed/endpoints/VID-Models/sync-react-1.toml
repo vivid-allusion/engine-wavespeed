@@ -1,0 +1,34 @@
+id = "sync-react-1"
+label = "Sync React 1 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "sync/react-1"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "audio"]
+required_slots = ["video", "audio"]
+
+[params.emotion]
+label = "Emotion"
+type = "select"
+default = "neutral"
+options = [
+  { value = "happy", label = "happy" },
+  { value = "sad", label = "sad" },
+  { value = "angry", label = "angry" },
+  { value = "disgusted", label = "disgusted" },
+  { value = "surprised", label = "surprised" },
+  { value = "neutral", label = "neutral" },
+]
+
+[params.model_mode]
+label = "Model Mode"
+type = "select"
+default = "face"
+options = [
+  { value = "lips", label = "lips" },
+  { value = "face", label = "face" },
+  { value = "head", label = "head" },
+]
