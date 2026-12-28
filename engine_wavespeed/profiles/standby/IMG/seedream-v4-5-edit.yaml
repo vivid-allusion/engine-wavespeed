@@ -2,6 +2,6 @@ platform: wavespeed
 media_type: image
 endpoint: "bytedance/seedream-v4.5/edit"
 description: "Seedream 4.5 Edit (WaveSpeed)"
-parameters:
+parameters: {}
 prompt_prefix: ""
 prompt_suffix: ""
