@@ -1,0 +1,30 @@
+id = "x-ai-grok-imagine-video-video-extend"
+label = "Grok Imagine Video Video Extend (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "x-ai/grok-imagine-video/video-extend"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = ["video"]
+required_slots = ["video"]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 6
+options = [
+  { value = 6, label = "6" },
+  { value = 10, label = "10" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "480p", label = "480p" },
+]

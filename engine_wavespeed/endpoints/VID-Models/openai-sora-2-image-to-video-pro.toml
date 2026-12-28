@@ -1,0 +1,34 @@
+id = "openai-sora-2-image-to-video-pro"
+label = "Sora 2 Image To Video Pro (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "openai/sora-2/image-to-video-pro"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 4
+options = [
+  { value = 4, label = "4" },
+  { value = 8, label = "8" },
+  { value = 12, label = "12" },
+  { value = 16, label = "16" },
+  { value = 20, label = "20" },
+]

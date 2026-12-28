@@ -1,0 +1,30 @@
+id = "x-ai-grok-imagine-video-v1-5-image-to-video"
+label = "Grok Imagine Video v1.5 Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "x-ai/grok-imagine-video-v1.5/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 6
+min = 1
+max = 15
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]

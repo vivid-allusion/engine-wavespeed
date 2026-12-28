@@ -1,0 +1,37 @@
+id = "openai-sora-2-pro-text-to-video"
+label = "Sora 2 Pro Text To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "openai/sora-2-pro/text-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = []
+required_slots = []
+
+[params.size]
+label = "Size"
+type = "select"
+default = "1280*720"
+options = [
+  { value = "720*1280", label = "720*1280" },
+  { value = "1280*720", label = "1280*720" },
+  { value = "1024*1792", label = "1024*1792" },
+  { value = "1792*1024", label = "1792*1024" },
+  { value = "1920*1080", label = "1920*1080" },
+  { value = "1080*1920", label = "1080*1920" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 4
+options = [
+  { value = 4, label = "4" },
+  { value = 8, label = "8" },
+  { value = 12, label = "12" },
+  { value = 16, label = "16" },
+  { value = 20, label = "20" },
+]
