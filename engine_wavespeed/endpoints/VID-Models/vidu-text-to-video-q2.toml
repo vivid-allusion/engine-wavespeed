@@ -1,0 +1,66 @@
+id = "vidu-text-to-video-q2"
+label = "Vidu Text To Video Q2 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "vidu/text-to-video-q2"
+description = "Vidu Text To Video Q2."
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+
+[params.style]
+label = "Style"
+type = "select"
+default = "general"
+options = [
+  { value = "general", label = "general" },
+  { value = "anime", label = "anime" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "540p", label = "540p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 1
+max = 10
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "4:3"
+options = [
+  { value = "3:4", label = "3:4" },
+  { value = "4:3", label = "4:3" },
+]
+
+[params.movement_amplitude]
+label = "Movement Amplitude"
+type = "select"
+default = "auto"
+options = [
+  { value = "auto", label = "auto" },
+  { value = "small", label = "small" },
+  { value = "medium", label = "medium" },
+  { value = "large", label = "large" },
+]
+
+[params.bgm]
+label = "Bgm"
+type = "boolean"
+default = true
+
+[params.seed]
+label = "Seed"
+type = "integer"
