@@ -1,0 +1,43 @@
+id = "seedance-v1-5-pro-video-extend-fast"
+label = "Seedance v1.5 Pro Video Extend Fast (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/seedance-v1.5-pro/video-extend-fast"
+description = "Seedance v1.5 Pro Video Extend Fast."
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video"]
+required_slots = ["video"]
+duration_param_name = "duration"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 4
+max = 12
+
+[params.camera_fixed]
+label = "Camera Fixed"
+type = "boolean"
+default = false
+
+[params.seed]
+label = "Seed"
+type = "integer"
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true
