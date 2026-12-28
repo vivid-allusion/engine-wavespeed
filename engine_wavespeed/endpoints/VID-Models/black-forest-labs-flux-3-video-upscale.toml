@@ -1,0 +1,26 @@
+id = "black-forest-labs-flux-3-video-upscale"
+label = "Flux 3 Video Upscale (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "black-forest-labs/flux-3/video-upscale"
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "video"
+slots = ["video"]
+required_slots = ["video"]
+
+[params.upscale_factor]
+label = "Upscale Factor"
+type = "number"
+default = 2
+min = 1.5
+max = 5
+
+[params.creativity]
+label = "Creativity"
+type = "integer"
+default = 1
+min = 0
+max = 1

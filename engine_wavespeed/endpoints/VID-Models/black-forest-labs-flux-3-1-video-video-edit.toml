@@ -1,0 +1,32 @@
+id = "black-forest-labs-flux-3-1-video-video-edit"
+label = "Flux 3.1 Video Video Edit (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "black-forest-labs/flux-3.1-video/video-edit"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video", "images"]
+required_slots = ["video"]
+media_lists = ["images"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
+
+[params.mode]
+label = "Mode"
+type = "select"
+default = "quality"
+options = [
+  { value = "quality", label = "quality" },
+  { value = "fast", label = "fast" },
+]
