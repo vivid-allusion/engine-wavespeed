@@ -1,0 +1,16 @@
+id = "wavespeed-ai-magi-1-24b"
+label = "Magi 1 24B (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/magi-1-24b"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.seed]
+label = "Seed"
+type = "integer"
