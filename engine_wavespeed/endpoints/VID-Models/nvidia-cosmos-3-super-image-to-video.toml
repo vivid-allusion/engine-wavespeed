@@ -1,0 +1,20 @@
+id = "nvidia-cosmos-3-super-image-to-video"
+label = "Cosmos 3 Super Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "nvidia/cosmos-3-super/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 7
+min = 1
+max = 7

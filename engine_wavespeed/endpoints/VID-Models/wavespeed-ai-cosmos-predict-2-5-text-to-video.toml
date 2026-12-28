@@ -1,0 +1,9 @@
+id = "wavespeed-ai-cosmos-predict-2-5-text-to-video"
+label = "Cosmos Predict 2.5 Text To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/cosmos-predict-2.5/text-to-video"
+
+[general]
+kind = "video"
+prompt = "required"

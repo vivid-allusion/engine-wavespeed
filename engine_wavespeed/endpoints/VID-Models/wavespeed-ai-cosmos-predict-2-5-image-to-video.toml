@@ -1,0 +1,12 @@
+id = "wavespeed-ai-cosmos-predict-2-5-image-to-video"
+label = "Cosmos Predict 2.5 Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/cosmos-predict-2.5/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
