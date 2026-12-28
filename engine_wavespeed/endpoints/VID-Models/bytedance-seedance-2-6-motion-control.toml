@@ -1,0 +1,26 @@
+id = "bytedance-seedance-2-6-motion-control"
+label = "Seedance 2.6 Motion Control (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/seedance-2.6/motion-control"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["video", "reference_images"]
+media_lists = ["reference_images"]
+required_slots = ["video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true

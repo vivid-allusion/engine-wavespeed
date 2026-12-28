@@ -1,0 +1,36 @@
+id = "bytedance-seedance-2-6-flash-video-edit"
+label = "Seedance 2.6 Flash Video Edit (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/seedance-2.6-flash/video-edit"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video", "reference_images", "reference_audios"]
+media_lists = ["reference_images", "reference_audios"]
+required_slots = ["video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp4"
+options = [
+  { value = "mp4", label = "mp4" },
+  { value = "mov", label = "mov" },
+]

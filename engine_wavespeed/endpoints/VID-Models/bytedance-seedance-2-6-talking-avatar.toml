@@ -1,0 +1,19 @@
+id = "bytedance-seedance-2-6-talking-avatar"
+label = "Seedance 2.6 Talking Avatar (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/seedance-2.6/talking-avatar"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+]
