@@ -1,0 +1,57 @@
+id = "vidu-q3-image-to-video-pro"
+label = "Vidu Q3 Image To Video Pro (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "vidu/q3/image-to-video-pro"
+description = "Vidu Q3 Image To Video Pro."
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+duration_param_name = "duration"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 1
+max = 16
+
+[params.movement_amplitude]
+label = "Movement Amplitude"
+type = "select"
+default = "auto"
+options = [
+  { value = "auto", label = "auto" },
+  { value = "small", label = "small" },
+  { value = "medium", label = "medium" },
+  { value = "large", label = "large" },
+]
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true
+
+[params.bgm]
+label = "Bgm"
+type = "boolean"
+default = true
+
+[params.seed]
+label = "Seed"
+type = "integer"
