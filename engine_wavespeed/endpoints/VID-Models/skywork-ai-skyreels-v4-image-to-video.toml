@@ -1,0 +1,46 @@
+id = "skywork-ai-skyreels-v4-image-to-video"
+label = "SkyReels V4 Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "skywork-ai/skyreels-v4/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "image"
+end_image_param = "last_image"
+slots = ["image", "last_image", "images"]
+required_slots = ["image"]
+media_lists = ["images"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 3
+max = 15
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.sound]
+label = "Sound"
+type = "boolean"
+default = false
+
+[params.mode]
+label = "Mode"
+type = "select"
+default = "std"
+options = [
+  { value = "std", label = "std" },
+  { value = "fast", label = "fast" },
+]

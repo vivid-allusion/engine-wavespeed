@@ -1,0 +1,51 @@
+id = "skywork-ai-skyreels-v4-text-to-video"
+label = "SkyReels V4 Text To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "skywork-ai/skyreels-v4/text-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "16:9"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+  { value = "1:1", label = "1:1" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 3
+max = 15
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.sound]
+label = "Sound"
+type = "boolean"
+default = false
+
+[params.mode]
+label = "Mode"
+type = "select"
+default = "std"
+options = [
+  { value = "std", label = "std" },
+  { value = "fast", label = "fast" },
+]
