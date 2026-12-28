@@ -1,0 +1,25 @@
+id = "wavespeed-ai-3d-to-video"
+label = "3D To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/3d-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+slots = ["video", "image", "last_image"]
+required_slots = ["video", "image"]
+
+[params.target_resolution]
+label = "Target Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"

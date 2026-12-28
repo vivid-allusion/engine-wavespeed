@@ -1,0 +1,20 @@
+id = "wavespeed-ai-ai-sketch-to-video"
+label = "AI Sketch To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-sketch-to-video"
+
+[general]
+kind = "video"
+duration_param_name = "duration"
+prompt = "none"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 5
+max = 15
