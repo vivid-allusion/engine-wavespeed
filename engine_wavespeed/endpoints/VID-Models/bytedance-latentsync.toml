@@ -1,0 +1,11 @@
+id = "bytedance-latentsync"
+label = "LatentSync (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/latentsync"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "audio"]
+required_slots = ["video", "audio"]

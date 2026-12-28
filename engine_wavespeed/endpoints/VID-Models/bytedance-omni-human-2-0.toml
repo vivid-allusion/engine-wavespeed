@@ -1,0 +1,11 @@
+id = "bytedance-omni-human-2-0"
+label = "OmniHuman 2.0 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/omni-human-2.0"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]

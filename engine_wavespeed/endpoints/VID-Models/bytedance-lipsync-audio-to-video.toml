@@ -1,0 +1,11 @@
+id = "bytedance-lipsync-audio-to-video"
+label = "ByteDance Lipsync (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/lipsync/audio-to-video"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "audio"]
+required_slots = ["video", "audio"]

@@ -1,0 +1,16 @@
+id = "bytedance-waver-1-0"
+label = "Waver 1.0 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/waver-1.0"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.seed]
+label = "Seed"
+type = "integer"
