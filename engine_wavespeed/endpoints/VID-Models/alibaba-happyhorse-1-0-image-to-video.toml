@@ -1,0 +1,33 @@
+id = "alibaba-happyhorse-1-0-image-to-video"
+label = "HappyHorse 1.0 Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "alibaba/happyhorse-1.0/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 3
+max = 15
+
+[params.seed]
+label = "Seed"
+type = "integer"

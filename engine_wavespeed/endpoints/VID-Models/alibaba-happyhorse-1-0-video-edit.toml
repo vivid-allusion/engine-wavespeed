@@ -1,0 +1,26 @@
+id = "alibaba-happyhorse-1-0-video-edit"
+label = "HappyHorse 1.0 Video Edit (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "alibaba/happyhorse-1.0/video-edit"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "video"
+slots = ["video", "images"]
+required_slots = ["video"]
+media_lists = ["images"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
