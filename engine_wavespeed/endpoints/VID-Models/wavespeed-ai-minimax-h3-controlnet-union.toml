@@ -1,0 +1,53 @@
+id = "wavespeed-ai-minimax-h3-controlnet-union"
+label = "WaveSpeed MiniMax H3 ControlNet Union (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/minimax-h3/controlnet-union"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video", "reference_images", "reference_audios"]
+media_lists = ["reference_images", "reference_audios"]
+required_slots = ["video"]
+
+[params.control_type]
+label = "Control Type"
+type = "select"
+default = "pose"
+options = [
+  { value = "pose", label = "Pose" },
+  { value = "depth", label = "Depth" },
+  { value = "canny", label = "Canny" },
+  { value = "soft_edge", label = "Soft Edge" },
+  { value = "lines", label = "Lines" },
+  { value = "scribble", label = "Scribble" },
+  { value = "gray", label = "Gray" },
+]
+
+[params.control_strength]
+label = "Control Strength"
+type = "number"
+default = 1
+min = 0
+max = 2
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "768p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "540p", label = "540p" },
+  { value = "768p", label = "768p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true
+
+[params.seed]
+label = "Seed"
+type = "integer"
