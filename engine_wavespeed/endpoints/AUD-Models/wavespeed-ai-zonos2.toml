@@ -1,0 +1,12 @@
+id = "wavespeed-ai-zonos2"
+label = "Zonos 2 (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/zonos2"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "text"
+image_url_param = "audio"
+required_slots = ["audio"]

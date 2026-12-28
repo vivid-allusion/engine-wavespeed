@@ -1,0 +1,42 @@
+id = "alibaba-qwen-audio-3-1-tts-plus"
+label = "Qwen Audio 3.1 TTS Plus (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "alibaba/qwen-audio-3.1-tts-plus"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "text"
+
+[params.pitch]
+label = "Pitch"
+type = "number"
+default = 1
+min = 0.5
+max = 2
+
+[params.speed]
+label = "Speed"
+type = "number"
+default = 1
+min = 0.5
+max = 2
+
+[params.voice]
+label = "Voice"
+type = "select"
+default = "longanlingxin_v3.1"
+options = [
+  { value = "longanlingxin_v3.1", label = "longanlingxin_v3.1" },
+  { value = "xunanchuan_v3.1", label = "xunanchuan_v3.1" },
+  { value = "longanhuan_v3.1", label = "longanhuan_v3.1" },
+  { value = "longanfengyue_v3.1", label = "longanfengyue_v3.1" },
+]
+
+[params.volume]
+label = "Volume"
+type = "integer"
+default = 50
+min = 0
+max = 100

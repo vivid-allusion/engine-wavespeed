@@ -17,6 +17,7 @@ The rules, all of them learned from a provider rejecting a payload:
 
 from __future__ import annotations
 
+import uuid
 from typing import Any
 
 from .catalog import NON_PAYLOAD_KEYS, EndpointSpec
@@ -82,6 +83,10 @@ def build_input(
 
     if prompt and not spec.prompt_never:
         payload[spec.prompt_param] = prompt
+
+    if spec.model == "minimax/voice-design":
+        # WaveSpeed refuses a repeated id; letter first, letters and digits, 8+.
+        payload["custom_voice_id"] = f"voice{uuid.uuid4().int}"
 
     _add_media(payload, profile, spec, item)
     _add_duration(payload, profile, spec, item, warnings)

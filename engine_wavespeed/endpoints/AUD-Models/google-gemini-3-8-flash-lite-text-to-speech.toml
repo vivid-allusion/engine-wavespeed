@@ -1,0 +1,47 @@
+id = "google-gemini-3-8-flash-lite-text-to-speech"
+label = "Gemini 3.8 Flash Lite Text to Speech (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "google/gemini-3.8-flash-lite/text-to-speech"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "text"
+
+[params.voice]
+label = "Voice"
+type = "select"
+default = "Kore"
+options = [
+  { value = "Achernar", label = "Achernar" },
+  { value = "Achird", label = "Achird" },
+  { value = "Algenib", label = "Algenib" },
+  { value = "Algieba", label = "Algieba" },
+  { value = "Alnilam", label = "Alnilam" },
+  { value = "Aoede", label = "Aoede" },
+  { value = "Autonoe", label = "Autonoe" },
+  { value = "Callirrhoe", label = "Callirrhoe" },
+  { value = "Charon", label = "Charon" },
+  { value = "Despina", label = "Despina" },
+  { value = "Enceladus", label = "Enceladus" },
+  { value = "Erinome", label = "Erinome" },
+  { value = "Fenrir", label = "Fenrir" },
+  { value = "Gacrux", label = "Gacrux" },
+  { value = "Iapetus", label = "Iapetus" },
+  { value = "Kore", label = "Kore" },
+  { value = "Laomedeia", label = "Laomedeia" },
+  { value = "Leda", label = "Leda" },
+  { value = "Orus", label = "Orus" },
+  { value = "Puck", label = "Puck" },
+  { value = "Pulcherrima", label = "Pulcherrima" },
+  { value = "Rasalgethi", label = "Rasalgethi" },
+  { value = "Sadachbia", label = "Sadachbia" },
+  { value = "Sadaltager", label = "Sadaltager" },
+  { value = "Schedar", label = "Schedar" },
+  { value = "Sulafat", label = "Sulafat" },
+  { value = "Umbriel", label = "Umbriel" },
+  { value = "Vindemiatrix", label = "Vindemiatrix" },
+  { value = "Zephyr", label = "Zephyr" },
+  { value = "Zubenelgenubi", label = "Zubenelgenubi" },
+]

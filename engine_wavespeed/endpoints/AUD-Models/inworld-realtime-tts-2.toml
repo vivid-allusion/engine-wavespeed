@@ -1,0 +1,111 @@
+id = "inworld-realtime-tts-2"
+label = "Inworld Realtime TTS 2 (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "inworld/realtime-tts-2"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "text"
+
+[params.delivery_mode]
+label = "Delivery Mode"
+type = "select"
+default = "BALANCED"
+options = [
+  { value = "STABLE", label = "STABLE" },
+  { value = "BALANCED", label = "BALANCED" },
+  { value = "CREATIVE", label = "CREATIVE" },
+]
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "MP3"
+options = [
+  { value = "MP3", label = "MP3" },
+  { value = "LINEAR16", label = "LINEAR16" },
+  { value = "OGG_OPUS", label = "OGG_OPUS" },
+  { value = "FLAC", label = "FLAC" },
+  { value = "WAV", label = "WAV" },
+]
+
+[params.speaking_rate]
+label = "Speaking Rate"
+type = "number"
+default = 1
+min = 0.5
+max = 1.5
+
+[params.voice_id]
+label = "Voice Id"
+type = "select"
+default = "Dennis"
+options = [
+  { value = "Alex", label = "Alex" },
+  { value = "Ashley", label = "Ashley" },
+  { value = "Craig", label = "Craig" },
+  { value = "Deborah", label = "Deborah" },
+  { value = "Dennis", label = "Dennis" },
+  { value = "Edward", label = "Edward" },
+  { value = "Elizabeth", label = "Elizabeth" },
+  { value = "Hades", label = "Hades" },
+  { value = "Julia", label = "Julia" },
+  { value = "Pixie", label = "Pixie" },
+  { value = "Mark", label = "Mark" },
+  { value = "Olivia", label = "Olivia" },
+  { value = "Priya", label = "Priya" },
+  { value = "Ronald", label = "Ronald" },
+  { value = "Sarah", label = "Sarah" },
+  { value = "Shaun", label = "Shaun" },
+  { value = "Theodore", label = "Theodore" },
+  { value = "Timothy", label = "Timothy" },
+  { value = "Wendy", label = "Wendy" },
+  { value = "Dominus", label = "Dominus" },
+  { value = "Hana", label = "Hana" },
+  { value = "Clive", label = "Clive" },
+  { value = "Carter", label = "Carter" },
+  { value = "Blake", label = "Blake" },
+  { value = "Luna", label = "Luna" },
+  { value = "Yichen", label = "Yichen" },
+  { value = "Xiaoyin", label = "Xiaoyin" },
+  { value = "Xinyi", label = "Xinyi" },
+  { value = "Jing", label = "Jing" },
+  { value = "Erik", label = "Erik" },
+  { value = "Katrien", label = "Katrien" },
+  { value = "Lennart", label = "Lennart" },
+  { value = "Lore", label = "Lore" },
+  { value = "Alain", label = "Alain" },
+  { value = "H\u00e9l\u00e8ne", label = "H\u00e9l\u00e8ne" },
+  { value = "Mathieu", label = "Mathieu" },
+  { value = "\u00c9tienne", label = "\u00c9tienne" },
+  { value = "Johanna", label = "Johanna" },
+  { value = "Josef", label = "Josef" },
+  { value = "Gianni", label = "Gianni" },
+  { value = "Orietta", label = "Orietta" },
+  { value = "Asuka", label = "Asuka" },
+  { value = "Satoshi", label = "Satoshi" },
+  { value = "Hyunwoo", label = "Hyunwoo" },
+  { value = "Minji", label = "Minji" },
+  { value = "Seojun", label = "Seojun" },
+  { value = "Yoona", label = "Yoona" },
+  { value = "Szymon", label = "Szymon" },
+  { value = "Wojciech", label = "Wojciech" },
+  { value = "Heitor", label = "Heitor" },
+  { value = "Mait\u00ea", label = "Mait\u00ea" },
+  { value = "Diego", label = "Diego" },
+  { value = "Lupita", label = "Lupita" },
+  { value = "Miguel", label = "Miguel" },
+  { value = "Rafael", label = "Rafael" },
+  { value = "Svetlana", label = "Svetlana" },
+  { value = "Elena", label = "Elena" },
+  { value = "Dmitry", label = "Dmitry" },
+  { value = "Nikolai", label = "Nikolai" },
+  { value = "Riya", label = "Riya" },
+  { value = "Manoj", label = "Manoj" },
+  { value = "Yael", label = "Yael" },
+  { value = "Oren", label = "Oren" },
+  { value = "Nour", label = "Nour" },
+  { value = "Omar", label = "Omar" },
+]

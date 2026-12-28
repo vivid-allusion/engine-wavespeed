@@ -1,0 +1,33 @@
+id = "wavespeed-ai-qwen3-tts-voice-design"
+label = "Qwen3 TTS Voice Design (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/qwen3-tts/voice-design"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "text"
+
+[params.language]
+label = "Language"
+type = "select"
+default = "auto"
+options = [
+  { value = "auto", label = "auto" },
+  { value = "Chinese", label = "Chinese" },
+  { value = "English", label = "English" },
+  { value = "German", label = "German" },
+  { value = "Italian", label = "Italian" },
+  { value = "Portuguese", label = "Portuguese" },
+  { value = "Spanish", label = "Spanish" },
+  { value = "Japanese", label = "Japanese" },
+  { value = "Korean", label = "Korean" },
+  { value = "French", label = "French" },
+  { value = "Russian", label = "Russian" },
+]
+
+[params.voice_description]
+label = "Voice Description"
+type = "text"
+default = "A warm, calm middle-aged woman with a soft, steady voice"

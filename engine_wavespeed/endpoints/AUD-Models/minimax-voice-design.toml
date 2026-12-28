@@ -1,0 +1,15 @@
+id = "minimax-voice-design"
+label = "MiniMax Voice Design (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "minimax/voice-design"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "text"
+
+[params.prompt]
+label = "Prompt"
+type = "text"
+default = "A warm, calm middle-aged woman with a soft, steady voice"

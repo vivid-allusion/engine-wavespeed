@@ -1,0 +1,34 @@
+id = "elevenlabs-multilingual-v2"
+label = "ElevenLabs Multilingual v2 (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "elevenlabs/multilingual-v2"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "text"
+
+[params.similarity]
+label = "Similarity"
+type = "number"
+default = 1
+min = 0
+max = 1
+
+[params.stability]
+label = "Stability"
+type = "number"
+default = 0.5
+min = 0
+max = 1
+
+[params.use_speaker_boost]
+label = "Use Speaker Boost"
+type = "boolean"
+default = true
+
+[params.voice_id]
+label = "Voice Id"
+type = "text"
+default = "Alicia"

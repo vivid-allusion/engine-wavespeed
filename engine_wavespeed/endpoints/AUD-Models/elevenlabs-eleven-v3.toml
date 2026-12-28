@@ -1,0 +1,22 @@
+id = "elevenlabs-eleven-v3"
+label = "ElevenLabs Eleven v3 (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "elevenlabs/eleven-v3"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "text"
+
+[params.stability]
+label = "Stability"
+type = "number"
+default = 0.5
+min = 0
+max = 1
+
+[params.voice_id]
+label = "Voice Id"
+type = "text"
+default = "Alicia"

@@ -1,0 +1,78 @@
+id = "google-gemini-2-5-pro-text-to-speech"
+label = "Gemini 2.5 Pro Text to Speech (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "google/gemini-2.5-pro/text-to-speech"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "text"
+
+[params.language]
+label = "Language"
+type = "select"
+default = "English (United States)"
+options = [
+  { value = "Arabic (Egypt)", label = "Arabic (Egypt)" },
+  { value = "Bangla (Bangladesh)", label = "Bangla (Bangladesh)" },
+  { value = "Dutch (Netherlands)", label = "Dutch (Netherlands)" },
+  { value = "English (India)", label = "English (India)" },
+  { value = "English (United States)", label = "English (United States)" },
+  { value = "French (France)", label = "French (France)" },
+  { value = "German (Germany)", label = "German (Germany)" },
+  { value = "Hindi (India)", label = "Hindi (India)" },
+  { value = "Indonesian (Indonesia)", label = "Indonesian (Indonesia)" },
+  { value = "Italian (Italy)", label = "Italian (Italy)" },
+  { value = "Japanese (Japan)", label = "Japanese (Japan)" },
+  { value = "Korean (South Korea)", label = "Korean (South Korea)" },
+  { value = "Marathi (India)", label = "Marathi (India)" },
+  { value = "Polish (Poland)", label = "Polish (Poland)" },
+  { value = "Portuguese (Brazil)", label = "Portuguese (Brazil)" },
+  { value = "Romanian (Romania)", label = "Romanian (Romania)" },
+  { value = "Russian (Russia)", label = "Russian (Russia)" },
+  { value = "Spanish (Spain)", label = "Spanish (Spain)" },
+  { value = "Tamil (India)", label = "Tamil (India)" },
+  { value = "Telugu (India)", label = "Telugu (India)" },
+  { value = "Thai (Thailand)", label = "Thai (Thailand)" },
+  { value = "Turkish (Turkey)", label = "Turkish (Turkey)" },
+  { value = "Ukrainian (Ukraine)", label = "Ukrainian (Ukraine)" },
+  { value = "Vietnamese (Vietnam)", label = "Vietnamese (Vietnam)" },
+]
+
+[params.voice]
+label = "Voice"
+type = "select"
+default = "Kore"
+options = [
+  { value = "Achernar", label = "Achernar" },
+  { value = "Achird", label = "Achird" },
+  { value = "Algenib", label = "Algenib" },
+  { value = "Algieba", label = "Algieba" },
+  { value = "Alnilam", label = "Alnilam" },
+  { value = "Aoede", label = "Aoede" },
+  { value = "Autonoe", label = "Autonoe" },
+  { value = "Callirrhoe", label = "Callirrhoe" },
+  { value = "Charon", label = "Charon" },
+  { value = "Despina", label = "Despina" },
+  { value = "Enceladus", label = "Enceladus" },
+  { value = "Erinome", label = "Erinome" },
+  { value = "Fenrir", label = "Fenrir" },
+  { value = "Gacrux", label = "Gacrux" },
+  { value = "Iapetus", label = "Iapetus" },
+  { value = "Kore", label = "Kore" },
+  { value = "Laomedeia", label = "Laomedeia" },
+  { value = "Leda", label = "Leda" },
+  { value = "Orus", label = "Orus" },
+  { value = "Puck", label = "Puck" },
+  { value = "Pulcherrima", label = "Pulcherrima" },
+  { value = "Rasalgethi", label = "Rasalgethi" },
+  { value = "Sadachbia", label = "Sadachbia" },
+  { value = "Sadaltager", label = "Sadaltager" },
+  { value = "Schedar", label = "Schedar" },
+  { value = "Sulafat", label = "Sulafat" },
+  { value = "Umbriel", label = "Umbriel" },
+  { value = "Vindemiatrix", label = "Vindemiatrix" },
+  { value = "Zephyr", label = "Zephyr" },
+  { value = "Zubenelgenubi", label = "Zubenelgenubi" },
+]
