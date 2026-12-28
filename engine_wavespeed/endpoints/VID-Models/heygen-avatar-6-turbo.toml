@@ -1,0 +1,22 @@
+id = "heygen-avatar-6-turbo"
+label = "HeyGen Avatar 6 Turbo (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "heygen/avatar-6/turbo"
+description = "HeyGen Avatar 6 Turbo: a faster talking video from a face picture and a voice."
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "image"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+]

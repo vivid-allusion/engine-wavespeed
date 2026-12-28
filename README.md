@@ -2,7 +2,7 @@
 
 A WaveSpeedAI (https://wavespeed.ai) engine: image, video and audio models through one key, `WAVESPEED_API_KEY`.
 
-Seven models, one TOML each under `engine_wavespeed/endpoints/`, written from each model's page
+470 models, one TOML each under `engine_wavespeed/endpoints/`, written from each model's page
 (`https://wavespeed.ai/models/<id>/llms.txt`):
 
 - pictures (`IMG-Models/`): `wavespeed-ai/z-image/turbo`, `bytedance/seedream-v4.5`, `bytedance/seedream-v4.5/edit`;
