@@ -1,0 +1,47 @@
+id = "pixverse-pixverse-v6-max-image-to-video"
+label = "PixVerse V6 Max Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pixverse/pixverse-v6-max/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "360p", label = "360p" },
+  { value = "540p", label = "540p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 1
+max = 15
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = false
+
+[params.generate_multi_clip]
+label = "Generate Multi Clip"
+type = "boolean"
+default = false
+
+[params.seed]
+label = "Seed"
+type = "integer"
+min = 0
+max = 2147483647

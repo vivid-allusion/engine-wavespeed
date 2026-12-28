@@ -1,0 +1,55 @@
+id = "pixverse-pixverse-v6-extend"
+label = "PixVerse V6 Extend (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pixverse/pixverse-v6/extend"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "video"
+slots = ["video"]
+required_slots = ["video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "360p", label = "360p" },
+  { value = "540p", label = "540p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 1
+max = 15
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = false
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.style]
+label = "Style"
+type = "select"
+options = [
+  { value = "anime", label = "anime" },
+  { value = "3d_animation", label = "3d_animation" },
+  { value = "clay", label = "clay" },
+  { value = "comic", label = "comic" },
+  { value = "cyberpunk", label = "cyberpunk" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
