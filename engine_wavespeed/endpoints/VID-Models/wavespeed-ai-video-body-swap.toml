@@ -1,0 +1,11 @@
+id = "wavespeed-ai-video-body-swap"
+label = "Video Body Swap (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-body-swap"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["image", "video"]
+required_slots = ["image", "video"]

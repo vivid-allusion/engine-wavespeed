@@ -1,0 +1,28 @@
+id = "wavespeed-ai-video-face-swap"
+label = "Video Face Swap (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-face-swap"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "face_image"]
+required_slots = ["video", "face_image"]
+
+[params.target_index]
+label = "Target Index"
+type = "integer"
+default = 0
+min = 0
+max = 10
+
+[params.target_gender]
+label = "Target Gender"
+type = "select"
+default = "all"
+options = [
+  { value = "all", label = "All" },
+  { value = "male", label = "Male" },
+  { value = "female", label = "Female" },
+]
