@@ -1,0 +1,24 @@
+id = "mirelo-ai-sfx-1-6-text-to-audio"
+label = "Mirelo SFX 1.6 Text to Audio (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "mirelo-ai/sfx-1.6/text-to-audio"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "text_prompt"
+
+[params.duration]
+label = "Duration"
+type = "number"
+default = 10
+min = 0.1
+max = 60
+
+[params.num_samples]
+label = "Num Samples"
+type = "integer"
+default = 1
+min = 1
+max = 4

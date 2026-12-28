@@ -1,0 +1,28 @@
+id = "elevenlabs-sound-effects-v3"
+label = "ElevenLabs Sound Effects v3 (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "elevenlabs/sound-effects-v3"
+
+[general]
+kind = "audio"
+prompt = "required"
+
+[params.duration]
+label = "Duration"
+type = "number"
+default = 5
+min = 0.5
+max = 30
+
+[params.loop]
+label = "Loop"
+type = "boolean"
+default = false
+
+[params.prompt_influence]
+label = "Prompt Influence"
+type = "number"
+default = 0.3
+min = 0
+max = 1

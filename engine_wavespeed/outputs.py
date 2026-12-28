@@ -55,6 +55,8 @@ def sniff_extension(data: bytes, media_type: str) -> str:
         return ".wav"
     if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
         return ".webp"
+    if data[0] == 0xFF and data[1] & 0xF6 == 0xF0:
+        return ".aac"
     if data[4:8] == b"ftyp":
         return ".mp4"
     if _looks_like_text(data):

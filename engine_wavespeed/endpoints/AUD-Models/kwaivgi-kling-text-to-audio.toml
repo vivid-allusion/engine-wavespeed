@@ -1,0 +1,16 @@
+id = "kwaivgi-kling-text-to-audio"
+label = "Kling Text to Audio (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-text-to-audio"
+
+[general]
+kind = "audio"
+prompt = "required"
+
+[params.duration]
+label = "Duration"
+type = "number"
+default = 10
+min = 3
+max = 10

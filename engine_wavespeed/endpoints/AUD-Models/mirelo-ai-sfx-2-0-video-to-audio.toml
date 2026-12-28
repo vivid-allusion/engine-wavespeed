@@ -1,0 +1,46 @@
+id = "mirelo-ai-sfx-2-0-video-to-audio"
+label = "Mirelo SFX 2.0 Video to Audio (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "mirelo-ai/sfx-2.0/video-to-audio"
+
+[general]
+kind = "audio"
+prompt = "optional"
+image_url_param = "video"
+required_slots = ["video"]
+
+[params.audio_bitrate_kbps]
+label = "Audio Bitrate Kbps"
+type = "integer"
+min = 32
+max = 320
+
+[params.duration]
+label = "Duration"
+type = "number"
+default = 10
+min = 1
+max = 600
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "wav"
+options = [
+  { value = "wav", label = "wav" },
+  { value = "mp3", label = "mp3" },
+  { value = "aac", label = "aac" },
+  { value = "flac", label = "flac" },
+]
+
+[params.preserve_speech]
+label = "Preserve Speech"
+type = "boolean"
+default = true
+
+[params.seed]
+label = "Seed"
+type = "integer"
+min = 0
+max = 2147483647

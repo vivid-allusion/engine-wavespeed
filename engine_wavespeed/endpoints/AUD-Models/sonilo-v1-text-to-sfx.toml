@@ -1,0 +1,27 @@
+id = "sonilo-v1-text-to-sfx"
+label = "Sonilo Text to SFX (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "sonilo/v1/text-to-sfx"
+
+[general]
+kind = "audio"
+prompt = "required"
+
+[params.audio_format]
+label = "Audio Format"
+type = "select"
+default = "aac"
+options = [
+  { value = "wav", label = "wav" },
+  { value = "mp3", label = "mp3" },
+  { value = "aac", label = "aac" },
+  { value = "flac", label = "flac" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 10
+min = 1
+max = 180
