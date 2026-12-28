@@ -1,0 +1,44 @@
+id = "alibaba-wan-3-0-prime-video-extend"
+label = "Wan 3.0 Prime Video Extend (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "alibaba/wan-3.0-prime/video-extend"
+
+[general]
+kind = "video"
+prompt = "required"
+end_image_param = "last_image"
+duration_param_name = "duration"
+slots = ["video", "last_image"]
+required_slots = ["video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 2
+max = 30
+
+[params.enable_prompt_expansion]
+label = "Prompt Expansion"
+type = "boolean"
+default = false
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true
+
+[params.seed]
+label = "Seed"
+type = "integer"
