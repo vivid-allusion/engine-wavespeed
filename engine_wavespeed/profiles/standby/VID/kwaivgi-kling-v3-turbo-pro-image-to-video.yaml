@@ -1,0 +1,8 @@
+platform: wavespeed
+media_type: video
+endpoint: "kwaivgi/kling-v3-turbo-pro/image-to-video"
+description: "Kling 3 Turbo Pro Image To Video (WaveSpeed)"
+parameters:
+  duration: 5
+prompt_prefix: ""
+prompt_suffix: ""

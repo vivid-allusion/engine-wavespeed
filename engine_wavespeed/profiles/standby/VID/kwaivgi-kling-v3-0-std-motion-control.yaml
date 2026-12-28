@@ -1,0 +1,9 @@
+platform: wavespeed
+media_type: video
+endpoint: "kwaivgi/kling-v3.0-std/motion-control"
+description: "Kling 3.0 Std Motion Control (WaveSpeed)"
+parameters:
+  character_orientation: "video"
+  keep_original_sound: true
+prompt_prefix: ""
+prompt_suffix: ""

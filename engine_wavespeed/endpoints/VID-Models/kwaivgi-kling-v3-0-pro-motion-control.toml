@@ -1,0 +1,25 @@
+id = "kwaivgi-kling-v3-0-pro-motion-control"
+label = "Kling 3.0 Pro Motion Control (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-v3.0-pro/motion-control"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["image", "video"]
+required_slots = ["image", "video"]
+
+[params.character_orientation]
+label = "Character Orientation"
+type = "select"
+default = "video"
+options = [
+  { value = "image", label = "image" },
+  { value = "video", label = "video" },
+]
+
+[params.keep_original_sound]
+label = "Keep Original Sound"
+type = "boolean"
+default = true
