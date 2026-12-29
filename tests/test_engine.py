@@ -80,9 +80,9 @@ def server(monkeypatch):
     stand_in.server.shutdown()
 
 
-def run(server, tmp_path, model="wavespeed-ai/z-image/turbo", refs=(), key=KEY):
+def run(server, tmp_path, model="wavespeed-ai/z-image/turbo", refs=(), key=KEY, params=None):
     profile = {"endpoint": model, "base_url": server.url, "poll_interval": 0, "retry_base_delay": 0,
-               "parameters": {"output_format": "png"}}
+               "parameters": {"output_format": "png", **(params or {})}}
     item = InputFile(path=tmp_path / "s.md", prompt="a fox", reference_urls=[str(r) for r in refs])
     return Engine(profile, tmp_path / "out", api_key=key).run([item])
 
@@ -185,7 +185,8 @@ def test_pixverse_reference_names_the_pictures_and_v6_sends_duration_0_with_clip
 def test_kling_effects_sends_the_uploaded_picture_and_the_effect_only(server, tmp_path):
     still = tmp_path / "still.png"
     still.write_bytes(PNG)
-    out = run(server, tmp_path, "kwaivgi/kling-effects", [still])
+    out = run(server, tmp_path, "kwaivgi/kling-effects", [still],
+               params={"effect_scene": "glamour_photo_shoot"})
     assert out[0].status == "ok"
     assert json.loads(server.calls("POST")[1][3]) == {
         "image": "https://cdn.invalid/up.png", "effect_scene": "glamour_photo_shoot"}
