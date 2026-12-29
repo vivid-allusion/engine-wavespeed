@@ -1,0 +1,11 @@
+id = "wavespeed-ai-ai-kissing"
+label = "AI Kissing (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-kissing"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["image", "right_image"]
+required_slots = ["image"]

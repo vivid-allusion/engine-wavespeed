@@ -1,0 +1,19 @@
+id = "wavespeed-ai-ai-virtual-outfit-tryon"
+label = "AI Virtual Outfit Try-On (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-virtual-outfit-tryon"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["image", "clothes_images"]
+required_slots = ["image", "clothes_images"]
+media_lists = ["clothes_images"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 5
+max = 15
