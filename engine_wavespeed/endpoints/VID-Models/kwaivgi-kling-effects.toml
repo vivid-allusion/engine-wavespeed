@@ -1,0 +1,86 @@
+id = "kwaivgi-kling-effects"
+label = "Kling Effects (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-effects"
+
+[general]
+kind = "video"
+prompt = "none"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.effect_scene]
+label = "Effect"
+type = "select"
+default = "glamour_photo_shoot"
+options = [
+  { value = "glamour_photo_shoot", label = "Glamour Photo Shoot" },
+  { value = "box_of_joy", label = "Box Of Joy" },
+  { value = "first_toast_of_the_year", label = "First Toast Of The Year" },
+  { value = "my_santa_pic", label = "My Santa Pic" },
+  { value = "santa_gift", label = "Santa Gift" },
+  { value = "steampunk_christmas", label = "Steampunk Christmas" },
+  { value = "snowglobe", label = "Snowglobe" },
+  { value = "ornament_crash", label = "Ornament Crash" },
+  { value = "santa_express", label = "Santa Express" },
+  { value = "instant_christmas", label = "Instant Christmas" },
+  { value = "coronation_of_frost", label = "Coronation Of Frost" },
+  { value = "building_sweater", label = "Building Sweater" },
+  { value = "spark_in_the_snow", label = "Spark In The Snow" },
+  { value = "scarlet_and_snow", label = "Scarlet And Snow" },
+  { value = "bullet_time_lite", label = "Bullet Time Lite" },
+  { value = "jumping_ginger_joy", label = "Jumping Ginger Joy" },
+  { value = "pure_white_wings", label = "Pure White Wings" },
+  { value = "black_wings", label = "Black Wings" },
+  { value = "golden_wing", label = "Golden Wing" },
+  { value = "pink_pink_wings", label = "Pink Pink Wings" },
+  { value = "venomous_spider", label = "Venomous Spider" },
+  { value = "throne_of_king", label = "Throne Of King" },
+  { value = "luminous_elf", label = "Luminous Elf" },
+  { value = "woodland_elf", label = "Woodland Elf" },
+  { value = "guardian_spirit", label = "Guardian Spirit" },
+  { value = "swish_swish", label = "Swish Swish" },
+  { value = "snowboarding", label = "Snowboarding" },
+  { value = "witch_transform", label = "Witch Transform" },
+  { value = "vampire_transform", label = "Vampire Transform" },
+  { value = "pumpkin_head_transform", label = "Pumpkin Head Transform" },
+  { value = "demon_transform", label = "Demon Transform" },
+  { value = "mummy_transform", label = "Mummy Transform" },
+  { value = "zombie_transform", label = "Zombie Transform" },
+  { value = "cute_pumpkin_transform", label = "Cute Pumpkin Transform" },
+  { value = "halloween_escape", label = "Halloween Escape" },
+  { value = "running_man", label = "Running Man" },
+  { value = "3d_cartoon_2", label = "3D Cartoon 2" },
+  { value = "surfsurf", label = "Surfsurf" },
+  { value = "skateskate", label = "Skateskate" },
+  { value = "pet_dance", label = "Pet Dance" },
+  { value = "pet_moto_rider", label = "Pet Moto Rider" },
+  { value = "swing_swing", label = "Swing Swing" },
+  { value = "day_to_night", label = "Day To Night" },
+  { value = "palm_sized_figure_pro", label = "Palm Sized Figure Pro" },
+  { value = "korean_baseball", label = "Korean Baseball" },
+  { value = "f1_live", label = "F1 Live" },
+  { value = "football_live", label = "Football Live" },
+  { value = "tennis_trend", label = "Tennis Trend" },
+  { value = "red_card_sent_off", label = "Red Card Sent Off" },
+  { value = "air_dunk", label = "Air Dunk" },
+  { value = "martial_meow", label = "Martial Meow" },
+  { value = "magic_world_vlog", label = "Magic World Vlog" },
+  { value = "spielberg_transition", label = "Spielberg Transition" },
+  { value = "landmark_reveal", label = "Landmark Reveal" },
+  { value = "bullet_time_360", label = "Bullet Time 360" },
+  { value = "flash_ride", label = "Flash Ride" },
+  { value = "magic_carpet_ride", label = "Magic Carpet Ride" },
+  { value = "return_of_the_king", label = "Return Of The King" },
+  { value = "dance_with_dragon", label = "Dance With Dragon" },
+  { value = "bloodline_dance", label = "Bloodline Dance" },
+  { value = "sassy_shake", label = "Sassy Shake" },
+  { value = "twist_shake", label = "Twist Shake" },
+  { value = "get_rich_quick", label = "Get Rich Quick" },
+  { value = "make_it_rain", label = "Make It Rain" },
+  { value = "skyfall", label = "Skyfall" },
+  { value = "surprise_bouquet", label = "Surprise Bouquet" },
+  { value = "happy_birthday", label = "Happy Birthday" },
+]

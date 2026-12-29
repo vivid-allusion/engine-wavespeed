@@ -49,3 +49,10 @@ def test_the_video_outpainter_and_fps_increaser_take_a_clip_and_their_own_settin
     assert outpainter.params["target_resolution"]["default"] == "720p"
     assert "default" not in outpainter.params["seed"]
     assert not specs["wavespeed-ai/video-fps-increaser"].params
+
+
+def test_kling_effects_takes_a_picture_and_one_of_67_effects():
+    spec = load_catalog().get("kwaivgi/kling-effects")
+    assert spec.category == "VID" and spec.prompt_never
+    effect = spec.params["effect_scene"]
+    assert len(effect["options"]) == 67 and effect["default"] == "glamour_photo_shoot"
