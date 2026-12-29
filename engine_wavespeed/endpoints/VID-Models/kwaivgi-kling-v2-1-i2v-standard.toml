@@ -1,0 +1,22 @@
+id = "kwaivgi-kling-v2-1-i2v-standard"
+label = "Kling 2.1 I2V Standard (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-v2.1-i2v-standard"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+duration_param_name = "duration"
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 10, label = "10" },
+]
