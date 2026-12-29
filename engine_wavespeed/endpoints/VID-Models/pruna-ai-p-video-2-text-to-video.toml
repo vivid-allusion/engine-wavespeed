@@ -1,0 +1,58 @@
+id = "pruna-ai-p-video-2-text-to-video"
+label = "P Video 2 Text To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pruna-ai/p-video-2/text-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 1
+max = 20
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "16:9"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+  { value = "4:3", label = "4:3" },
+  { value = "3:4", label = "3:4" },
+  { value = "3:2", label = "3:2" },
+  { value = "2:3", label = "2:3" },
+  { value = "1:1", label = "1:1" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.draft]
+label = "Draft"
+type = "boolean"
+default = false
+
+[params.save_audio]
+label = "Save Audio"
+type = "boolean"
+default = true
+
+[params.prompt_upsampling]
+label = "Prompt Upsampling"
+type = "boolean"
+default = true
+
+[params.seed]
+label = "Seed"
+type = "integer"

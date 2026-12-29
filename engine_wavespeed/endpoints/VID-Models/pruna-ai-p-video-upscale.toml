@@ -1,0 +1,38 @@
+id = "pruna-ai-p-video-upscale"
+label = "P Video Upscale (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pruna-ai/p-video/upscale"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.target_resolution]
+label = "Target Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
+
+[params.fps]
+label = "FPS"
+type = "select"
+default = 24
+options = [
+  { value = 24, label = "24" },
+  { value = 30, label = "30" },
+  { value = 60, label = "60" },
+]
+
+[params.turbo]
+label = "Turbo"
+type = "boolean"
+default = false

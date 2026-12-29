@@ -1,0 +1,32 @@
+id = "pruna-ai-p-video-edit"
+label = "P Video Edit (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pruna-ai/p-video/edit"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video", "images"]
+required_slots = ["video"]
+media_lists = ["images"]
+image_url_param = "video"
+
+[params.prompt_upsampling]
+label = "Prompt Upsampling"
+type = "boolean"
+default = true
+
+[params.draft]
+label = "Draft"
+type = "boolean"
+default = false
+
+[params.save_audio]
+label = "Save Audio"
+type = "boolean"
+default = true
+
+[params.seed]
+label = "Seed"
+type = "integer"

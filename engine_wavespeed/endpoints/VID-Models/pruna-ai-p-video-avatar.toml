@@ -1,0 +1,30 @@
+id = "pruna-ai-p-video-avatar"
+label = "P Video Avatar (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pruna-ai/p-video/avatar"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["image", "audio"]
+required_slots = ["image", "audio"]
+image_url_param = "image"
+
+[params.video_prompt]
+label = "Video Prompt"
+type = "text"
+default = "The person is talking."
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"

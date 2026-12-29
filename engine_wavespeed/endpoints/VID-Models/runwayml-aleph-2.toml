@@ -1,0 +1,22 @@
+id = "runwayml-aleph-2"
+label = "Runway Aleph 2 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "runwayml/aleph-2"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video", "keyframe_images"]
+required_slots = ["video"]
+media_lists = ["keyframe_images"]
+image_url_param = "video"
+
+[params.keyframe_positions]
+label = "Keyframe Positions"
+type = "text"
+list = true
+
+[params.seed]
+label = "Seed"
+type = "integer"

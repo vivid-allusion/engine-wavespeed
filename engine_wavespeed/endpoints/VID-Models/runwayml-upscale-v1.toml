@@ -1,0 +1,13 @@
+id = "runwayml-upscale-v1"
+label = "Runway Upscale V1 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "runwayml/upscale-v1"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+

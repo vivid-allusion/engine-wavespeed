@@ -1,0 +1,47 @@
+id = "pruna-ai-p-video-2-image-to-video"
+label = "P Video 2 Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pruna-ai/p-video-2/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["image"]
+required_slots = ["image"]
+image_url_param = "image"
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 1
+max = 20
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.draft]
+label = "Draft"
+type = "boolean"
+default = false
+
+[params.save_audio]
+label = "Save Audio"
+type = "boolean"
+default = true
+
+[params.prompt_upsampling]
+label = "Prompt Upsampling"
+type = "boolean"
+default = true
+
+[params.seed]
+label = "Seed"
+type = "integer"

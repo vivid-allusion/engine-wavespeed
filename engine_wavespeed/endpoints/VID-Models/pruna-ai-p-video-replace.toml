@@ -1,0 +1,37 @@
+id = "pruna-ai-p-video-replace"
+label = "P Video Replace (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pruna-ai/p-video/replace"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["video", "images"]
+required_slots = ["video", "images"]
+media_lists = ["images"]
+image_url_param = "video"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.fps]
+label = "FPS"
+type = "select"
+default = "original"
+options = [
+  { value = "original", label = "original" },
+  { value = "24", label = "24" },
+  { value = "48", label = "48" },
+]
+
+[params.save_audio]
+label = "Save Audio"
+type = "boolean"
+default = true
