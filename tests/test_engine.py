@@ -180,3 +180,17 @@ def test_pixverse_reference_names_the_pictures_and_v6_sends_duration_0_with_clip
     assert body["duration"] == 0 and body["videos"] == [clip]
     with pytest.raises(Exception, match="needs one of"):
         build_input({}, load_catalog().get("pixverse/pixverse-v7/reference-to-video"), {}, "p", InputFile(path=tmp_path / "a.md", prompt="p"))
+
+
+def test_kling_effects_sends_the_uploaded_picture_and_the_effect_only(server, tmp_path):
+    still = tmp_path / "still.png"
+    still.write_bytes(PNG)
+    out = run(server, tmp_path, "kwaivgi/kling-effects", [still])
+    assert out[0].status == "ok"
+    assert json.loads(server.calls("POST")[1][3]) == {
+        "image": "https://cdn.invalid/up.png", "effect_scene": "glamour_photo_shoot"}
+
+
+def test_kling_effects_without_a_picture_sends_nothing(server, tmp_path):
+    out = run(server, tmp_path, "kwaivgi/kling-effects")
+    assert out[0].status == "error" and server.seen == []
