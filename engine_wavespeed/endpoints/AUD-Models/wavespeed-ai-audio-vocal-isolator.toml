@@ -1,0 +1,12 @@
+id = "wavespeed-ai-audio-vocal-isolator"
+label = "Audio Vocal Isolator (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/audio-vocal-isolator"
+
+[general]
+kind = "audio"
+prompt = "none"
+image_url_param = "audio"
+slots = ["audio"]
+required_slots = ["audio"]

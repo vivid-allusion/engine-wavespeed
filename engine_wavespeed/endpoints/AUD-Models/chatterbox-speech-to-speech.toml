@@ -1,0 +1,12 @@
+id = "chatterbox-speech-to-speech"
+label = "Chatterbox Speech to Speech (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "chatterbox/speech-to-speech"
+
+[general]
+kind = "audio"
+prompt = "none"
+image_url_param = "audio"
+slots = ["audio", "reference_audio"]
+required_slots = ["audio"]
