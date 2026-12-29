@@ -1,0 +1,17 @@
+id = "bria-video-eraser-prompt"
+label = "Bria Video Eraser (Prompt) (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bria/video-eraser/prompt"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.copy_audio]
+label = "Copy Audio"
+type = "boolean"
+default = true

@@ -1,0 +1,17 @@
+id = "bria-video-eraser-mask"
+label = "Bria Video Eraser (Mask) (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bria/video-eraser/mask"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "mask_video"]
+required_slots = ["video", "mask_video"]
+image_url_param = "video"
+
+[params.copy_audio]
+label = "Copy Audio"
+type = "boolean"
+default = true

@@ -1,0 +1,51 @@
+id = "bria-fibo-video-background-remover"
+label = "Bria Video Background Remover (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bria/fibo/video-background-remover"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.background_color]
+label = "Background Color"
+type = "select"
+default = "Transparent"
+options = [
+  { value = "Transparent", label = "Transparent" },
+  { value = "Black", label = "Black" },
+  { value = "White", label = "White" },
+  { value = "Gray", label = "Gray" },
+  { value = "Red", label = "Red" },
+  { value = "Green", label = "Green" },
+  { value = "Blue", label = "Blue" },
+  { value = "Yellow", label = "Yellow" },
+  { value = "Cyan", label = "Cyan" },
+  { value = "Magenta", label = "Magenta" },
+  { value = "Orange", label = "Orange" },
+]
+
+[params.output_container_and_codec]
+label = "Output Container and Codec"
+type = "select"
+default = "webm_vp9"
+options = [
+  { value = "webm_vp9", label = "webm_vp9" },
+  { value = "mp4_h264", label = "mp4_h264" },
+  { value = "mp4_h265", label = "mp4_h265" },
+  { value = "mov_h265", label = "mov_h265" },
+  { value = "mov_proresks", label = "mov_proresks" },
+  { value = "mkv_h264", label = "mkv_h264" },
+  { value = "mkv_h265", label = "mkv_h265" },
+  { value = "mkv_vp9", label = "mkv_vp9" },
+  { value = "gif", label = "gif" },
+]
+
+[params.preserve_audio]
+label = "Preserve Audio"
+type = "boolean"
+default = true

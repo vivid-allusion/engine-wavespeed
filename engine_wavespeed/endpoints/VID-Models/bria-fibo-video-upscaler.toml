@@ -1,0 +1,37 @@
+id = "bria-fibo-video-upscaler"
+label = "Bria Video Upscaler (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bria/fibo/video-upscaler"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.target_resolution]
+label = "Target Resolution"
+type = "select"
+default = "2k"
+options = [
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
+
+[params.output_container_and_codec]
+label = "Output Container and Codec"
+type = "select"
+default = "mp4_h264"
+options = [
+  { value = "webm_vp9", label = "webm_vp9" },
+  { value = "mp4_h264", label = "mp4_h264" },
+  { value = "mp4_h265", label = "mp4_h265" },
+  { value = "mov_h265", label = "mov_h265" },
+  { value = "mov_proresks", label = "mov_proresks" },
+  { value = "mkv_h264", label = "mkv_h264" },
+  { value = "mkv_h265", label = "mkv_h265" },
+  { value = "mkv_vp9", label = "mkv_vp9" },
+  { value = "gif", label = "gif" },
+]
