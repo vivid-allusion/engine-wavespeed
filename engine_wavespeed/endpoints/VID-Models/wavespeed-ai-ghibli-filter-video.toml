@@ -1,0 +1,20 @@
+id = "wavespeed-ai-ghibli-filter-video"
+label = "Ghibli Filter Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ghibli-filter/video"
+
+[general]
+kind = "video"
+prompt = "none"
+duration_param_name = "duration"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 5
+max = 15
