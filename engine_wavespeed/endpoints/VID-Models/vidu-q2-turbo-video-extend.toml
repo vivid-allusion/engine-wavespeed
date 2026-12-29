@@ -1,0 +1,31 @@
+id = "vidu-q2-turbo-video-extend"
+label = "Vidu Q2 Turbo Video Extend (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "vidu/q2-turbo/video-extend"
+description = "Vidu Q2 Turbo Video Extend."
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "video"
+duration_param_name = "duration"
+slots = ["video", "image"]
+required_slots = ["video"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 1
+max = 7
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "540p", label = "540p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]

@@ -1,0 +1,50 @@
+id = "vidu-q2-pro-image-to-video-fast"
+label = "Vidu Q2 Pro Image To Video Fast (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "vidu/q2-pro/image-to-video-fast"
+description = "Vidu Q2 Pro Image To Video Fast."
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+duration_param_name = "duration"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 1
+max = 8
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.bgm]
+label = "Bgm"
+type = "boolean"
+default = true
+
+[params.movement_amplitude]
+label = "Movement Amplitude"
+type = "select"
+default = "auto"
+options = [
+  { value = "auto", label = "auto" },
+  { value = "small", label = "small" },
+  { value = "medium", label = "medium" },
+  { value = "large", label = "large" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"

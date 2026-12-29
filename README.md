@@ -2,7 +2,7 @@
 
 A WaveSpeedAI (https://wavespeed.ai) engine: image, video and audio models through one key, `WAVESPEED_API_KEY`.
 
-476 models, one TOML each under `engine_wavespeed/endpoints/`, written from each model's page
+481 models, one TOML each under `engine_wavespeed/endpoints/`, written from each model's page
 (`https://wavespeed.ai/models/<id>/llms.txt`):
 
 - pictures (`IMG-Models/`): `wavespeed-ai/z-image/turbo`, `bytedance/seedream-v4.5`, `bytedance/seedream-v4.5/edit`;
@@ -14,6 +14,7 @@ A WaveSpeedAI (https://wavespeed.ai) engine: image, video and audio models throu
   `pixverse/pixverse-v6-max/{text-to-video,image-to-video}` and `pixverse/pixverse-v5-{t2v,i2v,transition,effects}`, `pixverse/pixverse-v7/{text-to-video,image-to-video}`, and `pixverse/pixverse-{v6,v7}/reference-to-video`;
 - video, Kling AI avatars and lipsync (`VID-Models/`): `kwaivgi/kling-v{1,2}-ai-avatar-{pro,standard}`, `kwaivgi/kling-lipsync/audio-to-video`;
 - video, WaveSpeed swap (`VID-Models/`): `wavespeed-ai/video-{face,head,body}-swap`;
+- video, Vidu (`VID-Models/`): `vidu/q2-pro/{image-to-video-fast,start-end-to-video-fast,video-extend}`, `vidu/q2-turbo/video-extend`, `vidu/q3-ad`;
 - sound (`AUD-Models/`): `minimax/speech-2.6-turbo`, `elevenlabs/music-v2.5`.
 
 A run submits once with `POST /{model_id}` (a submit is never resent, so a prediction is never charged twice), then
