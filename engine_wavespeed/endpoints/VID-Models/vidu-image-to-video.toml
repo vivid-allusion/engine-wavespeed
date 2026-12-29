@@ -1,0 +1,17 @@
+id = "vidu-image-to-video"
+label = "Vidu Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "vidu/image-to-video"
+description = "Vidu Image To Video."
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.seed]
+label = "Seed"
+type = "integer"

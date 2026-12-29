@@ -1,0 +1,32 @@
+id = "pika-v2-2-i2v"
+label = "Pika 2.2 Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pika/v2.2-i2v"
+description = "Pika 2.2 Image To Video."
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "image"
+duration_param_name = "duration"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.size]
+label = "Size"
+type = "select"
+default = "1280*720"
+options = [
+  { value = "1280*720", label = "1280*720" },
+  { value = "720*1280", label = "720*1280" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 10, label = "10" },
+]
