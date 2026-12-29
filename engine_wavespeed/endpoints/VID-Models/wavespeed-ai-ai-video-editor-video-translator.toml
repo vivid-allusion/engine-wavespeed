@@ -1,0 +1,182 @@
+id = "wavespeed-ai-ai-video-editor-video-translator"
+label = "AI Video Editor Video Translator (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-video-editor/video-translator"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+
+[params.target_language]
+label = "Target Language"
+type = "select"
+default = "en"
+options = [
+  { value = "en", label = "en" },
+  { value = "es", label = "es" },
+  { value = "fr", label = "fr" },
+  { value = "de", label = "de" },
+  { value = "it", label = "it" },
+  { value = "pt", label = "pt" },
+  { value = "nl", label = "nl" },
+  { value = "sv", label = "sv" },
+  { value = "da", label = "da" },
+  { value = "no", label = "no" },
+  { value = "fi", label = "fi" },
+  { value = "el", label = "el" },
+  { value = "ru", label = "ru" },
+  { value = "pl", label = "pl" },
+  { value = "tr", label = "tr" },
+  { value = "he", label = "he" },
+  { value = "id", label = "id" },
+  { value = "ms", label = "ms" },
+  { value = "vi", label = "vi" },
+  { value = "th", label = "th" },
+  { value = "tl", label = "tl" },
+  { value = "sw", label = "sw" },
+  { value = "zh-CN", label = "zh-CN" },
+  { value = "zh-TW", label = "zh-TW" },
+  { value = "ja", label = "ja" },
+  { value = "ko", label = "ko" },
+  { value = "ar", label = "ar" },
+  { value = "hi", label = "hi" },
+]
+
+[params.source_language]
+label = "Source Language"
+type = "select"
+default = "auto"
+options = [
+  { value = "auto", label = "auto" },
+  { value = "en", label = "en" },
+  { value = "zh-CN", label = "zh-CN" },
+  { value = "zh-TW", label = "zh-TW" },
+  { value = "yue", label = "yue" },
+  { value = "es", label = "es" },
+  { value = "fr", label = "fr" },
+  { value = "de", label = "de" },
+  { value = "it", label = "it" },
+  { value = "pt", label = "pt" },
+  { value = "ru", label = "ru" },
+  { value = "ja", label = "ja" },
+  { value = "ko", label = "ko" },
+  { value = "ar", label = "ar" },
+  { value = "hi", label = "hi" },
+  { value = "tr", label = "tr" },
+  { value = "vi", label = "vi" },
+  { value = "th", label = "th" },
+  { value = "id", label = "id" },
+  { value = "ms", label = "ms" },
+  { value = "nl", label = "nl" },
+  { value = "pl", label = "pl" },
+  { value = "uk", label = "uk" },
+  { value = "sv", label = "sv" },
+  { value = "fi", label = "fi" },
+  { value = "da", label = "da" },
+  { value = "no", label = "no" },
+  { value = "nn", label = "nn" },
+  { value = "cs", label = "cs" },
+  { value = "sk", label = "sk" },
+  { value = "ro", label = "ro" },
+  { value = "hu", label = "hu" },
+  { value = "el", label = "el" },
+  { value = "bg", label = "bg" },
+  { value = "hr", label = "hr" },
+  { value = "sr", label = "sr" },
+  { value = "sl", label = "sl" },
+  { value = "bs", label = "bs" },
+  { value = "mk", label = "mk" },
+  { value = "sq", label = "sq" },
+  { value = "lt", label = "lt" },
+  { value = "lv", label = "lv" },
+  { value = "et", label = "et" },
+  { value = "he", label = "he" },
+  { value = "fa", label = "fa" },
+  { value = "ur", label = "ur" },
+  { value = "ps", label = "ps" },
+  { value = "sd", label = "sd" },
+  { value = "bn", label = "bn" },
+  { value = "as", label = "as" },
+  { value = "pa", label = "pa" },
+  { value = "gu", label = "gu" },
+  { value = "mr", label = "mr" },
+  { value = "ne", label = "ne" },
+  { value = "sa", label = "sa" },
+  { value = "ta", label = "ta" },
+  { value = "te", label = "te" },
+  { value = "kn", label = "kn" },
+  { value = "ml", label = "ml" },
+  { value = "si", label = "si" },
+  { value = "my", label = "my" },
+  { value = "km", label = "km" },
+  { value = "lo", label = "lo" },
+  { value = "bo", label = "bo" },
+  { value = "ka", label = "ka" },
+  { value = "hy", label = "hy" },
+  { value = "az", label = "az" },
+  { value = "kk", label = "kk" },
+  { value = "uz", label = "uz" },
+  { value = "tg", label = "tg" },
+  { value = "tk", label = "tk" },
+  { value = "mn", label = "mn" },
+  { value = "ba", label = "ba" },
+  { value = "tt", label = "tt" },
+  { value = "be", label = "be" },
+  { value = "is", label = "is" },
+  { value = "fo", label = "fo" },
+  { value = "cy", label = "cy" },
+  { value = "br", label = "br" },
+  { value = "eu", label = "eu" },
+  { value = "gl", label = "gl" },
+  { value = "ca", label = "ca" },
+  { value = "oc", label = "oc" },
+  { value = "lb", label = "lb" },
+  { value = "la", label = "la" },
+  { value = "mt", label = "mt" },
+  { value = "af", label = "af" },
+  { value = "sw", label = "sw" },
+  { value = "so", label = "so" },
+  { value = "am", label = "am" },
+  { value = "ha", label = "ha" },
+  { value = "yo", label = "yo" },
+  { value = "ln", label = "ln" },
+  { value = "sn", label = "sn" },
+  { value = "mg", label = "mg" },
+  { value = "tl", label = "tl" },
+  { value = "jw", label = "jw" },
+  { value = "su", label = "su" },
+  { value = "haw", label = "haw" },
+  { value = "mi", label = "mi" },
+  { value = "ht", label = "ht" },
+  { value = "yi", label = "yi" },
+]
+
+[params.speakers]
+label = "Speakers"
+type = "integer"
+min = 1
+max = 4
+
+[params.background]
+label = "Background"
+type = "select"
+default = "keep"
+options = [
+  { value = "keep", label = "keep" },
+  { value = "remove", label = "remove" },
+]
+
+[params.glossary]
+label = "Glossary"
+type = "text"
+list = true
+
+[params.voice]
+label = "Voice"
+type = "select"
+options = [
+  { value = "clone", label = "clone" },
+]

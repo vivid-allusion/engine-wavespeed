@@ -1,0 +1,62 @@
+id = "wavespeed-ai-ai-video-editor-auto-clip"
+label = "AI Video Editor Auto Clip (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-video-editor/auto-clip"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["videos"]
+required_slots = ["videos"]
+media_lists = ["videos"]
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "9:16", label = "9:16" },
+  { value = "1:1", label = "1:1" },
+  { value = "4:5", label = "4:5" },
+  { value = "5:4", label = "5:4" },
+  { value = "4:3", label = "4:3" },
+  { value = "3:4", label = "3:4" },
+  { value = "3:2", label = "3:2" },
+  { value = "2:3", label = "2:3" },
+  { value = "21:9", label = "21:9" },
+]
+
+[params.caption_style]
+label = "Caption Style"
+type = "select"
+default = "highlight"
+options = [
+  { value = "highlight", label = "highlight" },
+  { value = "plain", label = "plain" },
+  { value = "none", label = "none" },
+]
+
+[params.language]
+label = "Language"
+type = "select"
+default = "auto"
+options = [
+  { value = "auto", label = "auto" },
+  { value = "en", label = "en" },
+  { value = "fr", label = "fr" },
+  { value = "es", label = "es" },
+  { value = "pt", label = "pt" },
+  { value = "it", label = "it" },
+  { value = "ru", label = "ru" },
+  { value = "zh-CN", label = "zh-CN" },
+  { value = "zh-TW", label = "zh-TW" },
+  { value = "ja", label = "ja" },
+  { value = "ko", label = "ko" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+min = 5
+max = 120
