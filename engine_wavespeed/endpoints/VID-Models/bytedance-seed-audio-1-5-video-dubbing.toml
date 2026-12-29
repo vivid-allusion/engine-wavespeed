@@ -79,3 +79,8 @@ options = [
   { value = 44100, label = "44100" },
   { value = 48000, label = "48000" },
 ]
+
+[params.glossaries]
+label = "Glossaries"
+type = "text"
+description = "Up to 100 term pairs, one per line or split by \";\". Write each as term = translation."

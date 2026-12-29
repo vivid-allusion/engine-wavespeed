@@ -28,6 +28,7 @@ _TRUE = {"true", "yes", "1", "on"}
 _FALSE = {"false", "no", "0", "off"}
 
 
+_DUBBING = "bytedance/seed-audio-1.5/video-dubbing"
 _PART = re.compile(r"(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*:\s*(.+)")
 
 
@@ -61,6 +62,8 @@ def check_timed_parts(spec: EndpointSpec, params: dict) -> None:
     for key, param in spec.params.items():
         if isinstance(param, dict) and param.get("timed_parts"):
             _parse_timed_parts(key, str(params.get(key) or ""))
+    if spec.model == _DUBBING and isinstance(params.get("glossaries"), str):
+        _parse_glossaries(params["glossaries"])
 
 
 def build_input(
@@ -90,7 +93,9 @@ def build_input(
                 f"(the provider would reject it)"
             )
             continue
-        payload[key] = encode_param(key, value, spec)
+        encoded = encode_param(key, value, spec)
+        if not is_unset(encoded):  # text of only separators parses to no pairs
+            payload[key] = encoded
 
     if spec.prompt_param in spec.params:
         prompt = str(params.get(spec.prompt_param) or "")  # a picked prompt (a style name), never the file's words
@@ -126,6 +131,8 @@ def encode_param(key: str, value: Any, spec: EndpointSpec) -> Any:
         return [part.strip() for part in value.split(",") if part.strip()]
     if isinstance(spec.params.get(key), dict) and spec.params[key].get("timed_parts"):
         return _parse_timed_parts(key, str(value))
+    if key == "glossaries" and spec.model == _DUBBING and isinstance(value, str):
+        return _parse_glossaries(value)
     param_type = spec.param_type(key)
     if param_type == "integer":
         return _to_int(value)
@@ -161,6 +168,19 @@ def _parse_timed_parts(key: str, text: str) -> list[dict]:
     if len(parts) > 30:
         raise EngineError(f"Segments '{key}': {len(parts)} parts; at most 30")
     return parts
+
+
+def _parse_glossaries(text: str) -> list[dict]:
+    """Read "term = translation" pieces (one per line or split by ";") into {source, target} pairs."""
+    pairs: list[dict] = []
+    for piece in filter(None, (p.strip() for p in re.split(r"[;\n]", text))):
+        source, eq, target = piece.partition("=")
+        if not eq or not source.strip() or not target.strip():
+            raise EngineError(f"Glossaries: cannot read {piece!r}; write term = translation")
+        pairs.append({"source": source.strip(), "target": target.strip()})
+    if len(pairs) > 100:
+        raise EngineError(f"Glossaries: {len(pairs)} pairs; at most 100")
+    return pairs
 
 
 def _add_media(payload: dict, profile: dict, spec: EndpointSpec, item: InputFile) -> None:
