@@ -1,0 +1,12 @@
+id = "bytedance-dreamactor-v2"
+label = "DreamActor V2 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/dreamactor-v2"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["image", "video"]
+required_slots = ["image", "video"]
+image_url_param = "video"
