@@ -1,0 +1,12 @@
+id = "wavespeed-ai-ai-clothes-changer"
+label = "Wavespeed Ai Ai Clothes Changer (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-clothes-changer"
+
+[general]
+kind = "image"
+prompt = "none"
+slots = ["image", "clothes_images"]
+required_slots = ["image", "clothes_images"]
+media_lists = ["clothes_images"]

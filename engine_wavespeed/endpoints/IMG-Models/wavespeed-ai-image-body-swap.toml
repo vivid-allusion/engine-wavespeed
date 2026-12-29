@@ -1,0 +1,11 @@
+id = "wavespeed-ai-image-body-swap"
+label = "Wavespeed Ai Image Body Swap (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/image-body-swap"
+
+[general]
+kind = "image"
+prompt = "none"
+slots = ["image", "body_image"]
+required_slots = ["image", "body_image"]

@@ -1,0 +1,27 @@
+id = "wavespeed-ai-ai-instagram-model"
+label = "Wavespeed Ai Ai Instagram Model (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-instagram-model"
+
+[general]
+kind = "image"
+prompt = "optional"
+image_url_param = "image"
+
+[params.style]
+label = "Style"
+type = "select"
+default = "influencer"
+options = [
+  { value = "influencer", label = "influencer" },
+  { value = "street_fashion", label = "street_fashion" },
+  { value = "beach", label = "beach" },
+  { value = "fitness", label = "fitness" },
+  { value = "luxury", label = "luxury" },
+  { value = "casual_chic", label = "casual_chic" },
+  { value = "night_glam", label = "night_glam" },
+  { value = "anime", label = "anime" },
+  { value = "cyberpunk", label = "cyberpunk" },
+  { value = "vintage_retro", label = "vintage_retro" },
+]

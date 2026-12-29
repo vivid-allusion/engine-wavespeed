@@ -1,0 +1,56 @@
+id = "wavespeed-ai-ai-dog-selfie"
+label = "Wavespeed Ai Ai Dog Selfie (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-dog-selfie"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.breed]
+label = "Breed"
+type = "text"
+default = "random"
+
+[params.count]
+label = "Count"
+type = "integer"
+default = 1
+min = 1
+max = 5
+
+[params.dog_size]
+label = "Dog size"
+type = "select"
+default = "any"
+options = [
+  { value = "any", label = "any" },
+  { value = "puppy", label = "puppy" },
+  { value = "adult", label = "adult" },
+]
+
+[params.expression]
+label = "Expression"
+type = "select"
+default = "happy"
+options = [
+  { value = "happy", label = "happy" },
+  { value = "silly", label = "silly" },
+  { value = "cool", label = "cool" },
+  { value = "sleeping", label = "sleeping" },
+]
+
+[params.style]
+label = "Style"
+type = "select"
+default = "casual"
+options = [
+  { value = "casual", label = "casual" },
+  { value = "studio", label = "studio" },
+  { value = "outdoor", label = "outdoor" },
+  { value = "christmas", label = "christmas" },
+  { value = "beach", label = "beach" },
+  { value = "cozy", label = "cozy" },
+]

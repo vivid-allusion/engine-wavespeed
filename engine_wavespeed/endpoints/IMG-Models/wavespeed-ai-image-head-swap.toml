@@ -1,0 +1,21 @@
+id = "wavespeed-ai-image-head-swap"
+label = "Wavespeed Ai Image Head Swap (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/image-head-swap"
+
+[general]
+kind = "image"
+prompt = "none"
+slots = ["image", "face_image"]
+required_slots = ["image", "face_image"]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]

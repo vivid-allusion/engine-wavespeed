@@ -1,0 +1,61 @@
+id = "wavespeed-ai-image-translator"
+label = "Wavespeed Ai Image Translator (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/image-translator"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]
+
+[params.target_language]
+label = "Target language"
+type = "select"
+default = "english"
+options = [
+  { value = "english", label = "english" },
+  { value = "chinese-simplified", label = "chinese-simplified" },
+  { value = "chinese-traditional", label = "chinese-traditional" },
+  { value = "spanish", label = "spanish" },
+  { value = "french", label = "french" },
+  { value = "arabic", label = "arabic" },
+  { value = "hindi", label = "hindi" },
+  { value = "bengali", label = "bengali" },
+  { value = "portuguese", label = "portuguese" },
+  { value = "russian", label = "russian" },
+  { value = "japanese", label = "japanese" },
+  { value = "korean", label = "korean" },
+  { value = "german", label = "german" },
+  { value = "italian", label = "italian" },
+  { value = "dutch", label = "dutch" },
+  { value = "polish", label = "polish" },
+  { value = "turkish", label = "turkish" },
+  { value = "vietnamese", label = "vietnamese" },
+  { value = "thai", label = "thai" },
+  { value = "indonesian", label = "indonesian" },
+  { value = "malay", label = "malay" },
+  { value = "filipino", label = "filipino" },
+  { value = "urdu", label = "urdu" },
+  { value = "persian", label = "persian" },
+  { value = "hebrew", label = "hebrew" },
+  { value = "swedish", label = "swedish" },
+  { value = "danish", label = "danish" },
+  { value = "norwegian", label = "norwegian" },
+  { value = "finnish", label = "finnish" },
+  { value = "greek", label = "greek" },
+  { value = "czech", label = "czech" },
+  { value = "hungarian", label = "hungarian" },
+  { value = "romanian", label = "romanian" },
+  { value = "ukrainian", label = "ukrainian" },
+]

@@ -1,0 +1,41 @@
+id = "bria-fibo-relight"
+label = "Bria Fibo Relight (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/fibo/relight"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.light_direction]
+label = "Light direction"
+type = "select"
+default = "front"
+options = [
+  { value = "front", label = "front" },
+  { value = "side", label = "side" },
+  { value = "bottom", label = "bottom" },
+  { value = "top-down", label = "top-down" },
+]
+
+[params.light_type]
+label = "Light type"
+type = "select"
+default = "midday"
+options = [
+  { value = "midday", label = "midday" },
+  { value = "blue hour light", label = "blue hour light" },
+  { value = "low-angle sunlight", label = "low-angle sunlight" },
+  { value = "sunrise light", label = "sunrise light" },
+  { value = "spotlight on subject", label = "spotlight on subject" },
+  { value = "overcast light", label = "overcast light" },
+  { value = "soft overcast daylight lighting", label = "soft overcast daylight lighting" },
+  { value = "cloud-filtered lighting", label = "cloud-filtered lighting" },
+  { value = "fog-diffused lighting", label = "fog-diffused lighting" },
+  { value = "moonlight lighting", label = "moonlight lighting" },
+  { value = "starlight nighttime", label = "starlight nighttime" },
+  { value = "soft bokeh lighting", label = "soft bokeh lighting" },
+  { value = "harsh studio lighting", label = "harsh studio lighting" },
+]

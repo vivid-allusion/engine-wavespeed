@@ -1,0 +1,10 @@
+id = "wavespeed-ai-ai-gender-swap"
+label = "Wavespeed Ai Ai Gender Swap (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-gender-swap"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"

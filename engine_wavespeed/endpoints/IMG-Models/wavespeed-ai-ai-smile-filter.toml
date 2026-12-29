@@ -1,0 +1,10 @@
+id = "wavespeed-ai-ai-smile-filter"
+label = "Wavespeed Ai Ai Smile Filter (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-smile-filter"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"

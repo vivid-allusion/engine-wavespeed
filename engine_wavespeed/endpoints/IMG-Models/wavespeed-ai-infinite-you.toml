@@ -1,0 +1,11 @@
+id = "wavespeed-ai-infinite-you"
+label = "Wavespeed Ai Infinite You (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/infinite-you"
+
+[general]
+kind = "image"
+prompt = "none"
+slots = ["target_image", "source_image"]
+required_slots = ["target_image", "source_image"]

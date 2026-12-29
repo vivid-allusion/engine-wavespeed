@@ -1,0 +1,21 @@
+id = "bria-fibo-reseason"
+label = "Bria Fibo Reseason (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/fibo/reseason"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.season]
+label = "Season"
+type = "select"
+default = "spring"
+options = [
+  { value = "spring", label = "spring" },
+  { value = "summer", label = "summer" },
+  { value = "autumn", label = "autumn" },
+  { value = "winter", label = "winter" },
+]

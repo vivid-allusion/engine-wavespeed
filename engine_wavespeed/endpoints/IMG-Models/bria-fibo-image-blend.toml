@@ -1,0 +1,10 @@
+id = "bria-fibo-image-blend"
+label = "Bria Fibo Image Blend (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/fibo/image-blend"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"

@@ -1,0 +1,10 @@
+id = "wavespeed-ai-ai-fat-filter"
+label = "Wavespeed Ai Ai Fat Filter (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-fat-filter"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"

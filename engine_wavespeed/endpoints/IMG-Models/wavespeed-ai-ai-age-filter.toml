@@ -1,0 +1,24 @@
+id = "wavespeed-ai-ai-age-filter"
+label = "Wavespeed Ai Ai Age Filter (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-age-filter"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.age]
+label = "Age"
+type = "select"
+default = "old"
+options = [
+  { value = "baby", label = "baby" },
+  { value = "child", label = "child" },
+  { value = "teen", label = "teen" },
+  { value = "young_adult", label = "young_adult" },
+  { value = "middle_aged", label = "middle_aged" },
+  { value = "old", label = "old" },
+  { value = "very_old", label = "very_old" },
+]

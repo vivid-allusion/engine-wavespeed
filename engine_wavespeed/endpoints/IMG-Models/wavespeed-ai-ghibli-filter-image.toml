@@ -1,0 +1,10 @@
+id = "wavespeed-ai-ghibli-filter-image"
+label = "Wavespeed Ai Ghibli Filter Image (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ghibli-filter/image"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
