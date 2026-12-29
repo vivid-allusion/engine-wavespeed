@@ -1,0 +1,32 @@
+id = "wavespeed-ai-video-background-remover-pro"
+label = "Video Background Remover Pro (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-background-remover-pro"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "background_image", "background_video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp4"
+options = [
+  { value = "mp4", label = "mp4" },
+  { value = "webm", label = "webm" },
+  { value = "matte", label = "matte" },
+]
+
+[params.target_resolution]
+label = "Target Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]

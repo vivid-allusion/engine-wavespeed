@@ -1,0 +1,17 @@
+id = "wavespeed-ai-sam3-video"
+label = "SAM3 Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/sam3-video"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.apply_mask]
+label = "Apply Mask"
+type = "boolean"
+default = true

@@ -1,0 +1,12 @@
+id = "wavespeed-ai-video-eraser"
+label = "Video Eraser (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-eraser"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["video", "mask_image"]
+required_slots = ["video"]
+image_url_param = "video"
