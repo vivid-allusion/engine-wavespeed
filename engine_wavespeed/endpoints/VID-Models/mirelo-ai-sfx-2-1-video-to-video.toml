@@ -1,0 +1,34 @@
+id = "mirelo-ai-sfx-2-1-video-to-video"
+label = "Mirelo SFX 2.1 Video to Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "mirelo-ai/sfx-2.1/video-to-video"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.preserve_speech]
+label = "Preserve Speech"
+type = "boolean"
+default = true
+
+[params.duration]
+label = "Duration"
+type = "number"
+default = 10
+min = 1
+max = 600
+
+[params.seed]
+label = "Seed"
+type = "integer"
+min = 0
+max = 2147483647

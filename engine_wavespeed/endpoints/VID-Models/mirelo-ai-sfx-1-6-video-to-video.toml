@@ -1,0 +1,30 @@
+id = "mirelo-ai-sfx-1-6-video-to-video"
+label = "Mirelo SFX 1.6 Video to Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "mirelo-ai/sfx-1.6/video-to-video"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.duration]
+label = "Duration"
+type = "number"
+default = 10
+min = 1
+max = 60
+
+[params.num_samples]
+label = "Num Samples"
+type = "integer"
+default = 1
+min = 1
+max = 4
+
+[params.seed]
+label = "Seed"
+type = "integer"
