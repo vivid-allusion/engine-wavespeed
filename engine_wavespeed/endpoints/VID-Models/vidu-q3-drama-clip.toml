@@ -1,0 +1,70 @@
+id = "vidu-q3-drama-clip"
+label = "Vidu Q3 Drama Clip (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "vidu/q3/drama-clip"
+description = "Vidu Q3 Drama Clip: a short drama from a script and pictures of its characters, scenes and props."
+
+[general]
+kind = "video"
+prompt = "required"
+prompt_param = "content"
+image_url_param = "image"
+duration_param_name = "duration"
+slots = ["character", "scene", "tool", "image"]
+asset_slots = ["character", "scene", "tool"]
+script_name_max = 20
+
+[params.placement]
+label = "Placement"
+type = "select"
+default = "panorama"
+options = [
+  { value = "panorama", label = "Panorama" },
+  { value = "upload", label = "Upload" },
+  { value = "step", label = "Step" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 8
+options = [
+  { value = 8, label = "8" },
+  { value = 9, label = "9" },
+  { value = 10, label = "10" },
+  { value = 11, label = "11" },
+  { value = 12, label = "12" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+default = "9:16"
+options = [
+  { value = "9:16", label = "9:16" },
+  { value = "16:9", label = "16:9" },
+]
+
+[params.style]
+label = "Style"
+type = "text"
+default = ""
+
+[params.quality]
+label = "Quality"
+type = "select"
+default = "high"
+options = [
+  { value = "standard", label = "Standard" },
+  { value = "high", label = "High" },
+]

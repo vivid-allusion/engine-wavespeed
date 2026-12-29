@@ -185,8 +185,14 @@ class Engine:
         """The item with every local reference file replaced by its uploaded address."""
         client = self._client()
         spec = self._catalog.get(self._profile["endpoint"])
+        if spec.asset_slots and not any(item.references.get(k) for k in spec.asset_slots):
+            raise EngineError(f"{spec.model} needs a picture in one of {', '.join(spec.asset_slots)}, "
+                              f"but {item.path.name} provides none")
 
         def up(key: str, refs: list[str]) -> list:
+            if key in spec.asset_slots:
+                return [{"name": Path(urlparse(r).path if r.startswith("http") else r).stem[:30],
+                         "image_uri": tasks.upload(client, r)} for r in refs]
             if not (spec.named_images and key == "images"):
                 return [tasks.upload(client, r) for r in refs]
             # the name comes from the file as given: WaveSpeed's download address need not carry it

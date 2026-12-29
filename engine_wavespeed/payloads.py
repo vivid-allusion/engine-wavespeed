@@ -201,8 +201,14 @@ def _add_media(payload: dict, profile: dict, spec: EndpointSpec, item: InputFile
         payload[key] = shape_media(key, urls, spec)
 
     for slot, urls in (item.references or {}).items():
-        if urls:
+        if urls and slot not in spec.asset_slots:
             payload[slot] = shape_media(slot, urls, spec)
+
+    if spec.asset_slots:
+        assets = [{**a, "type": slot} for slot in spec.asset_slots for a in item.references.get(slot) or ()]
+        payload["assets"] = [{"id": f"{i:02d}", **a} for i, a in enumerate(assets, 1)]
+    if spec.script_name_max:
+        payload["name"] = item.path.stem[:spec.script_name_max]
 
     if spec.any_of_slots and not any(payload.get(slot) for slot in spec.any_of_slots):
         raise EngineError(

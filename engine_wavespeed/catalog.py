@@ -91,6 +91,8 @@ class EndpointSpec:
     required_slots: tuple[str, ...] = ()
     media_lists: tuple[str, ...] = ()
     named_images: bool = False
+    asset_slots: tuple[str, ...] = ()
+    script_name_max: int = 0
     any_of_slots: tuple[str, ...] = ()
     duration_with_videos: int | None = None
     duration_param_name: str = "duration_seconds"
@@ -252,6 +254,8 @@ def _read_spec(path: Path, category: str) -> EndpointSpec | None:
         required_slots=tuple(str(s) for s in general.get("required_slots") or ()),
         media_lists=tuple(str(s) for s in general.get("media_lists") or ()),
         named_images=bool(general.get("named_images")),
+        asset_slots=tuple(str(s) for s in general.get("asset_slots") or ()),
+        script_name_max=int(general.get("script_name_max") or 0),
         any_of_slots=tuple(str(s) for s in general.get("any_of_slots") or ()),
         duration_with_videos=general.get("duration_with_videos"),
         duration_param_name=str(general.get("duration_param_name") or "duration_seconds"),
