@@ -1,0 +1,26 @@
+id = "seedance-2-5-flash-video-edit-turbo"
+label = "Seedance 2.5 Flash Video Edit Turbo (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/seedance-2.5-flash/video-edit-turbo"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video", "reference_images", "reference_audios"]
+media_lists = ["reference_images", "reference_audios"]
+required_slots = ["video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true
