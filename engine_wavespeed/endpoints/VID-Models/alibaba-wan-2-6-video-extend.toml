@@ -1,0 +1,53 @@
+id = "alibaba-wan-2-6-video-extend"
+label = "Wan 2.6 Video Extend (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "alibaba/wan-2.6/video-extend"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = ["video", "audio"]
+required_slots = ["video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 10, label = "10" },
+  { value = 15, label = "15" },
+]
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.shot_type]
+label = "Shot Type"
+type = "select"
+default = "single"
+options = [
+  { value = "single", label = "single" },
+  { value = "multi", label = "multi" },
+]
+
+[params.enable_prompt_expansion]
+label = "Prompt Expansion"
+type = "boolean"
+default = false
+
+[params.seed]
+label = "Seed"
+type = "integer"

@@ -1,0 +1,60 @@
+id = "alibaba-wan-2-6-reference-to-video-flash"
+label = "Wan 2.6 Reference To Video Flash (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "alibaba/wan-2.6/reference-to-video-flash"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = ["reference_files", "audio"]
+required_slots = ["reference_files"]
+media_lists = ["reference_files"]
+
+[params.size]
+label = "Size"
+type = "select"
+default = "1280*720"
+options = [
+  { value = "1280*720", label = "1280*720" },
+  { value = "720*1280", label = "720*1280" },
+  { value = "1920*1080", label = "1920*1080" },
+  { value = "1080*1920", label = "1080*1920" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 10, label = "10" },
+]
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.shot_type]
+label = "Shot Type"
+type = "select"
+default = "single"
+options = [
+  { value = "single", label = "single" },
+  { value = "multi", label = "multi" },
+]
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true
+
+[params.enable_prompt_expansion]
+label = "Prompt Expansion"
+type = "boolean"
+default = false
+
+[params.seed]
+label = "Seed"
+type = "integer"
