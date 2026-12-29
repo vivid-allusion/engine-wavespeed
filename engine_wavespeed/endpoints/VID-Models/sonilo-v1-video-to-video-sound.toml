@@ -1,0 +1,34 @@
+id = "sonilo-v1-video-to-video-sound"
+label = "Sonilo Video to Video Sound (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "sonilo/v1/video-to-video-sound"
+
+[general]
+kind = "video"
+prompt = "optional"
+prompt_param = "sfx_prompt"
+image_url_param = "video"
+slots = ["video"]
+required_slots = ["video"]
+
+[params.music_prompt]
+label = "Music Prompt"
+type = "text"
+default = ""
+
+[params.segments]
+label = "Segments"
+type = "text"
+default = ""
+timed_parts = true
+
+[params.preserve_speech]
+label = "Preserve Speech"
+type = "boolean"
+default = false
+
+[params.ducking]
+label = "Ducking"
+type = "boolean"
+default = true

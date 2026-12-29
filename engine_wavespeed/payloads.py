@@ -17,6 +17,7 @@ The rules, all of them learned from a provider rejecting a payload:
 
 from __future__ import annotations
 
+import re
 import uuid
 from typing import Any
 
@@ -25,6 +26,9 @@ from .datatypes import EngineError, InputFile
 
 _TRUE = {"true", "yes", "1", "on"}
 _FALSE = {"false", "no", "0", "off"}
+
+
+_PART = re.compile(r"(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\s*:\s*(.+)")
 
 
 def compose_prompt(profile: dict, item: InputFile) -> str:
@@ -81,6 +85,10 @@ def build_input(
             continue
         payload[key] = encode_param(key, value, spec)
 
+    for key, param in spec.params.items():
+        if isinstance(param, dict) and param.get("timed_parts") and key not in payload:
+            raise EngineError(f"{spec.model}: the segments '{key}' need at least one timed part")
+
     if spec.prompt_param in spec.params:
         prompt = str(params.get(spec.prompt_param) or "")  # a picked prompt (a style name), never the file's words
 
@@ -113,6 +121,8 @@ def encode_param(key: str, value: Any, spec: EndpointSpec) -> Any:
     """Coerce one scalar parameter to the type its catalogue entry declares."""
     if spec.is_list_param(key) and isinstance(value, str):
         return [part.strip() for part in value.split(",") if part.strip()]
+    if isinstance(spec.params.get(key), dict) and spec.params[key].get("timed_parts"):
+        return _parse_timed_parts(key, str(value))
     param_type = spec.param_type(key)
     if param_type == "integer":
         return _to_int(value)
@@ -123,6 +133,31 @@ def encode_param(key: str, value: Any, spec: EndpointSpec) -> Any:
     if param_type == "text" and not isinstance(value, str):
         return str(value)
     return value
+
+
+def _parse_timed_parts(key: str, text: str) -> list[dict]:
+    """Read "start-end: words" lines into the {start, end, prompt} list WaveSpeed takes."""
+    parts: list[dict] = []
+    for line in filter(None, (ln.strip() for ln in text.splitlines())):
+        found = _PART.fullmatch(line)
+        if not found:
+            raise EngineError(f"Segments '{key}': cannot read the line {line!r}; write start-end: words")
+        start, end = (float(n) if "." in n else int(n) for n in found.group(1, 2))
+        words = found.group(3).strip()
+        if parts and start != parts[-1]["end"]:
+            raise EngineError(f"Segments '{key}': the part at {start} must start where the one before ends ({parts[-1]['end']})")
+        if not parts and start != 0:
+            raise EngineError(f"Segments '{key}': the first part must start at 0, not {start}")
+        if end <= start:
+            raise EngineError(f"Segments '{key}': the part {start}-{end} must end after it starts")
+        if len(words) > 200:
+            raise EngineError(f"Segments '{key}': the words of the part at {start} are over 200 characters")
+        parts.append({"start": start, "end": end, "prompt": words})
+    if not parts:
+        raise EngineError(f"Segments '{key}' need at least one timed part")
+    if len(parts) > 30:
+        raise EngineError(f"Segments '{key}': {len(parts)} parts; at most 30")
+    return parts
 
 
 def _add_media(payload: dict, profile: dict, spec: EndpointSpec, item: InputFile) -> None:
