@@ -1,0 +1,37 @@
+id = "mureka-ai-mureka-v8-extend-song"
+label = "Mureka v8 Extend Song (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "mureka-ai/mureka-v8/extend-song"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "lyrics"
+image_url_param = "audio"
+required_slots = ["audio"]
+
+[params.extend_at]
+label = "Extend At (ms)"
+type = "integer"
+default = 30000
+min = 0
+
+[params.extend_type]
+label = "Extend Type"
+type = "select"
+default = "tail"
+options = [
+  { value = "tail", label = "tail" },
+  { value = "head", label = "head" },
+]
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp3"
+options = [
+  { value = "mp3", label = "mp3" },
+  { value = "wav", label = "wav" },
+  { value = "flac", label = "flac" },
+]
