@@ -1,0 +1,42 @@
+id = "topaz-image-upscale"
+label = "Topaz Image Upscale (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "topaz/image/upscale"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.model]
+label = "Model"
+type = "select"
+default = "Standard V2"
+options = [
+  { value = "Standard V2", label = "Standard V2" },
+  { value = "Upscale High Fidelity V3", label = "Upscale High Fidelity V3" },
+  { value = "Low Resolution V2", label = "Low Resolution V2" },
+  { value = "CGI", label = "CGI" },
+  { value = "Text Refine", label = "Text Refine" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+]
+
+[params.target_resolution]
+label = "Target resolution"
+type = "select"
+default = "4k"
+options = [
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+  { value = "8k", label = "8k" },
+  { value = "12k", label = "12k" },
+]

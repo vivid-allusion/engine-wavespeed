@@ -1,0 +1,35 @@
+id = "topaz-image-sharpen"
+label = "Topaz Image Sharpen (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "topaz/image/sharpen"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.model]
+label = "Model"
+type = "select"
+default = "Standard"
+options = [
+  { value = "Standard", label = "Standard" },
+  { value = "Strong", label = "Strong" },
+  { value = "Lens Blur V2", label = "Lens Blur V2" },
+  { value = "Motion Blur", label = "Motion Blur" },
+  { value = "Natural", label = "Natural" },
+  { value = "Refocus", label = "Refocus" },
+  { value = "Wildlife", label = "Wildlife" },
+  { value = "Portrait", label = "Portrait" },
+  { value = "Auto Sharpen", label = "Auto Sharpen" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+]

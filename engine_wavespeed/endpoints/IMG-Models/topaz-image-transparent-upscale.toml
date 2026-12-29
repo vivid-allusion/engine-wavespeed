@@ -1,0 +1,21 @@
+id = "topaz-image-transparent-upscale"
+label = "Topaz Image Transparent Upscale (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "topaz/image/transparent-upscale"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.target_resolution]
+label = "Target resolution"
+type = "select"
+default = "4k"
+options = [
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+  { value = "8k", label = "8k" },
+  { value = "12k", label = "12k" },
+]

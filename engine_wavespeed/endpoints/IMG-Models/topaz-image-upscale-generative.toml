@@ -1,0 +1,67 @@
+id = "topaz-image-upscale-generative"
+label = "Topaz Image Upscale Generative (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "topaz/image/upscale-generative"
+
+[general]
+kind = "image"
+prompt = "optional"
+image_url_param = "image"
+
+[params.creativity]
+label = "Creativity"
+type = "integer"
+default = 3
+min = 1
+max = 6
+
+[params.enhancement_strength]
+label = "Enhancement strength"
+type = "select"
+default = "high"
+options = [
+  { value = "low", label = "low" },
+  { value = "medium", label = "medium" },
+  { value = "high", label = "high" },
+]
+
+[params.model]
+label = "Model"
+type = "select"
+default = "Wonder 4"
+options = [
+  { value = "Wonder 4", label = "Wonder 4" },
+  { value = "Wonder 3.5", label = "Wonder 3.5" },
+  { value = "Recover 3", label = "Recover 3" },
+  { value = "Standard MAX", label = "Standard MAX" },
+  { value = "Redefine", label = "Redefine" },
+  { value = "Detail", label = "Detail" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+]
+
+[params.recover_strength]
+label = "Recover strength"
+type = "number"
+default = 5
+min = 0
+max = 10
+
+[params.target_resolution]
+label = "Target resolution"
+type = "select"
+default = "4k"
+options = [
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+  { value = "8k", label = "8k" },
+  { value = "12k", label = "12k" },
+]

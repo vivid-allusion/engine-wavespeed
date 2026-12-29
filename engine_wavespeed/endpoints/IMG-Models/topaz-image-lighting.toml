@@ -1,0 +1,71 @@
+id = "topaz-image-lighting"
+label = "Topaz Image Lighting (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "topaz/image/lighting"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.gain]
+label = "Gain"
+type = "number"
+default = 0
+min = -1
+max = 1
+
+[params.highlight]
+label = "Highlight"
+type = "number"
+default = 1
+min = 0.5
+max = 1.5
+
+[params.lighting]
+label = "Lighting"
+type = "number"
+default = 1
+min = 0.5
+max = 1.5
+
+[params.model]
+label = "Model"
+type = "select"
+default = "Adjust V2"
+options = [
+  { value = "Adjust V2", label = "Adjust V2" },
+  { value = "White Balance", label = "White Balance" },
+  { value = "Colorize", label = "Colorize" },
+  { value = "Image HDR", label = "Image HDR" },
+  { value = "Relight Creative V1", label = "Relight Creative V1" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+]
+
+[params.shadow]
+label = "Shadow"
+type = "number"
+default = 1
+min = 0.1
+max = 1.5
+
+[params.style]
+label = "Style"
+type = "select"
+default = "none"
+options = [
+  { value = "none", label = "none" },
+  { value = "hdr", label = "hdr" },
+  { value = "cinematic", label = "cinematic" },
+  { value = "clarity", label = "clarity" },
+  { value = "vibrant", label = "vibrant" },
+]
