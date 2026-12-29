@@ -1,0 +1,17 @@
+id = "ideogram-v4-6-layerize"
+label = "Ideogram 4.6 Layerize (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "ideogram-ai/ideogram-v4.6/layerize"
+
+[general]
+kind = "image"
+prompt = "optional"
+image_url_param = "image"
+
+[params.num_layers]
+label = "Number of layers"
+type = "integer"
+default = 6
+min = 1
+max = 30

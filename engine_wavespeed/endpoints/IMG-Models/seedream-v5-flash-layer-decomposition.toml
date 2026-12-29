@@ -1,0 +1,29 @@
+id = "seedream-v5-flash-layer-decomposition"
+label = "Seedream 5.0 Flash Layer Decomposition (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bytedance/seedream-v5.0-flash/layer-decomposition"
+
+[general]
+kind = "image"
+prompt = "optional"
+image_url_param = "image"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1k"
+options = [
+  { value = "1k", label = "1k" },
+  { value = "1.5k", label = "1.5k" },
+  { value = "2k", label = "2k" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "png"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+]

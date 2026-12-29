@@ -1,0 +1,17 @@
+id = "qwen-image-layered"
+label = "Qwen Image Layered (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/qwen-image/layered"
+
+[general]
+kind = "image"
+prompt = "optional"
+image_url_param = "image"
+
+[params.num_layers]
+label = "Number of layers"
+type = "integer"
+default = 4
+min = 2
+max = 8

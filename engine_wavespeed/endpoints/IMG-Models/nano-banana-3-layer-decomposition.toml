@@ -1,0 +1,27 @@
+id = "nano-banana-3-layer-decomposition"
+label = "Nano Banana 3 Layer Decomposition (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "google/nano-banana-3/layer-decomposition"
+
+[general]
+kind = "image"
+prompt = "optional"
+image_url_param = "image"
+
+[params.num_layers]
+label = "Number of layers"
+type = "integer"
+default = 4
+min = 3
+max = 6
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1k"
+options = [
+  { value = "1k", label = "1k" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
