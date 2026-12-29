@@ -32,6 +32,7 @@ _MAGIC = (
     (b"OggS", ".ogg"),
     (b"fLaC", ".flac"),
     (b"\x1aE\xdf\xa3", ".webm"),
+    (b"v/1\x01", ".exr"),
 )
 
 _TEXT_EXTENSIONS = {".srt", ".jsonl", ".vtt", ".json"}

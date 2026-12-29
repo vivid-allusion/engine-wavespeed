@@ -1,0 +1,37 @@
+id = "wavespeed-ai-depth-pro-2-image"
+label = "Depth Pro 2 Image (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/depth-pro-2/image"
+
+[general]
+kind = "image"
+prompt = "none"
+slots = ["image"]
+required_slots = ["image"]
+image_url_param = "image"
+
+[params.colormap]
+label = "Colormap"
+type = "select"
+default = "grayscale"
+options = [
+  { value = "grayscale", label = "grayscale" },
+  { value = "inferno", label = "inferno" },
+  { value = "turbo", label = "turbo" },
+]
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "png"
+options = [
+  { value = "png", label = "png" },
+  { value = "jpeg", label = "jpeg" },
+  { value = "webp", label = "webp" },
+]
+
+[params.metric_depth]
+label = "Metric Depth"
+type = "boolean"
+default = false

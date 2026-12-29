@@ -1,0 +1,32 @@
+id = "wavespeed-ai-depth-anything-v3-image"
+label = "Depth Anything V3 Image (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/depth-anything-v3/image"
+
+[general]
+kind = "image"
+prompt = "none"
+slots = ["image"]
+required_slots = ["image"]
+image_url_param = "image"
+
+[params.colormap]
+label = "Colormap"
+type = "select"
+default = "grayscale"
+options = [
+  { value = "grayscale", label = "grayscale" },
+  { value = "inferno", label = "inferno" },
+  { value = "turbo", label = "turbo" },
+]
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]
