@@ -1,0 +1,51 @@
+id = "alibaba-wan-2-7-video-edit"
+label = "Wan 2.7 Video Edit (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "alibaba/wan-2.7/video-edit"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+slots = ["video", "reference_images"]
+required_slots = ["video"]
+media_lists = ["reference_images"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 0
+min = 0
+max = 10
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.audio_setting]
+label = "Audio Setting"
+type = "select"
+default = "auto"
+options = [
+  { value = "auto", label = "auto" },
+  { value = "origin", label = "origin" },
+]
+
+[params.enable_prompt_expansion]
+label = "Prompt Expansion"
+type = "boolean"
+default = false
+
+[params.seed]
+label = "Seed"
+type = "integer"
