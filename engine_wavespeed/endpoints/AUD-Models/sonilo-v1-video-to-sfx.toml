@@ -1,0 +1,23 @@
+id = "sonilo-v1-video-to-sfx"
+label = "Sonilo Video to SFX (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "sonilo/v1/video-to-sfx"
+
+[general]
+kind = "audio"
+prompt = "optional"
+image_url_param = "video"
+slots = ["video"]
+required_slots = ["video"]
+
+[params.audio_format]
+label = "Audio Format"
+type = "select"
+default = "aac"
+options = [
+  { value = "wav", label = "wav" },
+  { value = "mp3", label = "mp3" },
+  { value = "aac", label = "aac" },
+  { value = "flac", label = "flac" },
+]

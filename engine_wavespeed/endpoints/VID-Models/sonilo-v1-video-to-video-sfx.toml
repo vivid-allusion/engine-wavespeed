@@ -1,0 +1,12 @@
+id = "sonilo-v1-video-to-video-sfx"
+label = "Sonilo Video to Video SFX (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "sonilo/v1/video-to-video-sfx"
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "video"
+slots = ["video"]
+required_slots = ["video"]
