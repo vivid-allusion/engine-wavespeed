@@ -94,8 +94,9 @@ def build_input(
             )
             continue
         encoded = encode_param(key, value, spec)
-        if not is_unset(encoded):  # text of only separators parses to no pairs
-            payload[key] = encoded
+        if key == "glossaries" and spec.model == _DUBBING and not encoded:
+            continue  # text of only separators means no glossaries, not []
+        payload[key] = encoded
 
     if spec.prompt_param in spec.params:
         prompt = str(params.get(spec.prompt_param) or "")  # a picked prompt (a style name), never the file's words
