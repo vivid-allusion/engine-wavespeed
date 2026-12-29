@@ -1,0 +1,24 @@
+id = "clarity-ai-flux-upscaler"
+label = "Clarity AI Flux Upscaler (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "clarity-ai/flux-upscaler"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.creativity]
+label = "Creativity"
+type = "number"
+default = 0
+min = -10
+max = 10
+
+[params.target_megapixels]
+label = "Target megapixels"
+type = "number"
+default = 4
+min = 1
+max = 64
