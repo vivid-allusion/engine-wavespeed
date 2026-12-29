@@ -1,0 +1,22 @@
+id = "elevenlabs-voice-changer"
+label = "ElevenLabs Voice Changer (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "elevenlabs/voice-changer"
+
+[general]
+kind = "audio"
+prompt = "none"
+image_url_param = "audio"
+slots = ["audio"]
+required_slots = ["audio"]
+
+[params.voice_id]
+label = "Voice Id"
+type = "text"
+default = "Alicia"
+
+[params.remove_background_noise]
+label = "Remove Background Noise"
+type = "boolean"
+default = false

@@ -1,0 +1,12 @@
+id = "elevenlabs-audio-isolation"
+label = "ElevenLabs Audio Isolation (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "elevenlabs/audio-isolation"
+
+[general]
+kind = "audio"
+prompt = "none"
+image_url_param = "audio"
+slots = ["audio"]
+required_slots = ["audio"]

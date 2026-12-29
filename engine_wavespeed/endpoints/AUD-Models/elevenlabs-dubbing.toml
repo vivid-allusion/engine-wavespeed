@@ -1,0 +1,129 @@
+id = "elevenlabs-dubbing"
+label = "ElevenLabs Dubbing (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "elevenlabs/dubbing"
+
+[general]
+kind = "audio"
+prompt = "none"
+image_url_param = "video"
+slots = ["video", "audio"]
+any_of_slots = ["video", "audio"]
+
+[params.target_lang]
+label = "Target Lang"
+type = "select"
+default = "en"
+options = [
+  { value = "ar", label = "ar" },
+  { value = "bg", label = "bg" },
+  { value = "zh", label = "zh" },
+  { value = "hr", label = "hr" },
+  { value = "cs", label = "cs" },
+  { value = "da", label = "da" },
+  { value = "nl", label = "nl" },
+  { value = "en", label = "en" },
+  { value = "fil", label = "fil" },
+  { value = "fi", label = "fi" },
+  { value = "fr", label = "fr" },
+  { value = "de", label = "de" },
+  { value = "el", label = "el" },
+  { value = "hi", label = "hi" },
+  { value = "hu", label = "hu" },
+  { value = "id", label = "id" },
+  { value = "it", label = "it" },
+  { value = "ja", label = "ja" },
+  { value = "ko", label = "ko" },
+  { value = "ms", label = "ms" },
+  { value = "no", label = "no" },
+  { value = "pl", label = "pl" },
+  { value = "pt", label = "pt" },
+  { value = "ro", label = "ro" },
+  { value = "ru", label = "ru" },
+  { value = "sk", label = "sk" },
+  { value = "es", label = "es" },
+  { value = "sv", label = "sv" },
+  { value = "tl", label = "tl" },
+  { value = "ta", label = "ta" },
+  { value = "tr", label = "tr" },
+  { value = "uk", label = "uk" },
+  { value = "vi", label = "vi" },
+]
+
+[params.source_lang]
+label = "Source Lang"
+type = "select"
+default = "auto"
+options = [
+  { value = "auto", label = "auto" },
+  { value = "af", label = "af" },
+  { value = "ar", label = "ar" },
+  { value = "hy", label = "hy" },
+  { value = "az", label = "az" },
+  { value = "be", label = "be" },
+  { value = "bs", label = "bs" },
+  { value = "bg", label = "bg" },
+  { value = "ca", label = "ca" },
+  { value = "zh", label = "zh" },
+  { value = "hr", label = "hr" },
+  { value = "cs", label = "cs" },
+  { value = "da", label = "da" },
+  { value = "nl", label = "nl" },
+  { value = "en", label = "en" },
+  { value = "et", label = "et" },
+  { value = "fi", label = "fi" },
+  { value = "fr", label = "fr" },
+  { value = "gl", label = "gl" },
+  { value = "de", label = "de" },
+  { value = "el", label = "el" },
+  { value = "he", label = "he" },
+  { value = "hi", label = "hi" },
+  { value = "hu", label = "hu" },
+  { value = "is", label = "is" },
+  { value = "id", label = "id" },
+  { value = "it", label = "it" },
+  { value = "ja", label = "ja" },
+  { value = "kn", label = "kn" },
+  { value = "kk", label = "kk" },
+  { value = "ko", label = "ko" },
+  { value = "lv", label = "lv" },
+  { value = "lt", label = "lt" },
+  { value = "mk", label = "mk" },
+  { value = "ms", label = "ms" },
+  { value = "mi", label = "mi" },
+  { value = "mr", label = "mr" },
+  { value = "ne", label = "ne" },
+  { value = "no", label = "no" },
+  { value = "fa", label = "fa" },
+  { value = "pl", label = "pl" },
+  { value = "pt", label = "pt" },
+  { value = "ro", label = "ro" },
+  { value = "ru", label = "ru" },
+  { value = "sr", label = "sr" },
+  { value = "sk", label = "sk" },
+  { value = "sl", label = "sl" },
+  { value = "es", label = "es" },
+  { value = "sw", label = "sw" },
+  { value = "sv", label = "sv" },
+  { value = "tl", label = "tl" },
+  { value = "ta", label = "ta" },
+  { value = "th", label = "th" },
+  { value = "tr", label = "tr" },
+  { value = "uk", label = "uk" },
+  { value = "ur", label = "ur" },
+  { value = "vi", label = "vi" },
+  { value = "cy", label = "cy" },
+]
+
+[params.num_speakers]
+label = "Num Speakers"
+type = "integer"
+min = 0
+max = 32
+default = 0
+
+[params.drop_background_audio]
+label = "Drop Background Audio"
+type = "boolean"
+default = false
