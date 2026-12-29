@@ -1,0 +1,26 @@
+id = "wavespeed-ai-video-colorizer"
+label = "Video Colorizer (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-colorizer"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.target_resolution]
+label = "Target resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"

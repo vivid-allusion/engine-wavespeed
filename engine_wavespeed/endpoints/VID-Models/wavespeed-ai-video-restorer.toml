@@ -1,0 +1,36 @@
+id = "wavespeed-ai-video-restorer"
+label = "Video Restorer (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-restorer"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.mode]
+label = "Mode"
+type = "select"
+default = "decompress"
+options = [
+  { value = "decompress", label = "decompress" },
+  { value = "deblur", label = "deblur" },
+  { value = "old_film", label = "old_film" },
+]
+
+[params.target_resolution]
+label = "Target resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"

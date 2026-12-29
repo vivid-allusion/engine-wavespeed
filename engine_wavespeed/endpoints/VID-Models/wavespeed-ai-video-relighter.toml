@@ -1,0 +1,63 @@
+id = "wavespeed-ai-video-relighter"
+label = "Video Relighter (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-relighter"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.lighting]
+label = "Lighting"
+type = "select"
+default = "hard_sunlight"
+options = [
+  { value = "hard_sunlight", label = "hard_sunlight" },
+  { value = "noon_sun", label = "noon_sun" },
+  { value = "low_sun", label = "low_sun" },
+  { value = "golden_hour", label = "golden_hour" },
+  { value = "soft_daylight", label = "soft_daylight" },
+  { value = "warm_afternoon", label = "warm_afternoon" },
+  { value = "cool_daylight", label = "cool_daylight" },
+  { value = "overcast", label = "overcast" },
+  { value = "backlight", label = "backlight" },
+  { value = "hazy_backlight", label = "hazy_backlight" },
+  { value = "moonlight", label = "moonlight" },
+  { value = "starry", label = "starry" },
+  { value = "street_lights", label = "street_lights" },
+  { value = "city_glow", label = "city_glow" },
+  { value = "blue_hour", label = "blue_hour" },
+]
+
+[params.sun_direction]
+label = "Sun direction"
+type = "select"
+default = "right"
+options = [
+  { value = "front", label = "front" },
+  { value = "front-right", label = "front-right" },
+  { value = "right", label = "right" },
+  { value = "back-right", label = "back-right" },
+  { value = "behind", label = "behind" },
+  { value = "back-left", label = "back-left" },
+  { value = "left", label = "left" },
+  { value = "front-left", label = "front-left" },
+]
+
+[params.target_resolution]
+label = "Target resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
