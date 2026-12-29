@@ -1,0 +1,25 @@
+id = "wavespeed-ai-sam3-image"
+label = "SAM 3 Image (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/sam3-image"
+
+[general]
+kind = "image"
+prompt = "optional"
+image_url_param = "image"
+
+[params.apply_mask]
+label = "Apply mask"
+type = "boolean"
+default = true
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "png"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]

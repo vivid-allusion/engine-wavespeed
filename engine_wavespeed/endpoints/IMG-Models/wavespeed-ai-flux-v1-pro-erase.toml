@@ -1,0 +1,20 @@
+id = "wavespeed-ai-flux-v1-pro-erase"
+label = "FLUX Pro Erase (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/flux-v1-pro/erase"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+end_image_param = "mask_image"
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+]

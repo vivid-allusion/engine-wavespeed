@@ -1,0 +1,10 @@
+id = "ideogram-ai-remove-background"
+label = "Ideogram Remove Background (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "ideogram-ai/remove-background"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"

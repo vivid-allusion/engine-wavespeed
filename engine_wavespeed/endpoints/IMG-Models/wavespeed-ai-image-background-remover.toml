@@ -1,0 +1,10 @@
+id = "wavespeed-ai-image-background-remover"
+label = "Image Background Remover (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/image-background-remover"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"

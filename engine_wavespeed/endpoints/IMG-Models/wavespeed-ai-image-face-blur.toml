@@ -1,0 +1,10 @@
+id = "wavespeed-ai-image-face-blur"
+label = "Image Face Blur (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/image-face-blur"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"

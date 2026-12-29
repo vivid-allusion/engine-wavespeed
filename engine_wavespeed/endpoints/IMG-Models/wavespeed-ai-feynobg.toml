@@ -1,0 +1,10 @@
+id = "wavespeed-ai-feynobg"
+label = "Feynobg (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/feynobg"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
