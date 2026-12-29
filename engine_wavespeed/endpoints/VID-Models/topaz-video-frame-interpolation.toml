@@ -1,0 +1,58 @@
+id = "wavespeed-topaz-video-frame-interpolation"
+label = "Topaz Video Frame Interpolation (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "topaz/video/frame-interpolation"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.model]
+label = "Model"
+type = "select"
+default = "Apollo"
+options = [
+  { value = "Apollo", label = "Apollo" },
+  { value = "Apollo Fast", label = "Apollo Fast" },
+  { value = "Chronos", label = "Chronos" },
+  { value = "Chronos Fast", label = "Chronos Fast" },
+  { value = "Aion", label = "Aion" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
+
+[params.fps]
+label = "FPS"
+type = "select"
+default = 60
+options = [
+  { value = 30, label = "30" },
+  { value = 48, label = "48" },
+  { value = 50, label = "50" },
+  { value = 60, label = "60" },
+  { value = 120, label = "120" },
+]
+
+[params.slowmo]
+label = "Slow Motion"
+type = "select"
+default = 1
+options = [
+  { value = 1, label = "1" },
+  { value = 2, label = "2" },
+  { value = 4, label = "4" },
+  { value = 8, label = "8" },
+]

@@ -1,0 +1,34 @@
+id = "wavespeed-topaz-video-denoise"
+label = "Topaz Video Denoise (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "topaz/video/denoise"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.model]
+label = "Model"
+type = "select"
+default = "Nyx"
+options = [
+  { value = "Nyx", label = "Nyx" },
+  { value = "Nyx Fast", label = "Nyx Fast" },
+  { value = "Nyx XL", label = "Nyx XL" },
+  { value = "Nyx High Fidelity", label = "Nyx High Fidelity" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]

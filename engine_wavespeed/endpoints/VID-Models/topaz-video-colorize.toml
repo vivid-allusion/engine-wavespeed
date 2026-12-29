@@ -1,0 +1,22 @@
+id = "wavespeed-topaz-video-colorize"
+label = "Topaz Video Colorize (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "topaz/video/colorize"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]

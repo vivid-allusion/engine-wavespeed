@@ -1,0 +1,34 @@
+id = "wavespeed-topaz-video-hdr"
+label = "Topaz Video HDR (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "topaz/video/hdr"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.model]
+label = "Model"
+type = "select"
+default = "Hyperion 3"
+options = [
+  { value = "Hyperion 3", label = "Hyperion 3" },
+  { value = "Hyperion 2.5", label = "Hyperion 2.5" },
+  { value = "Hyperion 2", label = "Hyperion 2" },
+  { value = "Hyperion 1", label = "Hyperion 1" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]

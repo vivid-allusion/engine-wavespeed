@@ -1,0 +1,58 @@
+id = "wavespeed-topaz-video-bit-depth"
+label = "Topaz Video Bit Depth (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "topaz/video/bit-depth"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
+
+[params.quant_strength]
+label = "Quant Strength"
+type = "number"
+default = 0.5
+min = 0
+max = 1
+
+[params.noise_strength]
+label = "Noise Strength"
+type = "number"
+default = 0
+min = 0
+max = 1
+
+[params.compression_strength]
+label = "Compression Strength"
+type = "number"
+default = 0.5
+min = 0
+max = 1
+
+[params.max_value_increase]
+label = "Max Value Increase"
+type = "number"
+default = 0
+min = 0
+max = 1
+
+[params.min_value_decrease]
+label = "Min Value Decrease"
+type = "number"
+default = 0
+min = 0
+max = 1
