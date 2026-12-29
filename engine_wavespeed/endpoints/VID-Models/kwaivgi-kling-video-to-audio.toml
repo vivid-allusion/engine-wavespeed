@@ -1,0 +1,21 @@
+id = "kwaivgi-kling-video-to-audio"
+label = "Kling Video to Audio (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "kwaivgi/kling-video-to-audio"
+
+[general]
+kind = "video"
+prompt = "optional"
+prompt_param = "sound_effect_prompt"
+image_url_param = "video"
+required_slots = ["video"]
+
+[params.asmr_mode]
+label = "ASMR Mode"
+type = "boolean"
+default = false
+
+[params.bgm_prompt]
+label = "Music Prompt"
+type = "text"
