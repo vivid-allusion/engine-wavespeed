@@ -1,0 +1,32 @@
+id = "wavespeed-ai-openjutsu-character-swap"
+label = "Openjutsu Character Swap (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/openjutsu/character-swap"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video", "images"]
+required_slots = ["video", "images"]
+media_lists = ["images"]
+
+[params.roles]
+label = "Roles"
+type = "text"
+list = true
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "768p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "540p", label = "540p" },
+  { value = "768p", label = "768p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"

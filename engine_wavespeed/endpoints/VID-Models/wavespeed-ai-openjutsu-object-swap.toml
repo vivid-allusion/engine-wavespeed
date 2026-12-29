@@ -1,0 +1,40 @@
+id = "wavespeed-ai-openjutsu-object-swap"
+label = "Openjutsu Object Swap (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/openjutsu/object-swap"
+
+[general]
+kind = "video"
+prompt = "optional"
+prompt_param = "change_to"
+slots = ["video", "image"]
+required_slots = ["video"]
+
+[params.target]
+label = "Target"
+type = "text"
+
+[params.mode]
+label = "Mode"
+type = "select"
+default = "change"
+options = [
+  { value = "change", label = "Change" },
+  { value = "background", label = "Background" },
+]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "768p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "540p", label = "540p" },
+  { value = "768p", label = "768p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
