@@ -1,0 +1,20 @@
+id = "bria-extract-object"
+label = "Bria Extract Object (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/extract-object"
+
+[general]
+kind = "image"
+prompt = "optional"
+image_url_param = "image"
+
+[params.force_background_removal]
+label = "Force background removal"
+type = "boolean"
+default = false
+
+[params.autocrop]
+label = "Autocrop"
+type = "boolean"
+default = false

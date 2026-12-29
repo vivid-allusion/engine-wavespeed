@@ -1,0 +1,10 @@
+id = "bria-remove-background-3-0"
+label = "Bria Remove Background 3.0 (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/remove-background-3.0"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"

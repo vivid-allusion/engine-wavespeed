@@ -1,0 +1,12 @@
+id = "bria-eraser"
+label = "Bria Eraser (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/eraser"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+slots = ["image", "mask_image"]
+required_slots = ["image", "mask_image"]

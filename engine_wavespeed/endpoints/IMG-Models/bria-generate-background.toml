@@ -1,0 +1,10 @@
+id = "bria-generate-background"
+label = "Bria Generate Background (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/generate-background"
+
+[general]
+kind = "image"
+prompt = "required"
+image_url_param = "image"

@@ -1,0 +1,15 @@
+id = "bria-remove-background-guided"
+label = "Bria Remove Background Guided (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/remove-background-guided"
+
+[general]
+kind = "image"
+prompt = "optional"
+image_url_param = "image"
+
+[params.preserve_alpha]
+label = "Preserve alpha"
+type = "boolean"
+default = true
