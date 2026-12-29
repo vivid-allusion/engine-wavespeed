@@ -1,0 +1,27 @@
+id = "pruna-ai-p-image-upscale"
+label = "Pruna P-Image Upscale (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "pruna-ai/p-image/upscale"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.target]
+label = "Target"
+type = "integer"
+default = 4
+min = 1
+max = 128
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "png"
+options = [
+  { value = "png", label = "png" },
+  { value = "jpg", label = "jpg" },
+  { value = "webp", label = "webp" },
+]

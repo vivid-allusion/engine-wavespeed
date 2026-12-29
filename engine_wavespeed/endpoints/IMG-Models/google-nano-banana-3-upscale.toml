@@ -1,0 +1,29 @@
+id = "google-nano-banana-3-upscale"
+label = "Google Nano Banana 3 Upscale (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "google/nano-banana-3/upscale"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "2k"
+options = [
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+  { value = "8k", label = "8k" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "png"
+options = [
+  { value = "png", label = "png" },
+  { value = "jpeg", label = "jpeg" },
+]

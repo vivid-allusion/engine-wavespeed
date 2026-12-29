@@ -1,0 +1,10 @@
+id = "recraft-ai-recraft-crisp-upscale"
+label = "Recraft Crisp Upscale (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "recraft-ai/recraft-crisp-upscale"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
