@@ -1,0 +1,10 @@
+id = "bria-fibo-restore"
+label = "Bria Fibo Restore (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/fibo/restore"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"

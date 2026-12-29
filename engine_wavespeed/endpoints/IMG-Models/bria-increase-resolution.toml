@@ -1,0 +1,24 @@
+id = "bria-increase-resolution"
+label = "Bria Increase Resolution (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/increase-resolution"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.desired_increase]
+label = "Desired increase"
+type = "select"
+default = 2
+options = [
+  { value = 2, label = "2" },
+  { value = 4, label = "4" },
+]
+
+[params.preserve_alpha]
+label = "Preserve alpha"
+type = "boolean"
+default = true

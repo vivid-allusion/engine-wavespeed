@@ -1,0 +1,31 @@
+id = "bria-fibo-2-0-upscale"
+label = "Bria Fibo 2.0 Upscale (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/fibo-2.0/upscale"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.upscale_factor]
+label = "Upscale factor"
+type = "number"
+default = 2
+min = 1
+max = 4
+
+[params.preserve_alpha]
+label = "Preserve alpha"
+type = "boolean"
+default = true
+
+[params.output_type]
+label = "Output type"
+type = "select"
+default = "png"
+options = [
+  { value = "png", label = "png" },
+  { value = "jpeg", label = "jpeg" },
+]

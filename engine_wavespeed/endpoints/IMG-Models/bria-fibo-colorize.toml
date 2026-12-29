@@ -1,0 +1,21 @@
+id = "bria-fibo-colorize"
+label = "Bria Fibo Colorize (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/fibo/colorize"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.style]
+label = "Style"
+type = "select"
+default = "contemporary color"
+options = [
+  { value = "contemporary color", label = "contemporary color" },
+  { value = "vivid color", label = "vivid color" },
+  { value = "black and white colors", label = "black and white colors" },
+  { value = "sepia vintage", label = "sepia vintage" },
+]
