@@ -1,0 +1,41 @@
+id = "seedance-v1-lite-i2v-480p"
+label = "Seedance v1 Lite Image To Video 480p (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/seedance-v1-lite-i2v-480p"
+description = "Seedance v1 Lite Image To Video 480p."
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "image"
+end_image_param = "last_image"
+duration_param_name = "duration"
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 2
+max = 12
+
+[params.aspect_ratio]
+label = "Aspect Ratio"
+type = "select"
+options = [
+  { value = "21:9", label = "21:9" },
+  { value = "16:9", label = "16:9" },
+  { value = "4:3", label = "4:3" },
+  { value = "1:1", label = "1:1" },
+  { value = "3:4", label = "3:4" },
+  { value = "9:16", label = "9:16" },
+]
+
+[params.camera_fixed]
+label = "Camera Fixed"
+type = "boolean"
+default = false
+
+[params.seed]
+label = "Seed"
+type = "integer"
