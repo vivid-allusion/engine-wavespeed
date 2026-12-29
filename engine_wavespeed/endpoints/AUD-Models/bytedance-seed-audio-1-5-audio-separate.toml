@@ -1,0 +1,33 @@
+id = "bytedance-seed-audio-1-5-audio-separate"
+label = "Seed Audio 1.5 Audio Separate (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "bytedance/seed-audio-1.5/audio-separate"
+
+[general]
+kind = "audio"
+prompt = "required"
+image_url_param = "audio"
+required_slots = ["audio"]
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp3"
+options = [
+  { value = "wav", label = "wav" },
+  { value = "mp3", label = "mp3" },
+  { value = "ogg_opus", label = "ogg_opus" },
+]
+
+[params.sample_rate]
+label = "Sample Rate"
+type = "select"
+options = [
+  { value = 8000, label = "8000" },
+  { value = 16000, label = "16000" },
+  { value = 24000, label = "24000" },
+  { value = 32000, label = "32000" },
+  { value = 44100, label = "44100" },
+  { value = 48000, label = "48000" },
+]

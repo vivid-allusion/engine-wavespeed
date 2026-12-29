@@ -19,6 +19,7 @@ import base64
 from collections.abc import Callable
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import urlparse
 
 DEFAULT_EXTENSIONS = {"image": ".png", "video": ".mp4", "text": ".txt", "audio": ".mp3"}
 
@@ -32,6 +33,8 @@ _MAGIC = (
     (b"fLaC", ".flac"),
     (b"\x1aE\xdf\xa3", ".webm"),
 )
+
+_TEXT_EXTENSIONS = {".srt", ".jsonl", ".vtt", ".json"}
 
 
 def clean_format(value) -> str:
@@ -113,6 +116,9 @@ def save_assets(
         suffix = "" if len(assets) == 1 else f"_{index}"
         base = output_name(stem, idx, suffix)
         ext = sniff_extension(data, media_type)
+        url_ext = Path(urlparse(str(asset.get("url") or "")).path).suffix.lower()
+        if ext == ".txt" and url_ext in _TEXT_EXTENSIONS:
+            ext = url_ext  # subtitle and data files keep their own name
         staged = dest_dir / f".{base}{ext}.part"
         final = dest_dir / f"{base}{ext}"
         with open(staged, "wb") as handle:

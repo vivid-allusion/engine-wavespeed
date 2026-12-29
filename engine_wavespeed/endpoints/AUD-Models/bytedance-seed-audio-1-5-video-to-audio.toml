@@ -1,0 +1,56 @@
+id = "bytedance-seed-audio-1-5-video-to-audio"
+label = "Seed Audio 1.5 Video to Audio (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "bytedance/seed-audio-1.5/video-to-audio"
+
+[general]
+kind = "audio"
+prompt = "required"
+image_url_param = "video"
+slots = ["video", "audios"]
+required_slots = ["video"]
+media_lists = ["audios"]
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp3"
+options = [
+  { value = "wav", label = "wav" },
+  { value = "mp3", label = "mp3" },
+  { value = "ogg_opus", label = "ogg_opus" },
+]
+
+[params.pitch]
+label = "Pitch"
+type = "integer"
+default = 0
+min = -12
+max = 12
+
+[params.sample_rate]
+label = "Sample Rate"
+type = "select"
+options = [
+  { value = 8000, label = "8000" },
+  { value = 16000, label = "16000" },
+  { value = 24000, label = "24000" },
+  { value = 32000, label = "32000" },
+  { value = 44100, label = "44100" },
+  { value = 48000, label = "48000" },
+]
+
+[params.speed]
+label = "Speed"
+type = "number"
+default = 1
+min = 0.5
+max = 2
+
+[params.volume]
+label = "Volume"
+type = "number"
+default = 1
+min = 0.5
+max = 2

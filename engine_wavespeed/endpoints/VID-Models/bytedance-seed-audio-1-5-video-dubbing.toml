@@ -1,0 +1,81 @@
+id = "bytedance-seed-audio-1-5-video-dubbing"
+label = "Seed Audio 1.5 Video Dubbing (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "bytedance/seed-audio-1.5/video-dubbing"
+
+[general]
+kind = "video"
+prompt = "none"
+image_url_param = "video"
+slots = ["video"]
+required_slots = ["video"]
+
+[params.enable_subtitles]
+label = "Enable Subtitles"
+type = "boolean"
+default = true
+
+[params.enable_video_output]
+label = "Enable Video Output"
+type = "boolean"
+default = true
+
+[params.language]
+label = "Language"
+type = "select"
+default = "en"
+options = [
+  { value = "zh", label = "zh" },
+  { value = "en", label = "en" },
+  { value = "ja", label = "ja" },
+  { value = "ko", label = "ko" },
+  { value = "de", label = "de" },
+  { value = "fr", label = "fr" },
+  { value = "pt-BR", label = "pt-BR" },
+  { value = "th", label = "th" },
+  { value = "id", label = "id" },
+  { value = "vi", label = "vi" },
+  { value = "ms", label = "ms" },
+  { value = "fil", label = "fil" },
+  { value = "it", label = "it" },
+  { value = "ru", label = "ru" },
+  { value = "nl", label = "nl" },
+  { value = "pl", label = "pl" },
+  { value = "tr", label = "tr" },
+  { value = "sv", label = "sv" },
+  { value = "es-ES", label = "es-ES" },
+  { value = "es-MX", label = "es-MX" },
+  { value = "ar", label = "ar" },
+  { value = "pt-PT", label = "pt-PT" },
+  { value = "fi", label = "fi" },
+  { value = "da", label = "da" },
+  { value = "no", label = "no" },
+  { value = "cs", label = "cs" },
+  { value = "hu", label = "hu" },
+  { value = "el", label = "el" },
+  { value = "ro", label = "ro" },
+  { value = "hi", label = "hi" },
+]
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp3"
+options = [
+  { value = "wav", label = "wav" },
+  { value = "mp3", label = "mp3" },
+  { value = "ogg_opus", label = "ogg_opus" },
+]
+
+[params.sample_rate]
+label = "Sample Rate"
+type = "select"
+options = [
+  { value = 8000, label = "8000" },
+  { value = 16000, label = "16000" },
+  { value = 24000, label = "24000" },
+  { value = 32000, label = "32000" },
+  { value = 44100, label = "44100" },
+  { value = 48000, label = "48000" },
+]
