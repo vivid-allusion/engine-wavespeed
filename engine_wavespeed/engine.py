@@ -24,7 +24,7 @@ from urllib.parse import urlparse
 from . import errorlog, outputs, tasks, transport
 from .catalog import Catalog, EndpointSpec, load_catalog
 from .datatypes import EngineError, InputFile, OutputFile, ProgressEvent
-from .payloads import build_input, compose_prompt
+from .payloads import build_input, check_timed_parts, compose_prompt
 
 DEFAULT_POLL_INTERVAL = 2.0
 DEFAULT_TASK_TIMEOUT = 3600.0
@@ -120,6 +120,7 @@ class Engine:
 
         api_payload: dict | None = None
         try:
+            check_timed_parts(spec, params)
             item = self._uploaded(item)
             api_payload, warnings = build_input(self._profile, spec, params, prompt, item)
             for warning in warnings:

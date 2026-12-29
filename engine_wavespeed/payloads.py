@@ -56,6 +56,13 @@ def declared_media_key(profile: dict, spec: EndpointSpec) -> str:
     return str(profile.get("image_url_param") or spec.image_url_param or "")
 
 
+def check_timed_parts(spec: EndpointSpec, params: dict) -> None:
+    """Refuse bad timed parts before anything (the clip upload included) is sent."""
+    for key, param in spec.params.items():
+        if isinstance(param, dict) and param.get("timed_parts"):
+            _parse_timed_parts(key, str(params.get(key) or ""))
+
+
 def build_input(
     profile: dict,
     spec: EndpointSpec,
@@ -84,10 +91,6 @@ def build_input(
             )
             continue
         payload[key] = encode_param(key, value, spec)
-
-    for key, param in spec.params.items():
-        if isinstance(param, dict) and param.get("timed_parts") and key not in payload:
-            raise EngineError(f"{spec.model}: the segments '{key}' need at least one timed part")
 
     if spec.prompt_param in spec.params:
         prompt = str(params.get(spec.prompt_param) or "")  # a picked prompt (a style name), never the file's words
