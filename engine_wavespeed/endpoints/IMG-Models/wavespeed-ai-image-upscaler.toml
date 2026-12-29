@@ -1,0 +1,30 @@
+id = "wavespeed-ai-image-upscaler"
+label = "Image Upscaler (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/image-upscaler"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.target_resolution]
+label = "Target resolution"
+type = "select"
+default = "4k"
+options = [
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+  { value = "8k", label = "8k" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]

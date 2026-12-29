@@ -1,0 +1,10 @@
+id = "wavespeed-ai-real-esrgan"
+label = "Real-ESRGAN (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/real-esrgan"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"

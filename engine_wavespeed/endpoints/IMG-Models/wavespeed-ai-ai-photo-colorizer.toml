@@ -1,0 +1,10 @@
+id = "wavespeed-ai-ai-photo-colorizer"
+label = "AI Photo Colorizer (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-photo-colorizer"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"

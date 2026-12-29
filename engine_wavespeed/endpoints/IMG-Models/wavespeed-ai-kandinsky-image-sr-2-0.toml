@@ -1,0 +1,37 @@
+id = "wavespeed-ai-kandinsky-image-sr-2-0"
+label = "Kandinsky Image SR 2.0 (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/kandinsky/image-sr-2.0"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+
+[params.target_resolution]
+label = "Target resolution"
+type = "select"
+default = "4k"
+options = [
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+  { value = "8k", label = "8k" },
+]
+
+[params.output_format]
+label = "Output format"
+type = "select"
+default = "jpeg"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+]
+
+[params.creativity]
+label = "Creativity"
+type = "integer"
+default = 4
+min = 0
+max = 8
