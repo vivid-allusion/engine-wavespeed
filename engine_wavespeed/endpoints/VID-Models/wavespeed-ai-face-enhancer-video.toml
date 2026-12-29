@@ -1,0 +1,12 @@
+id = "wavespeed-ai-face-enhancer-video"
+label = "Face Enhancer Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/face-enhancer/video"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"

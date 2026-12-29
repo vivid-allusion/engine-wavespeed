@@ -1,0 +1,22 @@
+id = "wavespeed-ai-depth-pro-2-video"
+label = "Depth Pro 2 Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/depth-pro-2/video"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.colormap]
+label = "Colormap"
+type = "select"
+default = "grayscale"
+options = [
+  { value = "grayscale", label = "grayscale" },
+  { value = "inferno", label = "inferno" },
+  { value = "turbo", label = "turbo" },
+]

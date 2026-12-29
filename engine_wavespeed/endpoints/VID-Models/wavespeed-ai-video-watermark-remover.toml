@@ -1,0 +1,12 @@
+id = "wavespeed-ai-video-watermark-remover"
+label = "Video Watermark Remover (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-watermark-remover"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"

@@ -1,0 +1,12 @@
+id = "wavespeed-ai-depth-anything-video"
+label = "Depth Anything Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/depth-anything/video"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
