@@ -1,0 +1,29 @@
+id = "wavespeed-ai-wan-2-2-animate-2"
+label = "Wan 2.2 Animate 2 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/wan-2.2/animate-2"
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "image"
+slots = ["image", "video"]
+required_slots = ["image", "video"]
+
+[params.motion_prompt]
+label = "Motion Prompt"
+type = "text"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "480p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"

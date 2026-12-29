@@ -1,0 +1,54 @@
+id = "wavespeed-ai-wan-flf2v"
+label = "Wan FLF2V (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/wan-flf2v"
+
+[general]
+kind = "video"
+prompt = "optional"
+image_url_param = "image"
+slots = ["image", "last_image"]
+required_slots = ["image", "last_image"]
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 10, label = "10" },
+]
+
+[params.size]
+label = "Size"
+type = "select"
+default = "832*480"
+options = [
+  { value = "832*480", label = "832*480" },
+  { value = "480*832", label = "480*832" },
+  { value = "1280*720", label = "1280*720" },
+  { value = "720*1280", label = "720*1280" },
+]
+
+[params.num_inference_steps]
+label = "Inference Steps"
+type = "integer"
+default = 30
+min = 1
+max = 40
+
+[params.guidance_scale]
+label = "Guidance Scale"
+type = "number"
+default = 5
+min = 0
+max = 20
+
+[params.seed]
+label = "Seed"
+type = "integer"

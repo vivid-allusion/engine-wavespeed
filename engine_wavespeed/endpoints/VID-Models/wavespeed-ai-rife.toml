@@ -1,0 +1,11 @@
+id = "wavespeed-ai-rife"
+label = "RIFE (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/rife"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]

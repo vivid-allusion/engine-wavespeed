@@ -1,0 +1,24 @@
+id = "wavespeed-ai-wan-2-2-video-edit"
+label = "Wan 2.2 Video Edit (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/wan-2.2/video-edit"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video"]
+required_slots = ["video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "480p"
+options = [
+  { value = "480p", label = "480p" },
+  { value = "720p", label = "720p" },
+]
+
+[params.seed]
+label = "Seed"
+type = "integer"
