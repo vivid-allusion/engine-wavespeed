@@ -1,0 +1,12 @@
+id = "wavespeed-ai-video-music-remover"
+label = "Video Music Remover (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/video-music-remover"
+
+[general]
+kind = "video"
+prompt = "none"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"

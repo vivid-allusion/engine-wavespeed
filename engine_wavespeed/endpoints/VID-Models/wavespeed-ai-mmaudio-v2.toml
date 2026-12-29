@@ -1,0 +1,42 @@
+id = "wavespeed-ai-mmaudio-v2"
+label = "MMAudio V2 (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/mmaudio-v2"
+
+[general]
+kind = "video"
+prompt = "required"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.num_inference_steps]
+label = "Inference Steps"
+type = "integer"
+default = 25
+min = 4
+max = 50
+
+[params.duration]
+label = "Duration (seconds)"
+type = "integer"
+default = 8
+min = 1
+max = 30
+
+[params.guidance_scale]
+label = "Guidance Scale"
+type = "number"
+default = 4.5
+min = 0
+max = 20
+
+[params.mask_away_clip]
+label = "Mask Away Clip"
+type = "boolean"
+default = false

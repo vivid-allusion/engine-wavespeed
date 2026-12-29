@@ -1,0 +1,16 @@
+id = "wavespeed-ai-think-sound"
+label = "ThinkSound (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/think-sound"
+
+[general]
+kind = "video"
+prompt = "optional"
+slots = ["video"]
+required_slots = ["video"]
+image_url_param = "video"
+
+[params.seed]
+label = "Seed"
+type = "integer"
