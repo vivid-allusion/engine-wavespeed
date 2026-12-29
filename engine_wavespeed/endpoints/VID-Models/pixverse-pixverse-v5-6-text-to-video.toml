@@ -1,0 +1,66 @@
+id = "pixverse-pixverse-v5-6-text-to-video"
+label = "PixVerse V5.6 Text To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pixverse/pixverse-v5.6/text-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "540p"
+options = [
+  { value = "360p", label = "360p" },
+  { value = "540p", label = "540p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 8, label = "8" },
+  { value = 10, label = "10" },
+]
+
+[params.resolution_ratio]
+label = "Resolution Ratio"
+type = "select"
+default = "1:1"
+options = [
+  { value = "16:9", label = "16:9" },
+  { value = "4:3", label = "4:3" },
+  { value = "1:1", label = "1:1" },
+  { value = "3:4", label = "3:4" },
+  { value = "9:16", label = "9:16" },
+]
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = false
+
+[params.thinking_type]
+label = "Thinking Type"
+type = "select"
+default = "auto"
+options = [
+  { value = "enabled", label = "enabled" },
+  { value = "disabled", label = "disabled" },
+  { value = "auto", label = "auto" },
+]
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.seed]
+label = "Seed"
+type = "integer"

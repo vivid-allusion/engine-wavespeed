@@ -1,0 +1,29 @@
+id = "google-veo3-1-fast-video-extend"
+label = "Veo 3.1 Fast Video Extend (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "google/veo3.1-fast/video-extend"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "video"
+slots = ["video"]
+required_slots = ["video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "1080p"
+options = [
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.seed]
+label = "Seed"
+type = "integer"

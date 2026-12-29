@@ -1,0 +1,62 @@
+id = "pixverse-pixverse-v5-5-image-to-video"
+label = "PixVerse V5.5 Image To Video (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "pixverse/pixverse-v5.5/image-to-video"
+
+[general]
+kind = "video"
+prompt = "required"
+duration_param_name = "duration"
+image_url_param = "image"
+slots = ["image"]
+required_slots = []
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "540p"
+options = [
+  { value = "360p", label = "360p" },
+  { value = "540p", label = "540p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+]
+
+[params.duration]
+label = "Duration"
+type = "select"
+default = 5
+options = [
+  { value = 5, label = "5" },
+  { value = 8, label = "8" },
+  { value = 10, label = "10" },
+]
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = false
+
+[params.generate_multi_clip]
+label = "Generate Multi Clip"
+type = "boolean"
+default = false
+
+[params.thinking_type]
+label = "Thinking Type"
+type = "select"
+default = "auto"
+options = [
+  { value = "enabled", label = "enabled" },
+  { value = "disabled", label = "disabled" },
+  { value = "auto", label = "auto" },
+]
+
+[params.negative_prompt]
+label = "Negative Prompt"
+type = "text"
+
+[params.seed]
+label = "Seed"
+type = "integer"
