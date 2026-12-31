@@ -1,0 +1,27 @@
+id = "mureka-ai-skyaudio-voice-design"
+label = "SkyAudio Voice Design (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "mureka-ai/skyaudio/voice-design"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "text"
+
+[params.voice_description]
+label = "Voice Description"
+type = "text"
+default = "A warm, calm middle-aged woman with a soft, steady voice"
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 1
+max = 300
+
+[params.prompt_optimizer]
+label = "Prompt Optimizer"
+type = "boolean"
+default = true

@@ -1,0 +1,110 @@
+id = "alibaba-qwen-audio-4-tts"
+label = "Qwen Audio 4 TTS (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "alibaba/qwen-audio-4/tts"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "text"
+
+[params.voice]
+label = "Voice"
+type = "select"
+default = "longanlingxin_v4"
+options = [
+  { value = "longanlingxin_v4", label = "longanlingxin_v4" },
+  { value = "longanlingxi_v4", label = "longanlingxi_v4" },
+  { value = "longanfengyue_v4", label = "longanfengyue_v4" },
+  { value = "tangxiaoning_v4", label = "tangxiaoning_v4" },
+  { value = "longanhuan_v4", label = "longanhuan_v4" },
+  { value = "xunanchuan_v4", label = "xunanchuan_v4" },
+  { value = "fangqingyue_v4", label = "fangqingyue_v4" },
+  { value = "hanjinzhou_v4", label = "hanjinzhou_v4" },
+  { value = "heyaochen_v4", label = "heyaochen_v4" },
+  { value = "zhouzhiheng_v4", label = "zhouzhiheng_v4" },
+  { value = "chenganhe_v4", label = "chenganhe_v4" },
+  { value = "linyujia_v4", label = "linyujia_v4" },
+  { value = "qiaoqingyou_v4", label = "qiaoqingyou_v4" },
+  { value = "suyuan_v4", label = "suyuan_v4" },
+  { value = "fangtinglan_v4", label = "fangtinglan_v4" },
+  { value = "chenzhaoyang_v4", label = "chenzhaoyang_v4" },
+  { value = "liangmoheng_v4", label = "liangmoheng_v4" },
+  { value = "suhuaining_v4", label = "suhuaining_v4" },
+  { value = "chengshuyan_v4", label = "chengshuyan_v4" },
+  { value = "Ethan_v4", label = "Ethan_v4" },
+  { value = "Claire_v4", label = "Claire_v4" },
+  { value = "Beth_v4", label = "Beth_v4" },
+  { value = "Cally_v4", label = "Cally_v4" },
+  { value = "Abby_v4", label = "Abby_v4" },
+  { value = "xuyanchu_v4", label = "xuyanchu_v4" },
+  { value = "wenhuaizhi_v4", label = "wenhuaizhi_v4" },
+  { value = "huozhuoshi_v4", label = "huozhuoshi_v4" },
+  { value = "longxiaoxia_v4", label = "longxiaoxia_v4" },
+  { value = "yuxiaoyun_v4", label = "yuxiaoyun_v4" },
+  { value = "anmingyuan_v4", label = "anmingyuan_v4" },
+  { value = "longling_v4", label = "longling_v4" },
+  { value = "longniuniu_v4", label = "longniuniu_v4" },
+  { value = "longxiu_v4", label = "longxiu_v4" },
+]
+
+[params.instruction]
+label = "Instruction"
+type = "text"
+
+[params.language_hints]
+label = "Language Hints"
+type = "text"
+list = true
+
+[params.duration]
+label = "Duration"
+type = "number"
+default = 0
+min = 0
+max = 60
+
+[params.speed]
+label = "Speed"
+type = "number"
+default = 1
+min = 0.5
+max = 2
+
+[params.pitch]
+label = "Pitch"
+type = "number"
+default = 1
+min = 0.5
+max = 2
+
+[params.volume]
+label = "Volume"
+type = "integer"
+default = 50
+min = 0
+max = 100
+
+[params.format]
+label = "Format"
+type = "select"
+default = "wav"
+options = [
+  { value = "wav", label = "wav" },
+  { value = "mp3", label = "mp3" },
+]
+
+[params.sample_rate]
+label = "Sample Rate"
+type = "select"
+default = 48000
+options = [
+  { value = 48000, label = "48000" },
+  { value = 44100, label = "44100" },
+  { value = 24000, label = "24000" },
+  { value = 22050, label = "22050" },
+  { value = 16000, label = "16000" },
+  { value = 12000, label = "12000" },
+  { value = 8000, label = "8000" },
+]

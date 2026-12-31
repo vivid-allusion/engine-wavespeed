@@ -1,0 +1,38 @@
+id = "mureka-ai-skyaudio-text-to-speech"
+label = "SkyAudio Text to Speech (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "mureka-ai/skyaudio/text-to-speech"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "text"
+slots = ["reference_audios"]
+media_lists = ["reference_audios"]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 1
+max = 300
+
+[params.voice_id]
+label = "Voice Id"
+type = "select"
+options = [
+  { value = "US_Female_Delaney", label = "US_Female_Delaney" },
+  { value = "US_Female_Mallory", label = "US_Female_Mallory" },
+  { value = "US_Male_Brennan", label = "US_Male_Brennan" },
+  { value = "US_Male_Dashiell", label = "US_Male_Dashiell" },
+  { value = "UK_Female_Ailsa", label = "UK_Female_Ailsa" },
+  { value = "UK_Female_Cressida", label = "UK_Female_Cressida" },
+  { value = "UK_Male_Alastair", label = "UK_Male_Alastair" },
+  { value = "UK_Male_Barnaby", label = "UK_Male_Barnaby" },
+]
+
+[params.prompt_optimizer]
+label = "Prompt Optimizer"
+type = "boolean"
+default = true

@@ -1,0 +1,50 @@
+id = "mureka-ai-mureka-v9-6-generate-song"
+label = "Mureka v9.6 Generate Song (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "mureka-ai/mureka-v9.6/generate-song"
+
+[general]
+kind = "audio"
+prompt = "required"
+prompt_param = "lyrics"
+
+[params.prompt]
+label = "Prompt"
+type = "text"
+
+[params.duration]
+label = "Duration"
+type = "integer"
+min = 120
+max = 300
+
+[params.gender]
+label = "Gender"
+type = "select"
+options = [
+  { value = "female", label = "female" },
+  { value = "male", label = "male" },
+]
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp3"
+options = [
+  { value = "mp3", label = "mp3" },
+  { value = "wav", label = "wav" },
+  { value = "flac", label = "flac" },
+]
+
+[params.reference_id]
+label = "Reference Id"
+type = "text"
+
+[params.vocal_id]
+label = "Vocal Id"
+type = "text"
+
+[params.melody_id]
+label = "Melody Id"
+type = "text"

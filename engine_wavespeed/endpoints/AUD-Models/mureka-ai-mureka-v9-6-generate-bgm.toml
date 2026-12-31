@@ -1,0 +1,25 @@
+id = "mureka-ai-mureka-v9-6-generate-bgm"
+label = "Mureka v9.6 Generate BGM (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "mureka-ai/mureka-v9.6/generate-bgm"
+
+[general]
+kind = "audio"
+prompt = "required"
+
+[params.duration]
+label = "Duration"
+type = "integer"
+min = 120
+max = 300
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp3"
+options = [
+  { value = "mp3", label = "mp3" },
+  { value = "wav", label = "wav" },
+  { value = "flac", label = "flac" },
+]

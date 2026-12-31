@@ -1,0 +1,26 @@
+id = "wavespeed-ai-audio-converter"
+label = "Audio Converter (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/audio-converter"
+
+[general]
+kind = "audio"
+prompt = "none"
+image_url_param = "audio"
+slots = ["audio"]
+required_slots = ["audio"]
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp3"
+options = [
+  { value = "mp3", label = "mp3" },
+  { value = "wav", label = "wav" },
+  { value = "aac", label = "aac" },
+  { value = "flac", label = "flac" },
+  { value = "ogg", label = "ogg" },
+  { value = "m4a", label = "m4a" },
+  { value = "wma", label = "wma" },
+]

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Bring engine_wavespeed/endpoints/VID-Models up to WaveSpeed's own list of video models.
+"""Bring VID-Models and AUD-Models in engine_wavespeed/endpoints up to WaveSpeed's own list of video and sound models.
 
     scripts/refresh_models.py [--from DIR]
 
 DIR holds a copy of the public list (DIR/llms.txt and DIR/models/<id>/llms.txt); without it the live list at
-https://wavespeed.ai is read. New video models get a TOML, dropped ones lose theirs, and the choices, ranges and
+https://wavespeed.ai is read. New models get a TOML, dropped ones lose theirs, and the choices, ranges and
 defaults of the others follow WaveSpeed. A file whose content did not change is not written.
 """
 import argparse
@@ -16,18 +16,25 @@ import urllib.request
 from pathlib import Path
 
 SITE = "https://wavespeed.ai"
-VID_DIR = Path(__file__).resolve().parent.parent / "engine_wavespeed" / "endpoints" / "VID-Models"
+ENDPOINTS = Path(__file__).resolve().parent.parent / "engine_wavespeed" / "endpoints"
 VIDEO_CATEGORIES = {
     "image-to-video", "text-to-video", "video-to-video", "reference-to-video", "digital-human", "video-extend",
     "motion-control", "upscale-video", "video-effects", "video-object-removal", "video-background-removal",
     "video-face-swap", "audio-to-video", "video-tools", "video-dubbing", "video-to-audio",
 }
-# These send back sound or masks, not a video; the sound ones live in AUD-Models.
-NOT_OFFERED = {
-    "elevenlabs/dubbing", "elevenlabs/dubbing-v2", "elevenlabs/dubbing-v2.5", "bytedance/seed-audio-1.5/video-to-audio",
-    "sonilo/v1/video-to-sfx", "wavespeed-ai/sam3-video-rle",
+SOUND_CATEGORIES = {
+    "text-to-speech", "ai-music", "sound-effects", "speech-to-speech", "music-editing", "audio-to-audio", "audio-tools",
 }
-MEDIA_NAME = re.compile(r"image|video|audio|mask|file|music|tool|scene|character|background|keyframes")
+# WaveSpeed files these under video, but they send back sound.
+SOUND_FROM_VIDEO = {
+    "elevenlabs/dubbing", "elevenlabs/dubbing-v2", "elevenlabs/dubbing-v2.5", "bytedance/seed-audio-1.5/video-to-audio",
+    "sonilo/v1/video-to-sfx",
+}
+# These send back masks, text or an upload id.
+NOT_OFFERED = {"wavespeed-ai/sam3-video-rle", "elevenlabs/forced-alignment", "mureka-ai/create-upload-id"}
+MEDIA_NAME = re.compile(r"image|video|audio|mask|file|music|tool|scene|character|background|keyframes|midi")
+# WaveSpeed requires a voice description and gives no default; this is the one its other voice-design models start with.
+VOICE_DESCRIPTION = "A warm, calm middle-aged woman with a soft, steady voice"
 
 
 def read(source, path):
@@ -68,16 +75,20 @@ def parse_page(text):
 
 
 def read_list(source):
-    """{model id: (index title, inputs)} for every video model WaveSpeed lists."""
+    """{"VID" or "AUD": {model id: (index title, inputs)}} for every video and sound model WaveSpeed lists."""
     index = read(source, "docs/llms.txt" if source is None else "llms.txt")
-    found = {}
+    found = {"VID": {}, "AUD": {}}
     for title, path in re.findall(r"\[([^\]]*?)(?: API Documentation)?\]\(https://wavespeed\.ai/docs/docs-api/(.+?)\.md\)", index):
         try:
             model, category, inputs = parse_page(read(source, f"models/{path}/llms.txt"))
         except (FileNotFoundError, AttributeError):
             continue
-        if category in VIDEO_CATEGORIES and model not in NOT_OFFERED:
-            found[model] = (title, inputs)
+        if model in NOT_OFFERED:
+            continue
+        if category in SOUND_CATEGORIES or model in SOUND_FROM_VIDEO:
+            found["AUD"][model] = (title, inputs)
+        elif category in VIDEO_CATEGORIES:
+            found["VID"][model] = (title, inputs)
     return found
 
 
@@ -107,18 +118,24 @@ def render(d):
     return "\n".join(out) + "\n"
 
 
-def new_toml(model, title, inputs):
+def new_toml(category, model, title, inputs):
     slug = re.sub(r"[/.]", "-", model)
     media = [k for k, p in inputs.items() if MEDIA_NAME.search(k) and p["type"] in ("string", "array of string")
              and "options" not in p]
     lists = [k for k in media if inputs[k]["type"] != "string"]
-    prompt = inputs.get("prompt")
-    g = {"kind": "video", "prompt": ("required" if prompt["required"] else "optional") if prompt else "none"}
+    sound = category == "AUD"
+    # a sound model's main words are the ones it cannot do without: a script, a prompt or lyrics
+    names = [k for k in (("text", "prompt", "lyrics") if sound else ("prompt",)) if k in inputs]
+    main_words = next((k for k in names if inputs[k]["required"]), names[0] if names else None)
+    g = {"kind": "audio" if sound else "video",
+         "prompt": ("required" if inputs[main_words]["required"] else "optional") if main_words else "none"}
+    if main_words and main_words != "prompt":
+        g["prompt_param"] = main_words
     if single := [k for k in media if k not in lists]:
         g["image_url_param"] = single[0]
     if "last_image" in media and "image" in media:
         g["end_image_param"] = "last_image"
-    if "duration" in inputs:
+    if "duration" in inputs and not sound:
         g["duration_param_name"] = "duration"
     if media:
         g["slots"] = media
@@ -126,10 +143,10 @@ def new_toml(model, title, inputs):
         g["required_slots"] = required
     if lists:
         g["media_lists"] = lists
-    d = {"id": slug, "label": f"{title} (WaveSpeed)", "category": "VID", "platform": "wavespeed", "endpoint": model,
+    d = {"id": slug, "label": f"{title} (WaveSpeed)", "category": category, "platform": "wavespeed", "endpoint": model,
          "general": g, "params": {}}
     for k, s in inputs.items():
-        if k == "prompt" or k in media:
+        if k == main_words or k in media:
             continue
         p = {"label": words(k)}
         opts = s.get("options")
@@ -143,6 +160,10 @@ def new_toml(model, title, inputs):
             p["list"] = True
         if "default" in s:
             p["default"] = s["default"]
+        elif sound and s["required"] and opts:
+            p["default"] = opts[0]
+        elif sound and s["required"] and k == "voice_description":
+            p["default"] = VOICE_DESCRIPTION
         if p["type"] == "select":
             p["options"] = [{"value": o, "label": str(o)} for o in opts]
         elif contiguous:
@@ -176,12 +197,10 @@ def update(d, inputs):
     return d
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--from", dest="source", type=Path, help="a saved copy of WaveSpeed's list")
-    wanted = read_list(ap.parse_args().source)
+def refresh(category, wanted):
+    folder = ENDPOINTS / f"{category}-Models"
     have = {}
-    for f in VID_DIR.glob("*.toml"):
+    for f in folder.glob("*.toml"):
         have[tomllib.loads(f.read_text(encoding="utf-8"))["endpoint"]] = f
     for model, f in sorted(have.items()):
         if model not in wanted:
@@ -196,9 +215,16 @@ def main():
     for model, (title, inputs) in sorted(wanted.items()):
         if model in have:
             continue
-        d = new_toml(model, title, inputs)
-        (VID_DIR / f"{d['id']}.toml").write_text(render(d), encoding="utf-8")
+        d = new_toml(category, model, title, inputs)
+        (folder / f"{d['id']}.toml").write_text(render(d), encoding="utf-8")
         print("added", model)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--from", dest="source", type=Path, help="a saved copy of WaveSpeed's list")
+    for category, wanted in read_list(ap.parse_args().source).items():
+        refresh(category, wanted)
 
 
 if __name__ == "__main__":

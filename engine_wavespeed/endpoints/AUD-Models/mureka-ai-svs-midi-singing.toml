@@ -1,0 +1,27 @@
+id = "mureka-ai-svs-midi-singing"
+label = "Mureka SVS MIDI Singing (WaveSpeed)"
+category = "AUD"
+platform = "wavespeed"
+endpoint = "mureka-ai/svs/midi-singing"
+
+[general]
+kind = "audio"
+prompt = "none"
+image_url_param = "midi"
+slots = ["midi"]
+required_slots = ["midi"]
+
+[params.singer_id]
+label = "Singer Id"
+type = "text"
+default = "179325559439361"
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+default = "mp3"
+options = [
+  { value = "mp3", label = "mp3" },
+  { value = "wav", label = "wav" },
+  { value = "flac", label = "flac" },
+]
