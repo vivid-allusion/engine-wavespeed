@@ -59,12 +59,3 @@ options = [
 label = "Style"
 type = "text"
 default = ""
-
-[params.quality]
-label = "Quality"
-type = "select"
-default = "high"
-options = [
-  { value = "standard", label = "Standard" },
-  { value = "high", label = "High" },
-]

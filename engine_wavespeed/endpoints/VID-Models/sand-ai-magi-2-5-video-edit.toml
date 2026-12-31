@@ -1,0 +1,18 @@
+id = "sand-ai-magi-2-5-video-edit"
+label = "Magi 2.5 Video Edit (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "sand-ai/magi-2.5/video-edit"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "video"
+slots = ["video", "images"]
+required_slots = ["video"]
+media_lists = ["images"]
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true

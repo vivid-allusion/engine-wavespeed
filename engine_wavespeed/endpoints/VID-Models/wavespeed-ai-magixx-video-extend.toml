@@ -1,0 +1,43 @@
+id = "wavespeed-ai-magixx-video-extend"
+label = "MagiXX Video Extend (WaveSpeed)"
+category = "VID"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/magixx/video-extend"
+
+[general]
+kind = "video"
+prompt = "required"
+image_url_param = "video"
+duration_param_name = "duration"
+slots = ["video"]
+required_slots = ["video"]
+
+[params.resolution]
+label = "Resolution"
+type = "select"
+default = "720p"
+options = [
+  { value = "360p", label = "360p" },
+  { value = "480p", label = "480p" },
+  { value = "540p", label = "540p" },
+  { value = "720p", label = "720p" },
+  { value = "1080p", label = "1080p" },
+  { value = "2k", label = "2k" },
+  { value = "4k", label = "4k" },
+]
+
+[params.duration]
+label = "Duration"
+type = "integer"
+default = 5
+min = 4
+max = 30
+
+[params.generate_audio]
+label = "Generate Audio"
+type = "boolean"
+default = true
+
+[params.seed]
+label = "Seed"
+type = "integer"

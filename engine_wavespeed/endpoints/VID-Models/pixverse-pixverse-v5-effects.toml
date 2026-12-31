@@ -50,8 +50,8 @@ options = [
   { value = "Lionfish Venomous", label = "Lionfish Venomous" },
   { value = "Warmth of Jesus", label = "Warmth of Jesus" },
   { value = "Werewolf Rage", label = "Werewolf Rage" },
-  { value = "Who’s Arrested?", label = "Who’s Arrested?" },
   { value = "Zombie Mode", label = "Zombie Mode" },
+  { value = "Who's Arrested?", label = "Who's Arrested?" },
 ]
 
 [params.resolution]
@@ -64,6 +64,7 @@ options = [
   { value = "720p", label = "720p" },
   { value = "1080p", label = "1080p" },
 ]
+
 [params.duration]
 label = "Duration"
 type = "select"
