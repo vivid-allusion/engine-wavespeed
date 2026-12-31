@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Bring VID-Models and AUD-Models in engine_wavespeed/endpoints up to WaveSpeed's own list of video and sound models.
+"""Bring IMG-Models, VID-Models and AUD-Models in engine_wavespeed/endpoints up to WaveSpeed's own list of picture,
+video and sound models.
 
     scripts/refresh_models.py [--from DIR]
 
@@ -22,6 +23,10 @@ VIDEO_CATEGORIES = {
     "motion-control", "upscale-video", "video-effects", "video-object-removal", "video-background-removal",
     "video-face-swap", "audio-to-video", "video-tools", "video-dubbing", "video-to-audio",
 }
+PICTURE_CATEGORIES = {
+    "text-to-image", "image-to-image", "image-tools", "upscale-image", "image-effects", "image-background-removal",
+    "image-object-removal", "image-face-swap",
+}
 SOUND_CATEGORIES = {
     "text-to-speech", "ai-music", "sound-effects", "speech-to-speech", "music-editing", "audio-to-audio", "audio-tools",
 }
@@ -31,7 +36,8 @@ SOUND_FROM_VIDEO = {
     "sonilo/v1/video-to-sfx",
 }
 # These send back masks, text or an upload id.
-NOT_OFFERED = {"wavespeed-ai/sam3-video-rle", "elevenlabs/forced-alignment", "mureka-ai/create-upload-id"}
+NOT_OFFERED = {"wavespeed-ai/sam3-video-rle", "wavespeed-ai/sam3-image-rle", "elevenlabs/forced-alignment",
+               "mureka-ai/create-upload-id"}
 MEDIA_NAME = re.compile(r"image|video|audio|mask|file|music|tool|scene|character|background|keyframes|midi")
 # WaveSpeed requires a voice description and gives no default; this is the one its other voice-design models start with.
 VOICE_DESCRIPTION = "A warm, calm middle-aged woman with a soft, steady voice"
@@ -70,14 +76,16 @@ def parse_page(text):
             p["options"] = json.loads("[" + m.group(1) + "]")
         if m := re.search(r"^  - Range: `([^`]+)` to `([^`]+)`", block, re.M):
             p["min"], p["max"] = literal(m.group(1)), literal(m.group(2))
+        if m := re.search(r"^  - Range: at least `([^`]+)`\s*$", block, re.M):
+            p["min"] = literal(m.group(1))
         inputs[head.group(1)] = p
     return model, category, inputs
 
 
 def read_list(source):
-    """{"VID" or "AUD": {model id: (index title, inputs)}} for every video and sound model WaveSpeed lists."""
+    """{"IMG", "VID" or "AUD": {model id: (index title, inputs)}} for every picture, video and sound model listed."""
     index = read(source, "docs/llms.txt" if source is None else "llms.txt")
-    found = {"VID": {}, "AUD": {}}
+    found = {"IMG": {}, "VID": {}, "AUD": {}}
     for title, path in re.findall(r"\[([^\]]*?)(?: API Documentation)?\]\(https://wavespeed\.ai/docs/docs-api/(.+?)\.md\)", index):
         try:
             model, category, inputs = parse_page(read(source, f"models/{path}/llms.txt"))
@@ -89,6 +97,8 @@ def read_list(source):
             found["AUD"][model] = (title, inputs)
         elif category in VIDEO_CATEGORIES:
             found["VID"][model] = (title, inputs)
+        elif category in PICTURE_CATEGORIES:
+            found["IMG"][model] = (title, inputs)
     return found
 
 
@@ -121,13 +131,13 @@ def render(d):
 def new_toml(category, model, title, inputs):
     slug = re.sub(r"[/.]", "-", model)
     media = [k for k, p in inputs.items() if MEDIA_NAME.search(k) and p["type"] in ("string", "array of string")
-             and "options" not in p]
+             and "options" not in p and "default" not in p]
     lists = [k for k in media if inputs[k]["type"] != "string"]
     sound = category == "AUD"
     # a sound model's main words are the ones it cannot do without: a script, a prompt or lyrics
     names = [k for k in (("text", "prompt", "lyrics") if sound else ("prompt",)) if k in inputs]
     main_words = next((k for k in names if inputs[k]["required"]), names[0] if names else None)
-    g = {"kind": "audio" if sound else "video",
+    g = {"kind": {"IMG": "image", "VID": "video", "AUD": "audio"}[category],
          "prompt": ("required" if inputs[main_words]["required"] else "optional") if main_words else "none"}
     if main_words and main_words != "prompt":
         g["prompt_param"] = main_words
@@ -135,7 +145,7 @@ def new_toml(category, model, title, inputs):
         g["image_url_param"] = single[0]
     if "last_image" in media and "image" in media:
         g["end_image_param"] = "last_image"
-    if "duration" in inputs and not sound:
+    if "duration" in inputs and category == "VID":
         g["duration_param_name"] = "duration"
     if media:
         g["slots"] = media
@@ -169,7 +179,7 @@ def new_toml(category, model, title, inputs):
         elif contiguous:
             p["min"], p["max"] = min(opts), max(opts)
         elif "min" in s:
-            p["min"], p["max"] = s["min"], s["max"]
+            p.update((r, s[r]) for r in ("min", "max") if r in s)
         d["params"][k] = p
     return d
 
@@ -191,7 +201,7 @@ def update(d, inputs):
         elif opts and "min" in p and all(isinstance(o, int) for o in opts):
             p["min"], p["max"] = min(opts), max(opts)
         if "min" in s and "min" in p:
-            p["min"], p["max"] = s["min"], s["max"]
+            p.update((r, s[r]) for r in ("min", "max") if r in s)
         if "default" in s and "default" in p:
             p["default"] = s["default"]
     return d

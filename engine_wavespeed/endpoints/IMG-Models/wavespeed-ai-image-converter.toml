@@ -1,0 +1,26 @@
+id = "wavespeed-ai-image-converter"
+label = "Image Converter (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/image-converter"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.output_format]
+label = "Output Format"
+type = "select"
+options = [
+  { value = "jpeg", label = "jpeg" },
+  { value = "jpg", label = "jpg" },
+  { value = "png", label = "png" },
+  { value = "webp", label = "webp" },
+  { value = "bmp", label = "bmp" },
+  { value = "tiff", label = "tiff" },
+  { value = "gif", label = "gif" },
+  { value = "avif", label = "avif" },
+]

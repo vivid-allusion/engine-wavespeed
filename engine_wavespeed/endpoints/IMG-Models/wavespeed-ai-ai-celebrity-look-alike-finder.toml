@@ -1,0 +1,12 @@
+id = "wavespeed-ai-ai-celebrity-look-alike-finder"
+label = "AI Celebrity Look Alike Finder (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-celebrity-look-alike-finder"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]

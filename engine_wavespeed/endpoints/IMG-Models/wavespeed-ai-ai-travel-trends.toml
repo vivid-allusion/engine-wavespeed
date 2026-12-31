@@ -1,0 +1,49 @@
+id = "wavespeed-ai-ai-travel-trends"
+label = "AI Travel Trends (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-travel-trends"
+
+[general]
+kind = "image"
+prompt = "optional"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.destination]
+label = "Destination"
+type = "select"
+default = "auto"
+options = [
+  { value = "auto", label = "auto" },
+  { value = "paris", label = "paris" },
+  { value = "santorini", label = "santorini" },
+  { value = "swiss_alps", label = "swiss_alps" },
+  { value = "iceland", label = "iceland" },
+  { value = "rome", label = "rome" },
+  { value = "london", label = "london" },
+  { value = "amalfi", label = "amalfi" },
+  { value = "barcelona", label = "barcelona" },
+  { value = "norway_fjords", label = "norway_fjords" },
+  { value = "tokyo", label = "tokyo" },
+  { value = "kyoto", label = "kyoto" },
+  { value = "bali", label = "bali" },
+  { value = "maldives", label = "maldives" },
+  { value = "dubai", label = "dubai" },
+  { value = "great_wall", label = "great_wall" },
+  { value = "taj_mahal", label = "taj_mahal" },
+  { value = "angkor_wat", label = "angkor_wat" },
+  { value = "seoul", label = "seoul" },
+  { value = "new_york", label = "new_york" },
+  { value = "machu_picchu", label = "machu_picchu" },
+  { value = "havana", label = "havana" },
+  { value = "grand_canyon", label = "grand_canyon" },
+  { value = "rio", label = "rio" },
+  { value = "safari", label = "safari" },
+  { value = "marrakech", label = "marrakech" },
+  { value = "pyramids", label = "pyramids" },
+  { value = "capetown", label = "capetown" },
+  { value = "sydney", label = "sydney" },
+  { value = "new_zealand", label = "new_zealand" },
+]

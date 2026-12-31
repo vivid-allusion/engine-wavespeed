@@ -1,0 +1,12 @@
+id = "wavespeed-ai-ai-breast-expansion"
+label = "AI Breast Expansion (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "wavespeed-ai/ai-breast-expansion"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]

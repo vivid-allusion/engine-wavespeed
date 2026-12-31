@@ -1,0 +1,101 @@
+id = "bria-product-dimensions"
+label = "Bria Product Dimensions (WaveSpeed)"
+category = "IMG"
+platform = "wavespeed"
+endpoint = "bria/product-dimensions"
+
+[general]
+kind = "image"
+prompt = "none"
+image_url_param = "image"
+slots = ["image"]
+required_slots = ["image"]
+
+[params.dimensions]
+label = "Dimensions"
+type = "text"
+
+[params.style]
+label = "Style"
+type = "select"
+default = "default"
+options = [
+  { value = "default", label = "default" },
+  { value = "childlike", label = "childlike" },
+  { value = "elegant", label = "elegant" },
+]
+
+[params.units_display]
+label = "Units Display"
+type = "select"
+default = "single"
+options = [
+  { value = "single", label = "single" },
+  { value = "dual_bullet", label = "dual_bullet" },
+  { value = "dual_slash", label = "dual_slash" },
+  { value = "dual_parens", label = "dual_parens" },
+]
+
+[params.background]
+label = "Background"
+type = "text"
+default = "white"
+
+[params.title]
+label = "Title"
+type = "text"
+
+[params.title_position]
+label = "Title Position"
+type = "select"
+default = "top_center"
+options = [
+  { value = "top_left", label = "top_left" },
+  { value = "top_center", label = "top_center" },
+  { value = "top_right", label = "top_right" },
+]
+
+[params.weight_value]
+label = "Weight Value"
+type = "number"
+min = 0
+
+[params.weight_unit]
+label = "Weight Unit"
+type = "select"
+options = [
+  { value = "lb", label = "lb" },
+  { value = "oz", label = "oz" },
+  { value = "g", label = "g" },
+  { value = "kg", label = "kg" },
+]
+
+[params.weight_label]
+label = "Weight Label"
+type = "select"
+options = [
+  { value = "Weight", label = "Weight" },
+  { value = "Net Weight", label = "Net Weight" },
+]
+
+[params.capacity_value]
+label = "Capacity Value"
+type = "number"
+min = 0
+
+[params.capacity_unit]
+label = "Capacity Unit"
+type = "select"
+options = [
+  { value = "fl_oz", label = "fl_oz" },
+  { value = "ml", label = "ml" },
+  { value = "l", label = "l" },
+  { value = "qt", label = "qt" },
+  { value = "gal", label = "gal" },
+  { value = "cups", label = "cups" },
+]
+
+[params.proportional_lines]
+label = "Proportional Lines"
+type = "boolean"
+default = true
