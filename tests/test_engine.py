@@ -195,3 +195,14 @@ def test_kling_effects_sends_the_uploaded_picture_and_the_effect_only(server, tm
 def test_kling_effects_without_a_picture_sends_nothing(server, tmp_path):
     out = run(server, tmp_path, "kwaivgi/kling-effects")
     assert out[0].status == "error" and server.seen == []
+
+
+@pytest.mark.parametrize("head, ext", [
+    (b"\x30\x26\xb2\x75\x8e\x66\xcf\x11", ".wma"),
+    (b"\x00\x00\x00\x1cftypM4A \x00\x00\x02\x00", ".m4a"),
+    (b"\x00\x00\x00\x20ftypisom\x00\x00\x02\x00", ".mp4"),
+])
+def test_wma_and_m4a_sound_keep_their_own_extension(head, ext):
+    from engine_wavespeed.outputs import sniff_extension
+
+    assert sniff_extension(head, "audio") == ext

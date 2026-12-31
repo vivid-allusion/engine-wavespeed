@@ -33,6 +33,7 @@ _MAGIC = (
     (b"fLaC", ".flac"),
     (b"\x1aE\xdf\xa3", ".webm"),
     (b"v/1\x01", ".exr"),
+    (b"0&\xb2u", ".wma"),
 )
 
 _TEXT_EXTENSIONS = {".srt", ".jsonl", ".vtt", ".json"}
@@ -61,6 +62,8 @@ def sniff_extension(data: bytes, media_type: str) -> str:
         return ".webp"
     if data[0] == 0xFF and data[1] & 0xF6 == 0xF0:
         return ".aac"
+    if data[4:12] == b"ftypM4A ":
+        return ".m4a"
     if data[4:8] == b"ftyp":
         return ".mp4"
     if _looks_like_text(data):
